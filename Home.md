@@ -7,7 +7,7 @@
 <td><b>Résumé :</b></td>
 </tr>
 <tr>
-<td><p>L'intelligence artificielle appliquée à la traduction a fait des progrès spectaculaires qui séduisent le grand public pour des usages essentiellement ludiques. Face aux besoins toujours importants de traductions pour accompagner leurs besoins, les professionnels perçoivent l'intérêt potentiel de cette technologie. Celle-ci promet de traiter plus rapidement des volumes de données considérables avec des performances intéressantes. Face aux défis posés par les défauts résiduels de la traduction par l'IA, des approches ont été mises en place, avec l'intégration de la post-édition au workflow. Celle-ci montre à son tour ses limites. On en expose les raisons et on propose une approche visant à rétablir le niveau de qualité attendu.   </p></td>
+<td><p>L'intelligence artificielle appliquée à la traduction a fait des progrès spectaculaires qui séduisent le grand public pour des usages essentiellement ludiques. Face à la demande toujours plus importante de traductions pour accompagner leurs besoins, les professionnels perçoivent l'intérêt potentiel de cette technologie. Celle-ci promet de traiter plus rapidement des volumes de données considérables avec des performances intéressantes. Face aux défis posés par les défauts résiduels de la traduction par l'IA, des approches ont été mises en place, avec l'intégration de la post-édition au workflow. Celle-ci montre à son tour ses limites. On en expose les raisons et on propose une approche visant à rétablir le niveau de qualité attendu.   </p></td>
 </tr>
 </table>
 
