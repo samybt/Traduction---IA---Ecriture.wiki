@@ -32,8 +32,6 @@ rétablir le niveau de qualité attendu.</p>
 </tr>
 </table>
 </section>
-<hr>
-
 <section><!-- Développement  -->
 <h2 id="h2-1">La traduction automatique : des statistiques aux
 neurones artificiels</h2>
