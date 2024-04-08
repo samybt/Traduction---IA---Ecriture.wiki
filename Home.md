@@ -2,6 +2,7 @@
 <html>
 
 <head>
+<meta name="generator" content="Bluefish 2.2.12" >
 </head>
 <body>
 <section><!-- Titre  -->
@@ -151,8 +152,8 @@ texte français, la sens du mot "<cite>Immortel</cite>".</p>
 <p>Cette approche de l'IA est-elle acceptable ? Chacun jugera en fonction de ses propres critères.
 <p>En tout cas, des choix ont effectivement été opérés et un texte a été
 produit, dans une approche générative.</p>
-<p> La question de la réception mériterait en revanche un traitement à part entière. Elle offre toutefois ici un
-intérêt relatif, s'agissant en l'occurrence d'un public large, dont les attentes
+<p> La question de la réception d'un tel texte mériterait en revanche un traitement à part entière. Elle offre toutefois ici un
+intérêt relatif, les destinataires potentiels relevant en l'occurrence d'un public large, dont les attentes
 sont floues.</p>
 <p>Quoi qu'il en soit, d'après des projets sur lesquels j'ai eu
 l'occasion de travailler récemment, on observe que des offres
@@ -179,7 +180,7 @@ produire, dans des conditions optimales, près de 4000 à 5000 mots
 par journée de travail, cette vitesse ne tient pas face aux besoins
 exponentiels induits globalement par la multiplication des échanges
 internationaux. Dans ce mode opératoire, le traducteur restait
-encore et toujours un "manuel" auquel collait l'image de l'artisan
+encore et toujours un tâcheron auquel collait l'image de l'artisan
 ciselant patiemment son texte avec une lenteur finalement peu
 compatible avec les exigences de la modernité.</p>
 <p>Depuis, l'artisan s'est mis à l'heure de la globalisation et est
@@ -215,7 +216,7 @@ Direction Générale de la Traduction de la Commission Européenne,
 qui a pu produire jusqu'à 2 597 000 pages en 2021 (<a href=
 "#ref-5">[5]</a>). Toutes ces traductions sont stockées, pour être
 recyclées en cas de besoin, dans des "mémoires de traduction".
-Celles de la Commission Européenne connaissent elle aussi une
+Celles de la Commission Européenne connaissent elles aussi une
 tendance cumulative, avec près de 2 millions de mots ajoutés dans
 les mémoires de traduction alimentées par la Direction Générale de
 la Traduction, entre 2007 et 2020 ([6]).</p>
@@ -230,7 +231,7 @@ professionnels ont légitimement tendance à avoir des exigences plus
 sera-t-elle à la hauteur ? Pour répondre rapidement : oui, si la
 métrique est d'ordre quantitatif uniquement. Non, dès lors que la
 qualité entre dans l'équation.</p>
-<p>Mais qu'entend-on par qualité ?</p>
+<p>Mais qu'entend-on par qualité pour un document ?</p>
 <p>Le niveau de qualité d'un document s'apprécie par le biais de son corollaire : les erreurs qui y sont identifiées et que le professionnel de la traduction se doit de caractériser afin de les traiter.</p>
 <p>Celles que l'IA laisse après son passage sont variées. Ce sont non seulement celles qu'un traducteur
 humain non averti est susceptible de faire mais également d'autres,
@@ -268,7 +269,7 @@ multiple)&lt;/6&gt;</cite></p>
 </tr>
 </table>
 <p>Celles qui ont leur origine dans le texte source et qui sont
-propagées de manière naïve par l'IA seraient anecdotiques si elles n'étaient pas fâcheuses :</p>
+propagées de manière naïve par l'IA seraient anecdotiques si elles n'étaient pas fâcheuses.</p>
 <table class="myTable" border="1">
 <tr>
 <td></td>
@@ -333,10 +334,10 @@ l'IA en erreur.</p>
 </tr>
 </table>
 <p>Ce sont aussi, de manière très typique, des problèmes récurrents
-d'incohérences, qui font que le même mot, le même terme ou la même expression va être traduit chaque fois
+d'incohérences, qui font que le même mot, le même terme ou la même expression va être traduit à chaque occurrence
 d'une manière différente, entre plusieurs phrases, paragraphes ou documents.</p>
 <p>Ceci constitue en l'état actuel de la technologie un défi majeur : des erreurs de cette nature sont observées
-regulièrement dans les productions de l'IA.</p>
+régulièrement dans les productions de l'IA.</p>
 <table class="myTable" border="1">
 <tr>
 <td></td>
@@ -414,7 +415,7 @@ formulaire et le renvoyer.)</cite></p>
 <p>Enfin, pour compléter ce florilège d'erreurs illustrant les
 écueils de la traduction par l'IA, il convient d'évoquer le cas
 d'un document source défectueux. Celui-ci peut avoir été
-maladroitement pré-traduit par le client, parfois une première fois
+maladroitement pré-traduit par le client, parfois, comme dans l'exemple suivant, une première fois
 d'une langue A vers une langue B puis une deuxième fois à partir
 d'une langue B.</p>
 
@@ -446,7 +447,7 @@ original allemand.</p>
 </table>
 
 <p>Ce point constitue un problème plus général, dont le professionnel du texte perçoit l'importance et les conséquences potentiellement négatives. De plus en plus, on constate, pour la déplorer, une augmentation du volume de productions médiocres, du point de vue de la qualité de la langue, car générées par l'IA et livrées telles quelles au public, par exemple sur le Web, polluant le corpus que constitue cet immense référentiel.</p>
-<p>Une consultation rapide des innombrables catalogues de produits présents sur la toile, publiés par les acteurs majeurs du commerce, permet de constater ces erreurs invraisemblables et malheureusement systématiques.</p>
+<p>Une consultation rapide des innombrables catalogues de produits présents sur la toile, publiés par les acteurs du commerce, et non des moindres, permet de constater ces erreurs invraisemblables et malheureusement systématiques.</p>
  <p>Cette dégradation de la qualité des textes publiés a certes été reconnue, en particulier par les grands acteurs du e-commerce.
  <p>Ceux-ci utilisent massivement l'IA dans le cadre de l'élaboration de leurs catalogues, puis, ponctuellement, la post-édition, pour tenter de remédier au désastre programmé.
 </p>
@@ -474,7 +475,7 @@ qualité tout juste moyen à partir d'une prétraduction médiocre est
 mobilisé au détriment du temps qui aurait été nécessaire pour
 atteindre le niveau de qualité standard. Dans un tel cas de figure,
 le traducteur humain aura tendance à opérer des raccourcis et
-pourra négliger des contrôles dans son travail de post-édition.</p>
+pourra négliger des contrôles pourtant nécessaires, dans son travail de post-édition.</p>
 <h2 id="h2-3">Proposition : retour à la rédaction textuelle</h2>
 <p>Le traducteur qui réalise de la post-édition développe dans sa
 pratique des stratégies qui permettent d'améliorer son texte, dans
@@ -485,10 +486,9 @@ des langues tend à négliger une dimension spécifique au travail sur
 les textes.</p>
 <h3 id="h3-4">L'enjeu : la cohérence textuelle et discursive</h3>
 <p>On observe fréquemment que l'IA reste "au ras du texte" et qu'il
-manque trop souvent "quelque chose" aux textes prétraduits. Il peut
-s'agir d'un traitement littéral par l'IA, qui méconnaît les
-dimensions pragmatiques, textuelles ou encore discursives du
-document, après l'avoir traité phrase après phrase, sans le recul
+manque trop souvent "quelque chose" aux textes prétraduits. Et ce qui manque, c'est en quelque sorte le supplément d'âme grâce auquel le lecteur se sent en phase avec l'auteur.</p>
+<p>A l'origine de ce manque, perçu de manière plus ou moins consciente par le lecteur, on peut identifier un traitement littéral par l'IA, qui méconnaît les
+dimensions pragmatiques, textuelles ou encore discursives du document, après l'avoir traité phrase après phrase, sans le recul
 que pourrait prendre un rédacteur humain.</p>
 <table class="myTable" border="1">
 <tr>
