@@ -33,32 +33,7 @@ rétablir le niveau de qualité attendu.</p>
 </table>
 </section>
 <hr>
-<section><!-- Sommaire  -->
-<b>Sommaire</b>
-<h2><a href="#h2-1">La traduction automatique : des statistiques
-aux neurones artificiels</a></h2>
-<h3><a href="#h3-1">Pour le grand public : une offre
-acceptable</a></h3>
-<h3><a href="#h3-2">Pour les professionnels : la quantité avant
-tout</a></h3>
-<h4><a href="#h4-1">Etat des lieux : du côté de l'offre</a></h4>
-<h4><a href="#h4-2">Etat des lieux : du côté de la demande</a></h4>
-<h2><a href="#h2-2">La traduction automatique : un résultat
-perfectible</a></h2>
-<h3><a href="#h3-3">Une réponse : la post-édition</a></h3>
-<h4><a href="#h4-3">La post-édition : une première réponse pour
-résorber les erreurs de l'IA</a></h4>
-<h4><a href="#h4-4">La post-édition : conditions et
-limites</a></h4>
-<h2><a href="#h2-3">Proposition : retour à la rédaction
-textuelle</a></h2>
-<h3><a href="#h3-4">L'enjeu : la cohérence textuelle et
-discursive</a></h3>
-<h3><a href="#h3-5">En guise de conclusion : revenir aux
-fondamentaux</a></h3>
-<h2><a href="#h2-4">Références</a></h2>
-</section>
-<hr>
+
 <section><!-- Développement  -->
 <h2 id="h2-1">La traduction automatique : des statistiques aux
 neurones artificiels</h2>
