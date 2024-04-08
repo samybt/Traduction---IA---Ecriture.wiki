@@ -2,15 +2,6 @@
 <html>
 
 <head>
-<meta name="generator" content="Bluefish 2.2.12" >
-<!-- Start Styles. Move the 'style' tags and everything between them to between the 'head' tags -->
-<style type="text/css">
-.myTable { background-color:#eee;border-collapse:collapse; }
-.myTable th { background-color:#000;color:white;width:50%; }
-.myTable td, .myTable th { padding:5px;border:1px solid #000; }
-</style>
-<!-- End Styles -->
-<title><h1>Traduction, IA, écriture</h1></title>
 </head>
 <body>
 <section><!-- Titre  -->
