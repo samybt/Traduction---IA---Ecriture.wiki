@@ -237,7 +237,7 @@ qualité entre dans l'équation.</p>
 humain non averti est susceptible de faire mais également d'autres,
 plus spécifiques :</p>
 <p>Citons par exemple celles qui résultent d'une reconnaissance
-incorrecte des balises utilisées pour encoder le texte:</p>
+incorrecte des balises utilisées pour encoder le texte.</p>
 <table class="myTable" border="1">
 <tr>
 <td></td>
