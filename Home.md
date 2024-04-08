@@ -351,8 +351,8 @@ préférable d'écrire "<cite>activé</cite>" pour traduire
 </td>
 </tr>
 </table>
-<p>D'autres erreurs, statistiquement plus courantes, résultent de
-la non prise en compte du contexte, dont la connaissance permet de désambigüiser des expressions du texte source et d'opérer des choix appropriés dans la production du texte cible.</p>
+<p>D'autres erreurs, statistiquement significatives, résultent de
+la non prise en compte du contexte, dont la connaissance permet de désambiguïser des expressions du texte source et d'opérer des choix appropriés dans la production du texte cible.</p>
 <table class="myTable" border="1">
 <tr>
 <td></td>
@@ -420,7 +420,8 @@ original allemand.</p>
 </tr>
 </table>
 
-<p>Ce point constitue un problème plus général, dont le professionnel du texte perçoit l'importance et les conséquences potentiellement négatives. De plus en plus, on constate, pour la déplorer, une augmentation du volume de productions médiocres, du point de vue de la qualité de la langue, car générées par l'IA et livrées telles quelles au public, par exemple sur le Web, polluant le corpus que constitue cet immense référentiel.</p>
+<p>Ce point constitue un problème plus général, dont le professionnel du texte perçoit l'importance et les conséquences potentiellement négatives.</p>
+<p>De plus en plus en effet, on constate, pour la déplorer, une augmentation du volume de productions médiocres, du point de vue de la qualité de la langue, car générées par l'IA et livrées telles quelles au public, par exemple sur le Web, polluant le corpus que constitue cet immense référentiel.</p>
 <p>Une consultation rapide des innombrables catalogues de produits présents sur la toile, publiés par les acteurs du commerce, et non des moindres, permet de constater ces erreurs invraisemblables et malheureusement systématiques.</p>
  <p>Cette dégradation de la qualité des textes publiés a certes été reconnue, en particulier par les grands acteurs du e-commerce.
  <p>Ceux-ci utilisent massivement l'IA dans le cadre de l'élaboration de leurs catalogues, puis, ponctuellement, la post-édition, pour tenter de remédier au désastre programmé.
@@ -445,7 +446,7 @@ plus élevé qu'avec une post-édition légère.</p>
 biais d'une post-édition complète, impose des corrections
 particulièrement lourdes. Il a été observé, dans la pratique
 professionnelle, que le temps consacré pour atteindre un niveau de
-qualité tout juste moyen à partir d'une prétraduction médiocre est
+qualité tout juste moyen à partir d'une prétraduction objectivement médiocre est
 mobilisé au détriment du temps qui aurait été nécessaire pour
 atteindre le niveau de qualité standard. Dans un tel cas de figure,
 le traducteur humain aura tendance à opérer des raccourcis et
@@ -453,7 +454,7 @@ pourra négliger des contrôles pourtant nécessaires, dans son travail de post-
 <h2 id="h2-3">Proposition : retour à la rédaction textuelle</h2>
 <p>Le traducteur qui réalise de la post-édition développe dans sa
 pratique des stratégies qui permettent d'améliorer son texte, dans
-une approche de contrôle qualité analogue au débogueur de logiciel
+une approche de contrôle qualité analogue à celle débogueur de logiciel
 chargé de traiter des tickets d'erreur plus ou moins critiques.
 Mais cette approche empruntée au contrôle qualité dans l'industrie
 des langues tend à négliger une dimension spécifique au travail sur
@@ -464,6 +465,17 @@ manque trop souvent "quelque chose" aux textes prétraduits. Et ce qui manque, c
 <p>A l'origine de ce manque, perçu de manière plus ou moins consciente par le lecteur, on peut identifier un traitement littéral par l'IA, qui méconnaît les
 dimensions pragmatiques, textuelles ou encore discursives du document, après l'avoir traité phrase après phrase, sans le recul
 que pourrait prendre un rédacteur humain.</p>
+<p>En matière de textes, le modèle humain reste, mais pour combien de temps, l'étalon auquel se mesure la machine.</p>
+<p>Permettre au texte brut généré par une IA qui parvient, bien souvent, à donner l'illusion d'un instrument brillant, de se hisser au niveau d'un texte qui serait tout simplement à la hauteur du modèle humain semble, en théorie, accessible, moyennant un recours à la post-édition.</p>
+
+<p>Le traducteur qui s'engage dans cette tâche va recourir à un certain nombre d'utilitaires, intégrés, depuis quelques années, aux logiciels de TAO (la traduction assistée par ordinateur) qu'il utilise par ailleurs pour la traduction "classique".</p>
+<p>Ces utilitaires, chargés d'assister le traducteur dans des tâches de contrôle qualité sont, à première vue, perfectionnés : ils parviennent généralement à détecter dans une traduction des erreurs de différentes natures, le plus souvent formelles, qui sont affublées d'un degré de criticité, allant de l'avertissement à l'erreur mineure ou critique.</p>
+<p>
+Pour autant, les failles de l'ordre du discours, du niveau de langue, de la pragmatique, ou encore de la cohérence textuelle, qui sont précisément celles dont la résolution est la plus délicate, restent hors du champ de compétence de ces utilitaires.</p>
+
+
+<p>Une erreur comme celle illustrée ici, toute insignifiante qu'elle puisse paraître, constitue un défi de taille pour le traducteur qui se reposerait exclusivement sur les utilitaires de contrôle qualité qui forment sa boîte à outils.</p>
+
 <table class="myTable" border="1">
 <tr>
 <td></td>
