@@ -194,7 +194,8 @@ recyclées en cas de besoin, dans des "mémoires de traduction".
 Celles de la Commission Européenne connaissent elles aussi une
 tendance cumulative, avec près de 2 millions de mots ajoutés dans
 les mémoires de traduction alimentées par la Direction Générale de
-la Traduction, entre 2007 et 2020 ([6]).</p>
+la Traduction, entre 2007 et 2020 (<a href=
+"#ref-6">[6]</a>).</p>
 <h2 id="h2-2">La traduction automatique : un résultat
 perfectible</h2>
 <p>La traduction automatique est l'approche qui a été retenue pour
