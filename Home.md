@@ -454,7 +454,7 @@ pourra négliger des contrôles pourtant nécessaires, dans son travail de post-
 <h2 id="h2-3">Proposition : retour à la rédaction textuelle</h2>
 <p>Le traducteur qui réalise de la post-édition développe dans sa
 pratique des stratégies qui permettent d'améliorer son texte, dans
-une approche de contrôle qualité analogue à celle débogueur de logiciel
+une approche de contrôle qualité analogue à celle du débogueur de logiciel
 chargé de traiter des tickets d'erreur plus ou moins critiques.
 Mais cette approche empruntée au contrôle qualité dans l'industrie
 des langues tend à négliger une dimension spécifique au travail sur
