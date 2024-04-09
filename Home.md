@@ -60,7 +60,7 @@ interactif récent et suscitant la curiosité du public.</p>
 <p>Il suffit par exemple de voir cette transcription d'un dialogue
 avec ce système pour considérer que l'IA semble avoir marqué un
 point.</p>
-<table class="myTable" border="1">
+<table class="myTable" border="1" align="center" width="70%">
 <tr>
 <th>
 <p>Exemple 1</p>
@@ -212,10 +212,9 @@ humain non averti est susceptible de faire mais également d'autres,
 plus spécifiques :</p>
 <p>Citons par exemple celles qui résultent d'une reconnaissance
 incorrecte des balises utilisées pour encoder le texte.</p>
-<table class="myTable" border="1">
+<table class="myTable" border="1" align="center" width="70%">
 <tr>
-<td></td>
-<th>
+<th colspan="2">
 <p>Exemple 2</p>
 </th>
 </tr>
@@ -244,10 +243,9 @@ multiple)&lt;/6&gt;</cite></p>
 </table>
 <p>Celles qui ont leur origine dans le texte source et qui sont
 propagées de manière naïve par l'IA seraient anecdotiques si elles n'étaient pas fâcheuses.</p>
-<table class="myTable" border="1">
+<table class="myTable" border="1" align="center" width="70%">
 <tr>
-<td></td>
-<th>
+<th colspan="2">
 <p>Exemple 3</p>
 </th>
 </tr>
@@ -277,10 +275,9 @@ d'un "f". Il fallait lire "<cite>Leistungsaufnahme, (S3
 </table>
 <p>L'IA reste encore plus sensible à ce type d'erreur, qu'un relecteur attentif aurait de bonnes chances de repérer. Ici encore, une simple lettre incorrecte suffit pour induire
 l'IA en erreur.</p>
-<table class="myTable" border="1">
+<table class="myTable" border="1" align="center" width="70%">
 <tr>
-<td></td>
-<th>
+<th colspan="2">
 <p>Exemple 4</p>
 </th>
 </tr>
@@ -312,10 +309,9 @@ d'incohérences, qui font que le même mot, le même terme ou la même expressio
 d'une manière différente, entre plusieurs phrases, paragraphes ou documents.</p>
 <p>Ceci constitue en l'état actuel de la technologie un défi majeur : des erreurs de cette nature sont observées
 régulièrement dans les productions de l'IA.</p>
-<table class="myTable" border="1">
+<table class="myTable" border="1" align="center" width="70%">
 <tr>
-<td></td>
-<th>
+<th colspan="2">
 <p>Exemple 5</p>
 </th>
 </tr>
@@ -324,21 +320,23 @@ régulièrement dans les productions de l'IA.</p>
 <p>Source :</p>
 </td>
 <td>
-<p><cite>00000 = Zähler aus -&gt; binär 0000 0000 0000 0000 00001 =
-Zähler 1 ein -&gt; binär 0000 0000 0000 0001 00003 = Zähler 1/2 ein
--&gt; binär 0000 0000 0000 0011 00007 = Zähler 1/2/3 ein -&gt;
-binär 0000 0000 0000 0111 00511 = Zähler 1 bis 9 ein -&gt; binär
-0000 0001 11111 1111</cite></p>
+<cite><p>00000 = Zähler aus -&gt; binär 0000 0000 0000 0000</p> 
+<p>00001 = Zähler 1 ein -&gt; binär 0000 0000 0000 0001</p>
+<p>00003 = Zähler 1/2 ein -&gt; binär 0000 0000 0000 0011 </p>
+<p>00007 = Zähler 1/2/3 ein -&gt; binär 0000 0000 0000 0111</p>
+<p>00511 = Zähler 1 bis 9 ein -&gt; binär 0000 0001 11111 1111</p>
+</cite>
 </td>
 </tr>
 <tr>
 <td>Cible :</td>
 <td>
-<p><cite>00000 = Compteur désactivé -&gt; binaire 0000 0000 0000
-0000 00001 = Compteur 1 on -&gt; binaire 0000 0000 0000 0001 00003
-= Compteur 1/2 on -&gt; binaire 0000 0000 0000 0011 00007 =
-Compteur 1/2/3 on -&gt; binaire 0000 0000 0000 0111 00511 =
-Compteur 1 à 9 on -&gt; binaire 0000 0001 11111 1111</cite></p>
+<cite><p>00000 = Compteur désactivé -&gt; binaire 0000 0000 0000
+0000</p>
+<p>00001 = Compteur 1 on -&gt; binaire 0000 0000 0000 0001</p>
+<p>00003 = Compteur 1/2 on -&gt; binaire 0000 0000 0000 0011</p>
+<p>00007 = Compteur 1/2/3 on -&gt; binaire 0000 0000 0000 0111</p>
+<p>00511 = Compteur 1 à 9 on -&gt; binaire 0000 0001 11111 1111</p></cite>
 </td>
 </tr>
 <tr>
@@ -353,10 +351,9 @@ préférable d'écrire "<cite>activé</cite>" pour traduire
 </table>
 <p>D'autres erreurs, statistiquement significatives, résultent de
 la non prise en compte du contexte, dont la connaissance permet de désambiguïser des expressions du texte source et d'opérer des choix appropriés dans la production du texte cible.</p>
-<table class="myTable" border="1">
+<table class="myTable" border="1" align="center" width="70%">
 <tr>
-<td></td>
-<th>
+<th colspan="2">
 <p>Exemple 6</p>
 </th>
 </tr>
@@ -395,9 +392,8 @@ d'une langue B.</p>
 
 <p>On arrive ainsi à des incongruités, associées à une surreprésentation d'erreurs peu courantes dans le contexte traditionnel de la production de textes par des humains attentifs.</p>
  
-<table class="myTable" border="1">
-<tr>
-<th>
+<table class="myTable" border="1" align="center" width="70%">
+<tr><th>
 <p>Exemple 7</p>
 </th>
 </tr>
@@ -421,10 +417,9 @@ original allemand.</p>
 </table>
 
 <p>Ce point constitue un problème plus général, dont le professionnel du texte perçoit l'importance et les conséquences potentiellement négatives.</p>
-<p>De plus en plus en effet, on constate, pour la déplorer, une augmentation du volume de productions médiocres, du point de vue de la qualité de la langue, car générées par l'IA et livrées telles quelles au public, par exemple sur le Web, polluant le corpus que constitue cet immense référentiel.</p>
-<p>Une consultation rapide des innombrables catalogues de produits présents sur la toile, publiés par les acteurs du commerce, et non des moindres, permet de constater ces erreurs invraisemblables et malheureusement systématiques.</p>
- <p>Cette dégradation de la qualité des textes publiés a certes été reconnue, en particulier par les grands acteurs du e-commerce.
- <p>Ceux-ci utilisent massivement l'IA dans le cadre de l'élaboration de leurs catalogues, puis, ponctuellement, la post-édition, pour tenter de remédier au désastre programmé.
+<p>De plus en plus en effet, on constate, pour la déplorer, une augmentation du volume de productions médiocres, du point de vue de la qualité de la langue, car générées par l'IA et livrées telles quelles au public, par exemple sur le Web, polluant le corpus que constituent ces textes diffusés sur les réseaux.</p>
+<p>Une consultation rapide des innombrables catalogues de produits présents sur la toile, publiés par les acteurs du commerce, et non des moindres, illustre cet état de fait et permet de constater des anomalies invraisemblables et malheureusement systématiques.</p>
+ <p>Cette dégradation de la qualité des textes publiés a certes été reconnue, en particulier par les grands acteurs du e-commerce. Ceux-ci utilisaient déjà massivement l'IA dans le cadre de l'élaboration des versions internationalisées de leurs catalogues. Instruits par les contre-performances de ces systèmes, ils font ensuite appel, ponctuellement, à la post-édition, pour tenter de remédier au désastre programmé. Pour autant, les efforts consentis au moyen de ces actions correctrices ne sont pas concluants, dans la mesure où les textes qui sont traités aux différentes étapes, que ce soit par l'IA, ou par les agents humains quels qu'ils soient, sont trop souvent, insuffisants. C'est ainsi que les failles se propagent, comme cela a été illustré dans les exemples précités.
 </p>
 <p>Ce jugement peut sembler sévère. Mais ayant eu l'occasion d'intervenir ponctuellement sur de tels catalogues, je considère que les choix technologiques et les procédures appliquées sont pour le moins discutables et en tout cas contre-productifs.</p>
 
@@ -468,18 +463,17 @@ que pourrait prendre un rédacteur humain.</p>
 <p>En matière de textes, le modèle humain reste, mais pour combien de temps, l'étalon auquel se mesure la machine.</p>
 <p>Permettre au texte brut généré par une IA qui parvient, bien souvent, à donner l'illusion d'un instrument brillant, de se hisser au niveau d'un texte qui serait tout simplement à la hauteur du modèle humain semble, en théorie, accessible, moyennant un recours à la post-édition.</p>
 
-<p>Le traducteur qui s'engage dans cette tâche va recourir à un certain nombre d'utilitaires, intégrés, depuis quelques années, aux logiciels de TAO (la traduction assistée par ordinateur) qu'il utilise par ailleurs pour la traduction "classique".</p>
+<p>Pour appliquer sa stratégie, le traducteur qui s'engage dans cette tâche va recourir à un certain nombre d'utilitaires, intégrés, depuis quelques années, aux logiciels de TAO (la traduction assistée par ordinateur) qu'il utilise par ailleurs pour la traduction "classique".</p>
 <p>Ces utilitaires, chargés d'assister le traducteur dans des tâches de contrôle qualité sont, à première vue, perfectionnés : ils parviennent généralement à détecter dans une traduction des erreurs de différentes natures, le plus souvent formelles, qui sont affublées d'un degré de criticité, allant de l'avertissement à l'erreur mineure ou critique.</p>
 <p>
 Pour autant, les failles de l'ordre du discours, du niveau de langue, de la pragmatique, ou encore de la cohérence textuelle, qui sont précisément celles dont la résolution est la plus délicate, restent hors du champ de compétence de ces utilitaires.</p>
 
 
-<p>Une erreur comme celle illustrée ici, toute insignifiante qu'elle puisse paraître, constitue un défi de taille pour le traducteur qui se reposerait exclusivement sur les utilitaires de contrôle qualité qui forment sa boîte à outils.</p>
+<p>Une erreur générée par l'IA, comme celle illustrée ci-après, toute insignifiante qu'elle puisse paraître, constitue en effet un défi de taille pour le traducteur qui se reposerait exclusivement sur les utilitaires de contrôle qualité qui forment sa boîte à outils.</p>
 
-<table class="myTable" border="1">
+<table class="myTable" border="1" align="center" width="70%">
 <tr>
-<td></td>
-<th>
+<th colspan="2">
 <p>Exemple 8</p>
 </th>
 </tr>
@@ -522,6 +516,9 @@ pas spécifique à l'IA. C'est aussi un défaut contre lequel le
 traducteur humain doit se prémunir et auquel il risque d'être
 exposé, particulièrement lorsqu'il commence à travailler avec des
 outils de mémoire de traduction.</p>
+
+<h2 id="h2-2">En guise de conclusion : revenir aux
+fondamentaux</h2>
 <p>Cette analyse, illustrée par quelques exemples tirés de la
 pratique de la post-édition, souligne le risque de déconvenues chez
 le donneur d'ordre. Celui-ci aura des attentes légitimes qui
@@ -529,18 +526,23 @@ découleront de sa propre expertise, mais qui seront potentiellement
 faussées par les promesses d'un niveau de qualité d'un produit fini
 que pourraient suggérer les performances spectaculaires des
 systèmes d'IA grand public.</p>
-<h3 id="h3-5">En guise de conclusion : revenir aux
-fondamentaux</h3>
-<p>L'approche qui est préconisée est de laisser le traducteur se
+<p>Dans ces conditions, faut-il abandonner les producteurs de contenus et valider le choix du tout IA, dont on a démontré qu'il était discutable ?</p>
+
+<p>L'approche qui est préconisée revient à laisser le traducteur se
 réapproprier, à la manière du rédacteur autonome qu'il n'aurait
 jamais dû cesser d'être, le projet qui lui est confié. Il
 s'emploiera à aborder le texte dans ses composantes textuelles,
 pragmatiques et stylistiques, afin de prendre en compte toute sa
-globalité. L'expérience montre que l'approche mécaniste inhérente à
-l'IA ne saurait être suffisante tant il est vrai qu'un texte est
+globalité.</p>
+<p>Un retour aux sources, en quelque sorte, après la "folle époque" de la diffusion de masse de textes de qualité discutable.</p> 
+<p>Le prix à payer pour cette réorientation consistera, sans doute, à baisser la productivité, la question étant de savoir si les acteurs - qu'ils produisent, éditent ou utilisent les textes ainsi élaborés, ont finalement intérêt à sacrifier la qualité au profit de la quantité.</p> 
+
+<p>L'expérience montre en effet que l'approche mécaniste inhérente à
+l'IA ne saurait être suffisante, tant il est vrai qu'un texte est
 plus qu'une suite de mots, de segments ou de phrases. Le traducteur
 gagnerait ainsi à redevenir pleinement un professionnel de
-l'écriture. Une évidence que la popularisation des systèmes basés
+l'écriture.</p>
+<p>Une évidence que la popularisation des systèmes basés
 sur l'IA risque de faire passer au second plan.</p>
 </section>
 <section>
