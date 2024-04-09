@@ -22,7 +22,7 @@ usages essentiellement ludiques. Face à la demande toujours plus
 importante de traductions pour accompagner leurs besoins, les
 professionnels perçoivent l'intérêt potentiel de cette technologie.
 Celle-ci promet de traiter plus rapidement des volumes de données
-considérables avec des performances intéressantes. Face aux défis
+considérables avec des performances intéressantes. Pour relever les défis
 posés par les défauts résiduels de la traduction par l'IA, des
 approches ont été mises en place, avec l'intégration de la
 post-édition au workflow. Celle-ci montre à son tour ses limites.
