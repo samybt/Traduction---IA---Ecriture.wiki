@@ -32,6 +32,11 @@ rétablir le niveau de qualité attendu.</p>
 </tr>
 </table>
 </section>
+<section><!-- Mots-clés -->
+<b>Mots-clés</b>
+<p>traduction, traducteur, rédaction, rédacteur, texte, analyse textuelle, intelligence artificielle, IA, traduction humaine, traduction automatique, post-édition, traduction assistée par ordinateur, TAO, texte, écriture, erreurs, défauts, correction, qualité, contrôle qualité </p>
+</section>
+<hr>
 <section><!-- Développement  -->
 <h2 id="h2-1">La traduction automatique : des statistiques aux
 neurones artificiels</h2>
