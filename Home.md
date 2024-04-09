@@ -468,7 +468,7 @@ que pourrait prendre un rédacteur humain.</p>
 <p>En matière de textes, le modèle humain reste, mais pour combien de temps, l'étalon auquel se mesure la machine.</p>
 <p>Permettre au texte brut généré par une IA qui parvient, bien souvent, à donner l'illusion d'un instrument brillant, de se hisser au niveau d'un texte qui serait tout simplement à la hauteur du modèle humain semble, en théorie, accessible, moyennant un recours à la post-édition.</p>
 
-<p>Pour appliquer sa stratégie, le traducteur qui s'engage dans cette tâche va recourir à un certain nombre d'utilitaires, intégrés, depuis quelques années, aux logiciels de TAO (la traduction assistée par ordinateur) qu'il utilise par ailleurs pour la traduction "classique".</p>
+<p>Dans la pratique, le traducteur qui s'engage dans cette tâche pour appliquer sa stratégie va recourir à un certain nombre d'utilitaires, intégrés, depuis quelques années, aux logiciels de TAO (la traduction assistée par ordinateur) qu'il utilise par ailleurs pour la traduction "classique".</p>
 <p>Ces utilitaires, chargés d'assister le traducteur dans des tâches de contrôle qualité sont, à première vue, perfectionnés : ils parviennent généralement à détecter dans une traduction des erreurs de différentes natures, le plus souvent formelles, qui sont affublées d'un degré de criticité, allant de l'avertissement à l'erreur mineure ou critique.</p>
 <p>
 Pour autant, les failles de l'ordre du discours, du niveau de langue, de la pragmatique, ou encore de la cohérence textuelle, qui sont précisément celles dont la résolution est la plus délicate, restent hors du champ de compétence de ces utilitaires.</p>
