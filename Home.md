@@ -540,7 +540,7 @@ s'emploiera à aborder le texte dans ses composantes textuelles,
 pragmatiques et stylistiques, afin de prendre en compte toute sa
 globalité.</p>
 <p>Un retour aux sources, en quelque sorte, après la "folle époque" de la diffusion de masse de textes de qualité discutable.</p> 
-<p>Le prix à payer pour cette réorientation consistera, sans doute, à baisser la productivité, la question étant de savoir si les acteurs - qu'ils produisent, éditent ou utilisent les textes ainsi élaborés, ont finalement intérêt à sacrifier la qualité au profit de la quantité.</p> 
+<p>Le prix à payer pour cette réorientation consistera, sans doute, à baisser la productivité, la question étant de savoir si les acteurs - qu'ils produisent, éditent ou utilisent les textes ainsi élaborés - ont finalement intérêt à sacrifier la qualité au profit de la quantité.</p> 
 
 <p>L'expérience montre en effet que l'approche mécaniste inhérente à
 l'IA ne saurait être suffisante, tant il est vrai qu'un texte est
