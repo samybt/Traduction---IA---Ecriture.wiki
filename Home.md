@@ -12,7 +12,7 @@
 <section><!-- Résumé  -->
 <table>
 <tr>
-<td><b>Résumé :</b></td>
+<td><b>Résumé</b></td>
 </tr>
 <tr>
 <td>
