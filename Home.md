@@ -16,7 +16,7 @@
 </tr>
 <tr>
 <td>
-<p>L'intelligence artificielle appliquée à la traduction a fait des progrès spectaculaires qui séduisent le grand public pour des usages essentiellement ludiques. Face à la demande toujours plus importante de traductions pour accompagner leurs besoins, les professionnels perçoivent l'intérêt potentiel de cette technologie. Celle-ci promet de traiter plus rapidement des volumes de données considérables avec des performances intéressantes. Pous relever les défis posés par les défauts résiduels de la traduction par l'IA, des approches ont été mises en place, avec l'intégration de la post-édition au workflow. Ces approches montrent à leur tour leurs limites. On en expose les raisons et on propose une approche visant à rétablir le niveau de qualité attendu.</p>
+<p>L'intelligence artificielle appliquée à la traduction a fait des progrès spectaculaires qui séduisent le grand public pour des usages essentiellement ludiques. Face à la demande toujours plus importante de traductions pour accompagner leurs besoins, les professionnels perçoivent l'intérêt potentiel de cette technologie. Celle-ci promet de traiter plus rapidement des volumes de données considérables avec des performances intéressantes. Pour relever les défis posés par les défauts résiduels de la traduction par l'IA, des approches ont été mises en place, avec l'intégration de la post-édition au workflow. Ces approches montrent à leur tour leurs limites. On en expose les raisons et on propose une approche visant à rétablir le niveau de qualité attendu.</p>
 </td>
 </tr>
 </table>
@@ -505,7 +505,7 @@ manière incorrecte, l'idée d'un recrutement passé.</p>
 </tr>
 </table>
 <p>Le travers en question, qui consiste à ne considérer un texte
-que comme une suite de segments juxtaposés n'est malheureusement
+que comme une suite de segments juxtaposés, n'est malheureusement
 pas spécifique à l'IA. C'est aussi un défaut contre lequel le
 traducteur humain doit se prémunir et auquel il risque d'être
 exposé, particulièrement lorsqu'il commence à travailler avec des
