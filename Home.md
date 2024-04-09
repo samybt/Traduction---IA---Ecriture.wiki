@@ -524,6 +524,10 @@ outils de mémoire de traduction.</p>
 
 <h2 id="h2-2">En guise de conclusion : revenir aux
 fondamentaux</h2>
+<p>L'expérience montre que l'approche mécaniste inhérente à
+l'IA ne saurait être suffisante, tant il est vrai qu'un texte est
+plus qu'une suite de mots, de segments ou de phrases.</p>
+
 <p>Cette analyse, illustrée par quelques exemples tirés de la
 pratique de la post-édition, souligne le risque de déconvenues chez
 le donneur d'ordre. Celui-ci aura des attentes légitimes qui
@@ -539,16 +543,11 @@ jamais dû cesser d'être, le projet qui lui est confié. Il
 s'emploiera à aborder le texte dans ses composantes textuelles,
 pragmatiques et stylistiques, afin de prendre en compte toute sa
 globalité.</p>
-<p>Un retour aux sources, en quelque sorte, après la "folle époque" de la diffusion de masse de textes de qualité discutable.</p> 
+<p>Le traducteur redeviendrait ainsi pleinement un professionnel de
+l'écriture. Un retour aux sources, en quelque sorte, après la folle époque de la diffusion de masse de textes de qualité discutable à laquelle les uns et les autres ont souvent assisté et parfois participé.</p>
 <p>Le prix à payer pour cette réorientation consistera, sans doute, à baisser la productivité, la question étant de savoir si les acteurs - qu'ils produisent, éditent ou utilisent les textes ainsi élaborés - ont finalement intérêt à sacrifier la qualité au profit de la quantité.</p> 
-
-<p>L'expérience montre en effet que l'approche mécaniste inhérente à
-l'IA ne saurait être suffisante, tant il est vrai qu'un texte est
-plus qu'une suite de mots, de segments ou de phrases. Le traducteur
-gagnerait ainsi à redevenir pleinement un professionnel de
-l'écriture.</p>
-<p>Une évidence que la popularisation des systèmes basés
-sur l'IA risque de faire passer au second plan.</p>
+<p>Dans cet arbitrage, la popularisation récente des systèmes basés
+sur l'IA met les professionnels du texte au défi d'inventer des réponses adéquates.</p>
 </section>
 <section>
 <hr>
