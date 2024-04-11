@@ -539,7 +539,59 @@ globalité.</p>
 l'écriture. Un retour aux sources, en quelque sorte, après la folle époque de la diffusion de masse de textes de qualité discutable à laquelle les uns et les autres ont souvent assisté et parfois participé.</p>
 <p>Le prix à payer pour cette réorientation consistera, sans doute, à baisser la productivité, la question étant de savoir si les acteurs - qu'ils produisent, éditent ou utilisent les textes ainsi élaborés - ont finalement intérêt à sacrifier la qualité au profit de la quantité et à cautionner la précipitation révélée par le choix de la vitesse.</p> 
 <p>Dans cet arbitrage, la popularisation récente des systèmes basés sur l'IA met les professionnels du texte au défi d'inventer des réponses adéquates.</p>
+<p>L'IA a pour sa part abattu ses cartes et a donné une réponse éclairante à notre question.
+
+<p>
+<table class="myTable" border="1" align="center" width="70%">
+<tr>
+<th colspan="2">
+<p>Exemple 9</p>
+</th>
+</tr>
+<tr>
+<td>
+<p>Source :</p>
+</td>
+<td>
+<p><cite>
+<p>Kante R</p>
+<p>Kante L</p>
+<p>Kante O</p>
+<p>Kante U</p></cite></p>
+</td>
+</tr>
+<tr>
+<td>Cible 1 (Deepl) :</td>
+<td>
+<p><cite><p>Arête R</p>
+<p>Chant L</p>
+<p>Arête O</p>
+<p>Chant U</p></cite></p>
+</td>
+</tr>
+<tr>
+<td>Cible 2 (ChatGPT) :</td>
+<td>
+<p><cite>Ces termes semblent être des étiquettes ou des abréviations. Sans plus de contexte, voici quelques traductions possibles :</p>
+
+<p>Kante R : Kanté à droite</p>
+<p>Kante L : Kanté à gauche</p>
+<p>Kante O : Kanté ouvert</p>
+<p>Kante U : Kanté fermé</p>
+</p>Si vous pouvez fournir plus de contexte sur la signification de ces termes, je pourrai peut-être mieux vous aider à les traduire.</cite></p>
+</td>
+<tr>
+<td>Commentaire</td>
+<td>
+<p>Arête droite</p>
+<p>Arête gauche</p>
+<p>Arête supérieure</p>
+<p>Arête inférieure</p></td>
+</tr>
+</table>
+
 </section>
+
 <section>
 <hr>
 <h2 id="h2-4">Références</h2>
