@@ -197,7 +197,7 @@ l'on peut contenter avec des performances inégales, les
 professionnels ont légitimement tendance à avoir des exigences plus
 élevées. L'IA, dont les promoteurs promettent monts et merveilles,
 sera-t-elle à la hauteur ? Pour répondre rapidement : oui, si la
-métrique est d'ordre quantitatif uniquement. Non, dès lors que la
+métrique - vitesse ou volume - est d'ordre quantitatif uniquement. Non, dès lors que la
 qualité entre dans l'équation.</p>
 <p>Mais qu'entend-on par qualité pour un document ?</p>
 <p>Le niveau de qualité d'un document s'apprécie par le biais de son corollaire : les erreurs qui y sont identifiées et que le professionnel de la traduction se doit de caractériser afin de les traiter.</p>
@@ -463,7 +463,7 @@ que pourrait prendre un rédacteur humain.</p>
 <p>Dans la pratique, le traducteur qui s'engage dans cette tâche pour appliquer sa stratégie va recourir à un certain nombre d'utilitaires, intégrés, depuis quelques années, aux logiciels de TAO (la traduction assistée par ordinateur) qu'il utilise par ailleurs pour la traduction "classique".</p>
 <p>Ces utilitaires, chargés d'assister le traducteur dans des tâches de contrôle qualité sont, à première vue, perfectionnés : ils parviennent généralement à détecter dans une traduction des erreurs de différentes natures, le plus souvent formelles, qui sont affublées d'un degré de criticité, allant de l'avertissement à l'erreur mineure ou critique.</p>
 <p>
-Pour autant, les failles de l'ordre du discours, du niveau de langue, de la pragmatique, ou encore de la cohérence textuelle, qui sont précisément celles dont la résolution est la plus délicate, restent hors du champ de compétence de ces utilitaires.</p>
+Pour autant, les failles de l'ordre du discours, du niveau de langue, de la pragmatique, ou encore de la cohérence textuelle, qui sont précisément celles dont la résolution est la plus délicate, restent en dehors du champ de compétence de ces utilitaires.</p>
 
 
 <p>Une erreur générée par l'IA, comme celle illustrée ci-après, toute insignifiante qu'elle puisse paraître, constitue en effet un défi de taille pour le traducteur qui se reposerait exclusivement sur les utilitaires de contrôle qualité qui forment sa boîte à outils.</p>
@@ -537,7 +537,7 @@ pragmatiques et stylistiques, afin de prendre en compte toute sa
 globalité.</p>
 <p>Le traducteur redeviendrait ainsi pleinement un professionnel de
 l'écriture. Un retour aux sources, en quelque sorte, après la folle époque de la diffusion de masse de textes de qualité discutable à laquelle les uns et les autres ont souvent assisté et parfois participé.</p>
-<p>Le prix à payer pour cette réorientation consistera, sans doute, à baisser la productivité, la question étant de savoir si les acteurs - qu'ils produisent, éditent ou utilisent les textes ainsi élaborés - ont finalement intérêt à sacrifier la qualité au profit de la quantité et à cautionner la précipitation révélée par le choix de la vitesse.</p> 
+<p>Le prix à payer pour cette réorientation consistera, sans doute, à revoir à la baisse la productivité, la question étant de savoir si les acteurs - qu'ils produisent, éditent ou utilisent les textes ainsi élaborés - ont finalement intérêt à sacrifier la qualité au profit de la quantité et à cautionner la précipitation révélée par le choix de la vitesse.</p> 
 <p>Dans cet arbitrage, la popularisation récente des systèmes basés sur l'IA met les professionnels du texte au défi d'inventer des réponses adéquates.</p>
 <p>L'IA a pour sa part abattu ses cartes et a donné une réponse éclairante à notre question.
 
