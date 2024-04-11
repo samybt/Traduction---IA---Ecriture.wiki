@@ -412,7 +412,7 @@ original allemand.</p>
 
 <p>Ce point constitue un problème plus général, dont le professionnel du texte perçoit l'importance et les conséquences potentiellement négatives.</p>
 <p>De plus en plus en effet, on constate, pour la déplorer, une augmentation du volume de productions médiocres, du point de vue de la qualité de la langue, car générées par l'IA et livrées telles quelles au public, par exemple sur le Web, polluant le corpus que constituent ces textes diffusés sur les réseaux (<a href=
-"#ref-8">[8]</a>).</p>
+"#ref-7">[7]</a>).</p>
 <p>Une consultation rapide des innombrables catalogues de produits présents sur la toile, publiés par les acteurs du commerce, et non des moindres, illustre cet état de fait et permet de constater des anomalies invraisemblables et malheureusement systématiques.</p>
  <p>Cette dégradation de la qualité des textes publiés a certes été reconnue, en particulier par les grands acteurs du e-commerce. Ceux-ci utilisaient déjà massivement l'IA dans le cadre de l'élaboration des versions internationalisées de leurs catalogues. Instruits par les contre-performances de ces systèmes, ils font ensuite appel, ponctuellement, à la post-édition, pour tenter de remédier au désastre programmé. Pour autant, les efforts consentis au moyen de ces actions correctrices ne sont pas concluants, dans la mesure où les textes qui sont traités aux différentes étapes, que ce soit par l'IA, ou par les agents humains quels qu'ils soient, sont trop souvent insuffisants. C'est ainsi que les failles se propagent, comme cela a été illustré dans les exemples précités.
 </p>
@@ -426,7 +426,7 @@ le rôle assigné au traducteur humain consiste à identifier et à
 corriger les erreurs afin de relever la qualité à un niveau convenu
 entre le donneur d'ordre et le prestataire.</p>
 <p>C'est la finalité de la tâche de post-édition.</p>
-<p>Il s'agit là, "simplement", d'évaluer la qualité d'une traduction, une tâche humaine qualifiée avec lucidité de "subjective et difficile" (<a href="#ref-7">[7]</a>),  et d'en corriger les défauts.
+<p>Il s'agit là, "simplement", d'évaluer la qualité d'une traduction, une tâche humaine qualifiée avec lucidité de "subjective et difficile" (<a href="#ref-8">[8]</a>),  et d'en corriger les défauts.
 
 Celle-ci se décline habituellement en 2 variantes : une version légère (light),
 lorsqu'il est convenu qu'une qualité finale inférieure aux
