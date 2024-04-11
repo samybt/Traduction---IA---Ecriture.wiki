@@ -428,7 +428,7 @@ entre le donneur d'ordre et le prestataire.</p>
 <p>C'est la finalité de la tâche de post-édition.</p>
 <p>Il s'agit là, "simplement", d'évaluer la qualité d'une traduction, une tâche humaine qualifiée avec lucidité de "subjective et difficile" (<a href="#ref-8">[8]</a>),  et d'en corriger les défauts.
 
-Celle-ci se décline habituellement en 2 variantes : une version légère (light),
+La post-édition se décline habituellement en 2 variantes : une version légère (light),
 lorsqu'il est convenu qu'une qualité finale inférieure aux
 standards habituels est tolérée. La post-édition peut aussi être
 complète (full) lorsqu'en principe le niveau de qualité doit être
