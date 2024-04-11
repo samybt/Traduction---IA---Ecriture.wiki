@@ -157,7 +157,7 @@ essor ces 30 dernières années : les industries de la langue.</p>
 des gains de productivité induits par la mise en place de ces
 outils. S'agissant des volumes, exprimés en nombre de mots
 produits, j'ai pu passer en l'espace de 20 ans, de quelques 100 000
-mots/annuels à près du double, toutes activités - de traduction ou
+mots annuels à près du double, toutes activités - de traduction ou
 de relecture - confondues.</p>
 <h4 id="h4-2">Etat des lieux : du côté de la demande</h4>
 <p>Du côté de la demande en revanche, c'est effectivement le volume qui est un enjeu central pour les acteurs globaux
