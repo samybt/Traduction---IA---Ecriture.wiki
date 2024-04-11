@@ -80,11 +80,11 @@ contexto de esta obra y de su inspiración para la novela?<br>
 <b>ChatGPT</b><br>
 Global Voices (GV) : Votre travail, Simone Veil, L'immortelle, sera
 publié le 27 juin 2018 aux Éditions Marabulles. Pouvez-vous nous
-parler du contexte de cette œuvre et de ce qui vous a inspiré pour
+parler du contexte de cette oeuvre et de ce qui vous a inspiré pour
 le roman ? Pascal Bresson (PB) : L'idée de cette bande dessinée est
 née de mon admiration pour Simone Veil en tant que personnalité
 publique, mais aussi de mon désir de mettre en lumière son parcours
-exceptionnel, souvent méconnu du grand public. Avec cette œuvre, je
+exceptionnel, souvent méconnu du grand public. Avec cette oeuvre, je
 souhaite rendre hommage à son combat pour les droits de l'homme et
 des femmes, ainsi qu'à son courage face aux épreuves de sa vie,
 notamment son expérience tragique dans les camps de concentration
@@ -99,7 +99,7 @@ Merci de traduire ce passage en français et rien d'autre :<br>
 <b>ChatGPT</b><br>
 Global Voices (GV) : Votre travail, Simone Veil, L'immortelle, sera
 publié le 27 juin 2018 aux Éditions Marabulles. Pouvez-vous nous
-parler du contexte de cette œuvre et de ce qui vous a inspiré pour
+parler du contexte de cette oeuvre et de ce qui vous a inspiré pour
 la novela ?</cite></p>
 </td>
 </tr>
@@ -411,7 +411,8 @@ original allemand.</p>
 </table>
 
 <p>Ce point constitue un problème plus général, dont le professionnel du texte perçoit l'importance et les conséquences potentiellement négatives.</p>
-<p>De plus en plus en effet, on constate, pour la déplorer, une augmentation du volume de productions médiocres, du point de vue de la qualité de la langue, car générées par l'IA et livrées telles quelles au public, par exemple sur le Web, polluant le corpus que constituent ces textes diffusés sur les réseaux (<a href="#ref-7">[7]</a>).</p>
+<p>De plus en plus en effet, on constate, pour la déplorer, une augmentation du volume de productions médiocres, du point de vue de la qualité de la langue, car générées par l'IA et livrées telles quelles au public, par exemple sur le Web, polluant le corpus que constituent ces textes diffusés sur les réseaux (<a href=
+"#ref-8">[8]</a>).</p>
 <p>Une consultation rapide des innombrables catalogues de produits présents sur la toile, publiés par les acteurs du commerce, et non des moindres, illustre cet état de fait et permet de constater des anomalies invraisemblables et malheureusement systématiques.</p>
  <p>Cette dégradation de la qualité des textes publiés a certes été reconnue, en particulier par les grands acteurs du e-commerce. Ceux-ci utilisaient déjà massivement l'IA dans le cadre de l'élaboration des versions internationalisées de leurs catalogues. Instruits par les contre-performances de ces systèmes, ils font ensuite appel, ponctuellement, à la post-édition, pour tenter de remédier au désastre programmé. Pour autant, les efforts consentis au moyen de ces actions correctrices ne sont pas concluants, dans la mesure où les textes qui sont traités aux différentes étapes, que ce soit par l'IA, ou par les agents humains quels qu'ils soient, sont trop souvent insuffisants. C'est ainsi que les failles se propagent, comme cela a été illustré dans les exemples précités.
 </p>
@@ -424,8 +425,10 @@ les erreurs de l'IA</h4>
 le rôle assigné au traducteur humain consiste à identifier et à
 corriger les erreurs afin de relever la qualité à un niveau convenu
 entre le donneur d'ordre et le prestataire.</p>
-<p>C'est la finalité de la tâche de post-édition. Celle-ci se
-décline habituellement en 2 variantes : une version légère (light),
+<p>C'est la finalité de la tâche de post-édition.</p>
+<p>Il s'agit là, "simplement", d'évaluer la qualité d'une traduction, une tâche humaine qualifiée avec lucidité de "subjective et difficile" (<a href="#ref-7">[7]</a>),  et d'en corriger les défauts.
+
+Celle-ci se décline habituellement en 2 variantes : une version légère (light),
 lorsqu'il est convenu qu'une qualité finale inférieure aux
 standards habituels est tolérée. La post-édition peut aussi être
 complète (full) lorsqu'en principe le niveau de qualité doit être
@@ -479,7 +482,7 @@ Pour autant, les failles de l'ordre du discours, du niveau de langue, de la prag
 <p><cite>La réalisation de tels services repose, de manière
 analogue aux tâches qui devront être réalisées par l'agent faisant
 l'objet du présent recrutement, sur des capacités et des
-compétences d'organisation communes (…)</cite></p>
+compétences d'organisation communes (...)</cite></p>
 </td>
 </tr>
 <tr>
@@ -535,8 +538,7 @@ globalité.</p>
 <p>Le traducteur redeviendrait ainsi pleinement un professionnel de
 l'écriture. Un retour aux sources, en quelque sorte, après la folle époque de la diffusion de masse de textes de qualité discutable à laquelle les uns et les autres ont souvent assisté et parfois participé.</p>
 <p>Le prix à payer pour cette réorientation consistera, sans doute, à baisser la productivité, la question étant de savoir si les acteurs - qu'ils produisent, éditent ou utilisent les textes ainsi élaborés - ont finalement intérêt à sacrifier la qualité au profit de la quantité et à cautionner la précipitation révélée par le choix de la vitesse.</p> 
-<p>Dans cet arbitrage, la popularisation récente des systèmes basés
-sur l'IA met les professionnels du texte au défi d'inventer des réponses adéquates.</p>
+<p>Dans cet arbitrage, la popularisation récente des systèmes basés sur l'IA met les professionnels du texte au défi d'inventer des réponses adéquates.</p>
 </section>
 <section>
 <hr>
@@ -553,11 +555,13 @@ https://www.consilium.europa.eu/media/65104/2022-annual-activity-report-of-the-t
 https://commission.europa.eu/system/files/2023-06/DGT_AAR_2022_en.pdf</a></li>
 <li><a id="ref-6">[6]
 https://wt-public.emm4u.eu/Resources/DGT-TM_Statistics.pdf</a></li>
-<li><a id="ref-7">[7]
-https://arxiv.org/abs/2401.05749</a></li></ul>
+<li><a id="ref-7">[7] https://arxiv.org/abs/2401.05749</a></li>
+<li><a id="ref-8">[8] https://coria-taln-2023.sciencesconf.org/460910</li>
+</ul>
 </section>
 <section><!-- Licence  -->
 <p xmlns:cc="http://creativecommons.org/ns#" xmlns:dct="http://purl.org/dc/terms/"><a property="dct:title" rel="cc:attributionURL" href="https://github.com/samybt/Traduction---IA---Ecriture/wiki">Traduction, IA, écriture</a> by <a rel="cc:attributionURL dct:creator" property="cc:attributionName" href="https://www.linkedin.com/in/samy-boutayeb/">Samy Boutayeb</a> is licensed under <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/?ref=chooser-v1" target="_blank" rel="license noopener noreferrer" style="display:inline-block;">CC BY-NC-ND 4.0<img style="height:22px!important;margin-left:3px;vertical-align:text-bottom;" src="https://mirrors.creativecommons.org/presskit/icons/cc.svg?ref=chooser-v1"><img style="height:22px!important;margin-left:3px;vertical-align:text-bottom;" src="https://mirrors.creativecommons.org/presskit/icons/by.svg?ref=chooser-v1"><img style="height:22px!important;margin-left:3px;vertical-align:text-bottom;" src="https://mirrors.creativecommons.org/presskit/icons/nc.svg?ref=chooser-v1"><img style="height:22px!important;margin-left:3px;vertical-align:text-bottom;" src="https://mirrors.creativecommons.org/presskit/icons/nd.svg?ref=chooser-v1"></a></p>
 </section>
 </body>
 </html>
+
