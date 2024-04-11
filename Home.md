@@ -140,7 +140,7 @@ professionnel en particulier, sont mises en concurrence.</p>
 <p>C'est sur le plan quantitatif que la traduction automatique puis
 l'IA l'emportent sur l'humain, avec des "débits" qui reflètent un
 volume brut (en signes, mots, ou pages) imbattable pour une unité
-de temps donnée. Les performances atteintes par la machine
+de temps donnée. Les performances brutes atteintes par la machine
 dépassent en effet très largement les capacités, forcément
 limitées, du traducteur humain. Si celui-ci est capable de
 produire, dans des conditions optimales, près de 4000 à 5000 mots
@@ -534,7 +534,7 @@ pragmatiques et stylistiques, afin de prendre en compte toute sa
 globalité.</p>
 <p>Le traducteur redeviendrait ainsi pleinement un professionnel de
 l'écriture. Un retour aux sources, en quelque sorte, après la folle époque de la diffusion de masse de textes de qualité discutable à laquelle les uns et les autres ont souvent assisté et parfois participé.</p>
-<p>Le prix à payer pour cette réorientation consistera, sans doute, à baisser la productivité, la question étant de savoir si les acteurs - qu'ils produisent, éditent ou utilisent les textes ainsi élaborés - ont finalement intérêt à sacrifier la qualité au profit de la quantité.</p> 
+<p>Le prix à payer pour cette réorientation consistera, sans doute, à baisser la productivité, la question étant de savoir si les acteurs - qu'ils produisent, éditent ou utilisent les textes ainsi élaborés - ont finalement intérêt à sacrifier la qualité au profit de la quantité et à cautionner la précipitation révélée par le choix de la vitesse.</p> 
 <p>Dans cet arbitrage, la popularisation récente des systèmes basés
 sur l'IA met les professionnels du texte au défi d'inventer des réponses adéquates.</p>
 </section>
@@ -556,6 +556,8 @@ https://wt-public.emm4u.eu/Resources/DGT-TM_Statistics.pdf</a></li>
 <li><a id="ref-7">[7]
 https://arxiv.org/abs/2401.05749</a></li></ul>
 </section>
+<section><!-- Licence  -->
 <p xmlns:cc="http://creativecommons.org/ns#" xmlns:dct="http://purl.org/dc/terms/"><a property="dct:title" rel="cc:attributionURL" href="https://github.com/samybt/Traduction---IA---Ecriture/wiki">Traduction, IA, écriture</a> by <a rel="cc:attributionURL dct:creator" property="cc:attributionName" href="https://www.linkedin.com/in/samy-boutayeb/">Samy Boutayeb</a> is licensed under <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/?ref=chooser-v1" target="_blank" rel="license noopener noreferrer" style="display:inline-block;">CC BY-NC-ND 4.0<img style="height:22px!important;margin-left:3px;vertical-align:text-bottom;" src="https://mirrors.creativecommons.org/presskit/icons/cc.svg?ref=chooser-v1"><img style="height:22px!important;margin-left:3px;vertical-align:text-bottom;" src="https://mirrors.creativecommons.org/presskit/icons/by.svg?ref=chooser-v1"><img style="height:22px!important;margin-left:3px;vertical-align:text-bottom;" src="https://mirrors.creativecommons.org/presskit/icons/nc.svg?ref=chooser-v1"><img style="height:22px!important;margin-left:3px;vertical-align:text-bottom;" src="https://mirrors.creativecommons.org/presskit/icons/nd.svg?ref=chooser-v1"></a></p>
+</section>
 </body>
 </html>
