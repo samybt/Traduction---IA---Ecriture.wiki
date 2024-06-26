@@ -112,7 +112,7 @@ la novela ?</cite></p>
 attentes initiales : il ajoute, de sa propre initiative, un
 paragraphe supplémentaire, omet de traduire un mot ("<cite>novela</cite>") et
 reformule la note de l'éditeur lorsque celui-ci précise, dans le
-texte français, la sens du mot "<cite>Immortel</cite>".</p>
+texte français, le sens du mot "<cite>Immortel</cite>".</p>
 </td>
 </tr>
 </table>
