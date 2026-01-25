@@ -37,7 +37,7 @@ L’allemand, en particulier, a eu, pendant longtemps, cette réputation d’êt
 
 <p>Impressionnant ? En apparence, en tout cas.
 
-<p>En effet, d'une phrase assassine et factuellement fausse, l'IA contredit contre toute évidence la réalité, alors que "Théâtre des Nations" titrait, dans un compte-rendu sur la représentation théâtrale : "Paris applaudit Brecht", illustration à l'appui :
+<p>En effet, d'une phrase assassine et factuellement fausse, l'IA contredit contre toute évidence la réalité, alors que le "Théâtre des Nations" titrait, dans un compte-rendu sur la représentation théâtrale : "Paris applaudit Brecht", illustration à l'appui :
 
 ![Brecht 1955 Paris 2](https://github.com/user-attachments/assets/002c5a9e-f1dc-4ed5-b8c1-e67612248a3b)
 <p>
