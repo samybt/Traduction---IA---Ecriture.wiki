@@ -37,7 +37,7 @@ L’allemand, en particulier, a eu, pendant longtemps, cette réputation d’êt
 
 <p>Impressionnant ? En apparence, en tout cas.
 
-<p>En effet, d'une phrase assassine et factuellement fausse, l'IA contredit contre toute évidence la réalité, alors que le "Théâtre des Nations" titrait, dans un compte-rendu sur la représentation théâtrale : "Paris applaudit Brecht", illustration à l'appui :
+<p>En effet, forgeant dans le titre une phrase assassine et factuellement fausse, l'IA contredit contre toute évidence la réalité, alors que le "Théâtre des Nations", mieux informé, titrait, dans un compte-rendu sur la représentation théâtrale : "Paris applaudit Brecht". Illustration à l'appui, corroborant l'article contemporain, tiré du quotidien est-allemand "Neue Zeit" :
 
 ![Brecht 1955 Paris 2](https://github.com/user-attachments/assets/002c5a9e-f1dc-4ed5-b8c1-e67612248a3b)
 <p>
@@ -45,7 +45,7 @@ L’allemand, en particulier, a eu, pendant longtemps, cette réputation d’êt
 </p>
 
 
-<p>N'en déplaise à l'interprétation fantaisiste que donne l'IA, le dramaturge était bien vivant, lorsque l'article était publié :
+<p>N'en déplaise à l'interprétation fantaisiste que donne l'IA, le dramaturge était donc bien vivant, lorsque l'article a été publié :
 </p>
 <p>
 
@@ -100,7 +100,7 @@ L’allemand, en particulier, a eu, pendant longtemps, cette réputation d’êt
 <td>... rief die Künstler ... immer wieder auf die Bühne</td>
 <td>... ont appelé les artistes ... à se mobiliser à maintes reprises</td>
 <td>rappelaient sans cesse sur scène les artistes</td>
-<td>... les artistes ... ont été rappelés de plusieurs fois</td>
+<td>... les artistes ... ont été rappelés plusieurs fois</td>
 </tr>
 <tr>
 <td>Theaterbericht</td>
