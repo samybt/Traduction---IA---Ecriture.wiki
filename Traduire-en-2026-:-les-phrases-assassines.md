@@ -24,6 +24,7 @@ la compagnie théâtrale fondée par le dramaturge allemand Bertolt Brecht ([2])
 </p>
 
 <img width="50%" alt="Neue Zeit 23-06-1955" src="https://github.com/user-attachments/assets/cd5c651e-c5b8-4408-b530-7e687b9a6635" />
+<p>
 (Neue Zeit, 23/06/1955)
 
 
