@@ -17,10 +17,7 @@ L’allemand, en particulier, a eu, pendant longtemps, cette réputation d’êt
 <p>Pour en juger, examinons de quoi est capable “TranslateGemma” ([1]), le tout récent outil de traduction de Google, présenté en janvier 2026, et qui promet de rivaliser avec les modèles d’OpenAI.
 </p>
 
-<p>Prenons un article de la presse allemande (Neue Zeit, 23/06/1955), relatant la tournée à Paris du Berliner Ensemble, 
-</p>
-<p>
-la compagnie théâtrale fondée par le dramaturge allemand Bertolt Brecht ([2]), lors de la représentation de sa pièce “Le cercle de craie caucasien” lors du Festival International d'Art Dramatique ([3]).
+<p>Prenons un article de la presse allemande (Neue Zeit, 23/06/1955), relatant la tournée à Paris du Berliner Ensemble, la compagnie théâtrale fondée par le dramaturge allemand Bertolt Brecht ([2]), lors de la représentation de sa pièce “Le cercle de craie caucasien” lors du Festival International d'Art Dramatique ([3]).
 </p>
 
 <img width="50%" alt="Neue Zeit 23-06-1955" src="https://github.com/user-attachments/assets/cd5c651e-c5b8-4408-b530-7e687b9a6635" />
