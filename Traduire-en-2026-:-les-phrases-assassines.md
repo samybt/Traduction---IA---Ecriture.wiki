@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8" />
+<title>Traduire en 2026 : les phrases assassines</title>
+</head>
+<body>
+<H1>Traduire en 2026 : les phrases assassines</H1>
+<p>Les langues étrangères, c’est trop dur, à ce qu’il paraît. C'est le jugement porté, peu ou prou, sur toutes les langues.
+<p>
+L’allemand, en particulier, a eu, pendant longtemps, cette réputation d’être une langue difficile.
+</p>
+<p>On entend d’ailleurs parfois l’affirmation : “<em>Deutsche Sprache, schwere Sprache</em>” (Langue allemande, langue difficile) qui semble une évidence, faute d’argumentation.
+</p>
+<p>Peut-on pour autant se reposer en toute confiance sur des outils récents comme l’intelligence artificielle (IA) loués à grand renfort de marketing, pour répondre aux besoins de la traduction ?
+</p>
+
+<p>Pour en juger, examinons de quoi est capable “TranslateGemma” ([1]), le tout récent outil de traduction de Google, présenté en janvier 2026, et qui promet de rivaliser avec les modèles d’OpenAI.
+</p>
+
+<p>Prenons un article de la presse allemande (Neue Zeit, 23/06/1955), relatant la tournée à Paris du Berliner Ensemble, 
+</p>
+<p>
+la compagnie théâtrale fondée par le dramaturge allemand Bertolt Brecht ([2]), lors de la représentation de sa pièce “Le cercle de craie caucasien” lors du Festival International d'Art Dramatique ([3]).
+</p>
+
+<img src="Neue Zeit 23-06-1955.png"  width="50%" alt="Neue Zeit, 23/06/1955">
+
+
+<p>Voici ce que produit TranslateGemma ([1]) :
+
+
+<p>
+<table align="center"><em><strong>Paris célèbre la mort de Bertolt Brecht</strong>
+
+<p>Le Théâtre Sarah Bernhardt de Paris a accueilli avec enthousiasme l'ensemble de Berlin qui, avec "Le cercle de crayon du Caucase" de Brecht, a été invité au IIe Festival international du théâtre. Des personnalités de la vie culturelle, telles que Louis Aragon, Jean-Paul Sartre, Albert Camus, Gérard Philipe et Marcel Marceau, étaient présentes à la première. Des applaudissements furieux ont appelé les artistes autour d'Hélène Weigel à se mobiliser à maintes reprises. Le public parisien a acclamé avec enthousiasme Bert Brecht, qui, depuis sa loge, a remercié pour les applaudissements.
+<p>"Bert Brecht a remporté un grand succès avec son cercle de crayons du Caucase, confirmant l'impression forte qu'il avait laissée l'année précédente avec 'Mère Courage', écrit l'agence de presse AFP dans son reportage théâtral. En général, les représentations de l'Opéra de Pékin et de l'Ensemble de Berlin sont considérées comme les points culminants des festivals de théâtre de cette année.
+</em>
+</table>
+
+<p>Impressionnant ? En apparence, en tout cas.
+
+<p>En effet, d'une phrase assassine et factuellement fausse, l'IA contredit contre toute évidence la réalité, alors que "Théâtre des Nations" titrait, dans un compte-rendu sur la représentation théâtrale : "Paris applaudit Brecht", illustration à l'appui :
+
+<p><img src="Brecht 1955 Paris 2.jpg"  width="50%" alt="Brecht, Paris, 1955">
+
+
+<p>N'en déplaise à l'interprétation fantaisiste que donne l'IA, le dramaturge était bien vivant, lorsque l'article était publié :
+</p>
+
+<p><img src="Brecht 1955 Paris 1.jpg"  width="50%" alt="Brecht (2e à partir de la gauche), Paris, 1955">
+</p>
+
+<p>Son décès surviendra en 1956 :
+</p>
+
+<p><img src="Berliner Zeitung 16-08-1956_1.png"  width="50%" alt="Berliner Zeitung, 16/08/1956">
+</p>
+<p>(Berliner Zeitung, 16/08/1956)
+</p>
+
+<p>Inutile de s'étendre sur les maladresses du modèle de langue, qui sont partagées avec d'autres IA, comme "ChatGPT Translate" :
+</p>
+
+<p>
+<table border="1">
+<tr>
+<td><strong>Original</strong></td>
+<td><strong>Translate Gemma</strong></td>
+<td><strong>GhatGPT Translate</strong></td>
+<td><strong>Traduction humaine</strong></td>
+</tr>
+<tr>
+<td>Paris feiert Bertolt Brecht</td>
+<td>Paris célèbre la mort de Bertolt Brecht</td>
+<td>Paris célèbre Bertolt Brecht</td>
+<td>Paris applaudit Bertolt Brecht</td>
+</tr>
+<tr>
+<td>das Berliner Ensemble</td>
+<td>l'ensemble de Berlin</td>
+<td>Berliner Ensemble</td>
+<td>Berliner Ensemble</td>
+</tr>
+</tr>
+<tr>
+<td>der kaukasische Kreidekreis</td>
+<td>le cercle de crayon(s) du Caucase</td>
+<td>Le Cercle de craie caucasien</td>
+<td>le Cercle de craie caucasien</td>
+</tr>
+<tr>
+<td>Stürmischer Beifall</td>
+<td>des applaudissements furieux</td>
+<td>des applaudissements tempétueux</td>
+<td>abondamment ovationnés</td>
+</tr>
+<tr>
+<td>... rief die Künstler ... immer wieder auf die Bühne</td>
+<td>... ont appelé les artistes ... à se mobiliser à maintes reprises</td>
+<td>rappelaient sans cesse sur scène les artistes</td>
+<td>... les artistes ... ont été rappelés de plusieurs fois</td>
+</tr>
+<tr>
+<td>Theaterbericht</td>
+<td>reportage théâtral</td>
+<td>compte rendu théâtral</td>
+<td>article</td>
+</tr>
+<tr>
+<td>Höhepunkte</td>
+<td>points culminants</td>
+<td>temps forts</td>
+<td>temps forts</td>
+</tr>
+<tr>
+<td>Internationale Theaterfestspiele</td>
+<td>Festival international du théâtre</td>
+<td>Festival international de théâtre</td>
+<td>Festival International d'Art Dramatique </td>
+</tr>
+</table>
+<p>
+</p>
+
+<p>En conclusion, et nous le constatons dans notre pratique des langues, utiliser un outil comme l'IA pour traduire ce n'est pas une pratique anodine.
+</p>
+<p>Mais une utilisation non raisonnée est-elle judicieuse, lorsque ces outils persistent à “halluciner” et multiplient les bévues ?
+</p>
+<p>Ils contribuent en effet à la diffusion d'un "junk language" ([4]), mélange de discours médiocres, tant sur le plan de la forme que des contenus.
+</p>
+<H2>Références</H2>
+<p>[1] https://blog.google/innovation-and-ai/technology/developers-tools/translategemma/
+<p>[2] https://www.akademie-der-kuenste.eu/de/archiv/archivabteilungen/bertolt-brecht-archiv/
+<p>[3] https://lesarchivesduspectacle.net/o/14499-Theatre-Sarah-Bernhardt/Saison:1954
+<p>[4] "Junk Language - Our Everyday Life is Swamped with Linguistic Trash", 04/05/2004, https://cafeamericainmag.com/junk-language/
+</section>
+<section><!-- Licence  -->
+<p xmlns:cc="http://creativecommons.org/ns#" xmlns:dct="http://purl.org/dc/terms/"><a property="dct:title" rel="cc:attributionURL" href="https://github.com/samybt/Traduction : les phrases assassines/wiki">Traduction, IA, écriture</a> by <a rel="cc:attributionURL dct:creator" property="cc:attributionName" href="https://www.linkedin.com/in/samy-boutayeb/">Samy Boutayeb</a> is licensed under <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/?ref=chooser-v1" target="_blank" rel="license noopener noreferrer" style="display:inline-block;">CC BY-NC-ND 4.0<img style="height:22px!important;margin-left:3px;vertical-align:text-bottom;" src="https://mirrors.creativecommons.org/presskit/icons/cc.svg?ref=chooser-v1"><img style="height:22px!important;margin-left:3px;vertical-align:text-bottom;" src="https://mirrors.creativecommons.org/presskit/icons/by.svg?ref=chooser-v1"><img style="height:22px!important;margin-left:3px;vertical-align:text-bottom;" src="https://mirrors.creativecommons.org/presskit/icons/nc.svg?ref=chooser-v1"><img style="height:22px!important;margin-left:3px;vertical-align:text-bottom;" src="https://mirrors.creativecommons.org/presskit/icons/nd.svg?ref=chooser-v1"></a></p>
+</section>
+</body>
+</html>
