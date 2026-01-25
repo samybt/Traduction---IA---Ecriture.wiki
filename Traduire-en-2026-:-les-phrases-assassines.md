@@ -2,7 +2,6 @@
 <html>
 <head>
 <meta charset="utf-8"/>
-<title>Traduire en 2026 : les phrases assassines</title>
 </head>
 <body>
 <H1>Traduire en 2026 : les phrases assassines</H1>
