@@ -24,11 +24,11 @@ L’allemand, en particulier, a eu, pendant longtemps, cette réputation d’êt
 la compagnie théâtrale fondée par le dramaturge allemand Bertolt Brecht ([2]), lors de la représentation de sa pièce “Le cercle de craie caucasien” lors du Festival International d'Art Dramatique ([3]).
 </p>
 
-<img src="Neue Zeit 23-06-1955.png"  width="50%" alt="Neue Zeit, 23/06/1955">
+<img width="50%" alt="Neue Zeit 23-06-1955" src="https://github.com/user-attachments/assets/cd5c651e-c5b8-4408-b530-7e687b9a6635" />
+(Neue Zeit, 23/06/1955)
 
 
 <p>Voici ce que produit TranslateGemma ([1]) :
-
 
 <p>
 <table align="center"><em><strong>Paris célèbre la mort de Bertolt Brecht</strong>
@@ -42,20 +42,24 @@ la compagnie théâtrale fondée par le dramaturge allemand Bertolt Brecht ([2])
 
 <p>En effet, d'une phrase assassine et factuellement fausse, l'IA contredit contre toute évidence la réalité, alors que "Théâtre des Nations" titrait, dans un compte-rendu sur la représentation théâtrale : "Paris applaudit Brecht", illustration à l'appui :
 
-<p><img src="Brecht 1955 Paris 2.jpg"  width="50%" alt="Brecht, Paris, 1955">
+![Brecht 1955 Paris 2](https://github.com/user-attachments/assets/002c5a9e-f1dc-4ed5-b8c1-e67612248a3b)
+<p>
+(Brecht, Paris, 1955)
+</p>
 
 
 <p>N'en déplaise à l'interprétation fantaisiste que donne l'IA, le dramaturge était bien vivant, lorsque l'article était publié :
 </p>
+<p>
 
-<p><img src="Brecht 1955 Paris 1.jpg"  width="50%" alt="Brecht (2e à partir de la gauche), Paris, 1955">
+![Brecht 1955 Paris 1](https://github.com/user-attachments/assets/b2b07c4e-709c-43ad-b4d7-998cbd3c905e)
+(Brecht, 2e à partir de la gauche, Paris, 1955)
 </p>
 
 <p>Son décès surviendra en 1956 :
 </p>
 
-<p><img src="Berliner Zeitung 16-08-1956_1.png"  width="50%" alt="Berliner Zeitung, 16/08/1956">
-</p>
+<img width="1411" width="50%" alt="Berliner Zeitung 16-08-1956_1" src="https://github.com/user-attachments/assets/d5effee8-9a24-471b-8816-327f59666862" />
 <p>(Berliner Zeitung, 16/08/1956)
 </p>
 
