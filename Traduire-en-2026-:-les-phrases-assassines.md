@@ -29,10 +29,13 @@ L’allemand, en particulier, a eu, pendant longtemps, cette réputation d’êt
 
 <p>
 <table align="center"><em><strong>Paris célèbre la mort de Bertolt Brecht</strong>
-
-<p>Le Théâtre Sarah Bernhardt de Paris a accueilli avec enthousiasme l'ensemble de Berlin qui, avec "Le cercle de crayon du Caucase" de Brecht, a été invité au IIe Festival international du théâtre. Des personnalités de la vie culturelle, telles que Louis Aragon, Jean-Paul Sartre, Albert Camus, Gérard Philipe et Marcel Marceau, étaient présentes à la première. Des applaudissements furieux ont appelé les artistes autour d'Hélène Weigel à se mobiliser à maintes reprises. Le public parisien a acclamé avec enthousiasme Bert Brecht, qui, depuis sa loge, a remercié pour les applaudissements.
+<tr>
+<td>
+Le Théâtre Sarah Bernhardt de Paris a accueilli avec enthousiasme l'ensemble de Berlin qui, avec "Le cercle de crayon du Caucase" de Brecht, a été invité au IIe Festival international du théâtre. Des personnalités de la vie culturelle, telles que Louis Aragon, Jean-Paul Sartre, Albert Camus, Gérard Philipe et Marcel Marceau, étaient présentes à la première. Des applaudissements furieux ont appelé les artistes autour d'Hélène Weigel à se mobiliser à maintes reprises. Le public parisien a acclamé avec enthousiasme Bert Brecht, qui, depuis sa loge, a remercié pour les applaudissements.
 <p>"Bert Brecht a remporté un grand succès avec son cercle de crayons du Caucase, confirmant l'impression forte qu'il avait laissée l'année précédente avec 'Mère Courage', écrit l'agence de presse AFP dans son reportage théâtral. En général, les représentations de l'Opéra de Pékin et de l'Ensemble de Berlin sont considérées comme les points culminants des festivals de théâtre de cette année.
 </em>
+</td>
+</tr>
 </table>
 
 <p>Impressionnant ? En apparence, en tout cas.
@@ -60,16 +63,19 @@ L’allemand, en particulier, a eu, pendant longtemps, cette réputation d’êt
 <p>(Berliner Zeitung, 16/08/1956)
 </p>
 
-<p>Inutile de s'étendre sur les maladresses du modèle de langue, qui sont partagées avec d'autres IA, comme "ChatGPT Translate" :
+<p>Inutile de s'étendre sur les maladresses du modèle de langue, qui sont partagées avec d'autres IA, comme "ChatGPT Translate", dont voici la production :
 </p>
 
 <p>
 <table align="center"><em><strong>Paris célèbre Bertolt Brecht</strong>
-
-<p>Au Théâtre Sarah Bernhardt à Paris, le Berliner Ensemble a été célébré avec enthousiasme, venu présenter la pièce de Brecht « Le Cercle de craie caucasien » dans le cadre des IIe Festival international de théâtre. Des personnalités éminentes de la vie culturelle, telles que Louis Aragon, Jean-Paul Sartre, Albert Camus, Gérard Philipe et Marcel Marceau, avaient assisté à la première. Des applaudissements tempétueux rappelaient sans cesse sur scène les artistes autour d’Hélène Weigel. Le public parisien acclama avec ferveur Bert Brecht, qui remerciait pour les ovations depuis sa loge.
+<tr>
+<td>
+Au Théâtre Sarah Bernhardt à Paris, le Berliner Ensemble a été célébré avec enthousiasme, venu présenter la pièce de Brecht « Le Cercle de craie caucasien » dans le cadre des IIe Festival international de théâtre. Des personnalités éminentes de la vie culturelle, telles que Louis Aragon, Jean-Paul Sartre, Albert Camus, Gérard Philipe et Marcel Marceau, avaient assisté à la première. Des applaudissements tempétueux rappelaient sans cesse sur scène les artistes autour d’Hélène Weigel. Le public parisien acclama avec ferveur Bert Brecht, qui remerciait pour les ovations depuis sa loge.
 « Avec son “Cercle de craie caucasien”, Bert Brecht a remporté un grand succès, confirmant la forte impression qu’il avait laissée l’année précédente avec “Mère Courage” », écrit l’agence de presse AFP dans son compte rendu théâtral. De manière générale, l’opinion publique parisienne considère les représentations de l’Opéra de Pékin et du Berliner Ensemble comme les temps forts exceptionnels des festivals de théâtre de cette année.</em>
-</table>
+</td></tr></table>
 
+<p>
+Voici, sous forme tabulaire, quelques-unes de ces erreurs :
 </p>
 <table border="1">
 <tr>
@@ -135,7 +141,7 @@ L’allemand, en particulier, a eu, pendant longtemps, cette réputation d’êt
 </p>
 <p>Mais une utilisation non raisonnée est-elle judicieuse, lorsque ces outils persistent à “halluciner” et multiplient les bévues ?
 </p>
-<p>Ils contribuent en effet à la diffusion d'un "junk language" ([4]), mélange de discours médiocres, tant sur le plan de la forme que des contenus.
+<p>A ce constat s'ajoute, comme trop souvent, celui d'une rédaction de piètre qualité, inhérentes à l'approche neuronale des modèles de langue sur lesquelles reposent les moteurs de traduction actuels. Par le volume de leurs productions, ces derniers contribuent au final à la diffusion d'un "junk language" ([4]), mélange de discours médiocres, tant sur le plan de la forme que des contenus.
 </p>
 <H2>Références</H2>
 <p>[1] https://blog.google/innovation-and-ai/technology/developers-tools/translategemma/
