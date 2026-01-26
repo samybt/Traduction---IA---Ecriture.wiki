@@ -141,7 +141,7 @@ Voici, sous forme tabulaire, quelques-unes de ces erreurs :
 </p>
 <p>Mais une utilisation non raisonnée est-elle judicieuse, lorsque ces outils persistent à “halluciner” et multiplient les bévues ?
 </p>
-<p>A ce constat s'ajoute, comme trop souvent, celui d'une rédaction de piètre qualité, inhérentes à l'approche neuronale des modèles de langue sur lesquelles reposent les moteurs de traduction actuels. Par le volume de leurs productions, ces derniers contribuent au final à la diffusion d'un "junk language" ([4]), mélange de discours médiocres, tant sur le plan de la forme que des contenus.
+<p>A ce constat s'ajoute, comme trop souvent, celui d'une rédaction de piètre qualité, en dépit de la fluidité apparente, inhérente à l'approche neuronale des modèles de langue sur laquelle reposent les moteurs de traduction actuels. Par le volume de leurs productions, ces derniers contribuent au final à la diffusion d'un "junk language" ([4]), mélange de discours médiocres, tant sur le plan de la forme que des contenus.
 </p>
 <H2>Références</H2>
 <p>[1] https://blog.google/innovation-and-ai/technology/developers-tools/translategemma/
