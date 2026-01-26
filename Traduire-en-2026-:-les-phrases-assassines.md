@@ -64,6 +64,13 @@ L’allemand, en particulier, a eu, pendant longtemps, cette réputation d’êt
 </p>
 
 <p>
+<table align="center"><em><strong>Paris célèbre Bertolt Brecht</strong>
+
+<p>Au Théâtre Sarah Bernhardt à Paris, le Berliner Ensemble a été célébré avec enthousiasme, venu présenter la pièce de Brecht « Le Cercle de craie caucasien » dans le cadre des IIe Festival international de théâtre. Des personnalités éminentes de la vie culturelle, telles que Louis Aragon, Jean-Paul Sartre, Albert Camus, Gérard Philipe et Marcel Marceau, avaient assisté à la première. Des applaudissements tempétueux rappelaient sans cesse sur scène les artistes autour d’Hélène Weigel. Le public parisien acclama avec ferveur Bert Brecht, qui remerciait pour les ovations depuis sa loge.
+« Avec son “Cercle de craie caucasien”, Bert Brecht a remporté un grand succès, confirmant la forte impression qu’il avait laissée l’année précédente avec “Mère Courage” », écrit l’agence de presse AFP dans son compte rendu théâtral. De manière générale, l’opinion publique parisienne considère les représentations de l’Opéra de Pékin et du Berliner Ensemble comme les temps forts exceptionnels des festivals de théâtre de cette année.</em>
+</table>
+
+</p>
 <table border="1">
 <tr>
 <td><strong>Original</strong></td>
