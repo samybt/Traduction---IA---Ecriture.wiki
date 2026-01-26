@@ -139,9 +139,9 @@ Voici, sous forme tabulaire, quelques-unes de ces erreurs :
 
 <p>En conclusion, et nous le constatons dans notre pratique des langues, utiliser un outil comme l'IA pour traduire ce n'est pas une pratique anodine.
 </p>
-<p>Mais une utilisation non raisonnée est-elle judicieuse, lorsque ces outils persistent à “halluciner” et multiplient les bévues ?
+<p>Mais une utilisation non raisonnée est-elle judicieuse, lorsque ces outils persistent à “halluciner” et multiplient les bévues ? Les quelques exemples présentés ci-dessus imposent de douter de la pertinence de ces outils.
 </p>
-<p>A ce constat s'ajoute, comme trop souvent, celui d'une rédaction de piètre qualité, en dépit de la fluidité apparente, inhérente à l'approche neuronale des modèles de langue sur laquelle reposent les moteurs de traduction actuels. Par le volume de leurs productions, ces derniers contribuent au final à la diffusion d'un "junk language" ([4]), mélange de discours médiocres, tant sur le plan de la forme que des contenus.
+<p>A ce constat s'ajoute, comme trop souvent, celui d'une rédaction de piètre qualité, en dépit de la fluidité apparente. Inhérente à l'approche neuronale des modèles de langue sur laquelle reposent les moteurs de traduction actuels, dénature le modèle humain qu'elle prétend reproduire et égaler. Par le volume de leurs productions, les modèles de langue basés sur l'IA contribuent au final à la diffusion d'un "junk language" ([4]), mélange de discours médiocres, tant sur le plan de la forme que des contenus.
 </p>
 <H2>Références</H2>
 <p>[1] https://blog.google/innovation-and-ai/technology/developers-tools/translategemma/
