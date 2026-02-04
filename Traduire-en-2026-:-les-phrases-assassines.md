@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8"/>
 </head>
-<body>c
+<body>
 <H1>Traduire en 2026 : les phrases assassines</H1>
 <p>Les langues étrangères, c’est trop dur, à ce qu’il paraît. C'est le jugement porté, peu ou prou, sur toutes les langues.
 <p>
@@ -77,8 +77,7 @@ Ainsi, ces traductions brutes générées par les IA devront être "retraduites"
 <p>
 Pour nous autres traducteurs humains, voici donc l'ère de la "post-édition", variante non assumée de la retraduction, devenue désormais une pratique courante, et inspirée de la mystification du "Turc mécanique", du baron Johann Wolfgang von Kempelen, dissimulant dans un compartiment secret un joueur humain manipulant les pièces de l'échiquier.
 </p>
-![alt](https://fotothek.slub-dresden.de/fotos/df/hauptkatalog/0285000/df_hauptkatalog_0285314.jpg)
-(© Deutsche Fotothek / Regine Richter)
+
 <H2>L'effacement du réel</H2>
 <p>
 
@@ -130,7 +129,7 @@ Le Théâtre Sarah Bernhardt de Paris a accueilli avec enthousiasme l'ensemble d
 <p>(Berliner Zeitung, 16/08/1956)
 </p>
 
-<p>Inutile de s'étendre sur les maladresses du modèle de langue, qui sont partagées avec d'autres IA, comme "ChatGPT Translate", dont voici la production :
+<p>Les maladresses du modèle de langue, qui sont partagées avec d'autres IA, comme "ChatGPT Translate", sont mises en évidence dans le tableau ci-après :
 </p>
 
 <p>
