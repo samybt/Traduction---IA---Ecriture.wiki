@@ -35,7 +35,7 @@ Dans cette dynamique techniciste, on assiste à une énième hécatombe. Après 
 </td></tr></table>
 </cite>
 
-Le genre littéraire n'est pas, de loin, le seul qui mérite de bénéficier de retraductions. Nous illustrerons la nécessité de cet effort de "retraduction" dans les textes s'inspirant du réel, à travers l'exemple suivant, tiré du film de science-fiction est-allemand "Der schweigende Stern" (Kurt Maetzig, 1959, ([5], "L'L'Étoile du silence"), d'après la nouvelle "Austronauci" ("Les astronautes") de Stanislaw Lem (1951, [6]) :
+Le genre littéraire n'est pas, de loin, le seul qui mérite de bénéficier de retraductions. Nous illustrerons la nécessité de cet effort de "retraduction" dans les textes s'inspirant du réel, à travers l'exemple suivant, tiré du film de science-fiction de RDA "Der schweigende Stern" ("L'Étoile du silence"), réalisé par Kurt Maetzig (1959, ([5]), d'après la nouvelle "Austronauci" ("Les astronautes") de Stanislaw Lem (1951, [6]) :
 </p>
 <img width="900" alt="Der schweigende Stern" src="https://github.com/user-attachments/assets/6b1191fe-cef5-4231-9e57-4c9ce27ad5e2"/>
 
@@ -67,9 +67,13 @@ Voici comment cet énoncé est traité par une poignée de traducteurs à base d
 </table>
 </p>
 <p>
-Dans cet énoncé simple, les IA utilisées donnent une traduction concordante. A l'exception de TranslateGemma, qui, à la manière du "traducteur cleptomane" imaginé par Dezsö Kosztolányi ([7]), réduit arbitrairement la multiplicité de "cerveaux électroniques" à un ordinateur unique. Ce choix est surprenant lorsque l'on sait que, dans les années 50, plusieurs pays (non seulement aux USA, en Grande-Bretagne et en URSS, mais aussi en RDA) concevaient et construisaient des "cerveaux électroniques", ordinateurs de première génération, à tubes sous vide, qui connurent plusieurs versions successives. L'hypothèse selon laquelle l'IA aurait consulté le livre de Stanislaw Lem, dans lequel il est effectivement question du plus grand cerveau électronique du monde ("das damals größte Elektronenhirn der Welt"), situé dans les locaux de l'institut de mathématiques - à Leningrad dans l'édition polonaise de 1951 et l'édition allemande de 1958 (Verlag Volk und Welt) et à Berlin dans une édition ultérieure (Suhrkamp, 2013) - est en revanche très improbable.
+Dans cet énoncé simple, les IA utilisées donnent une traduction concordante. A l'exception de TranslateGemma, qui, à la manière du "traducteur cleptomane" imaginé par Dezsö Kosztolányi ([7]), réduit arbitrairement la multiplicité de "cerveaux électroniques" à un ordinateur unique. Ce choix est surprenant lorsque l'on sait que, dans les années 50, plusieurs pays (aux USA, en Grande-Bretagne, en URSS, notamment) concevaient et construisaient des "cerveaux électroniques", ordinateurs de première génération, à tubes sous vide, qui connurent plusieurs versions successives.
 </p>
-<p>Par ailleurs, toutes les IA, servilement, traduisent "den Schlüssel einer Sprache finden" par "trouver la clé d'une langue" alors que les connaissances communes sur les technologies de déchiffrement imposeraient de retenir la formulation "déchiffrer une langue".
+<p>
+L'hypothèse selon laquelle l'IA aurait consulté le livre de Stanislaw Lem, dans lequel il est effectivement question du plus grand cerveau électronique du monde ("das damals größte Elektronenhirn der Welt"), situé dans les locaux de l'institut de mathématiques - à Leningrad dans l'édition polonaise de 1951 et l'édition allemande de 1958 (Verlag Volk und Welt) et à Berlin dans une édition ultérieure (Suhrkamp, 2013) - est en revanche très improbable.
+</p>
+<p>
+Par ailleurs, toutes les IA, servilement, traduisent "den Schlüssel einer Sprache finden" par "trouver la clé d'une langue" alors que les connaissances communes sur les technologies de déchiffrement imposeraient de retenir la formulation "déchiffrer une langue", car plus précise.
 </p>
 <p>
 Ainsi, ces traductions brutes générées par les IA devront être "retraduites". Si l'on veut les débarrasser de l'impression d'étrangeté qu'elles donnent et écarter toute suspicion d'imprécision, il faudra bien appliquer la recommandation découlant de l'analyse de Ladmiral, selon laquelle les traductions, étant mortelles, doivent faire l'objet d'une retraduction. 
