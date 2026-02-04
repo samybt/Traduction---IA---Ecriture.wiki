@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8"/>
 </head>
-<body>
+<body>c
 <H1>Traduire en 2026 : les phrases assassines</H1>
 <p>Les langues étrangères, c’est trop dur, à ce qu’il paraît. C'est le jugement porté, peu ou prou, sur toutes les langues.
 <p>
@@ -77,7 +77,7 @@ Ainsi, ces traductions brutes générées par les IA devront être "retraduites"
 <H2>L'effacement du réel</H2>
 <p>
 
-Dans un délire analogue à la démarche évoquée précédemment du "traducteur cleptomane", l'IA ajoute au vol le crime, travestissant ainsi le réel, comme nous allons l'illustrer brièvement.</p>
+Prisonnière de son délire analogue à la démarche évoquée précédemment du "traducteur cleptomane", l'IA ajoute au vol le crime, travestissant ainsi le réel, comme nous allons l'illustrer brièvement.</p>
 
 <p>Prenons pour cela un article de la presse allemande (Neue Zeit, 23/06/1955), relatant la tournée à Paris du Berliner Ensemble, la compagnie théâtrale fondée par le dramaturge allemand Bertolt Brecht ([7]), lors de la représentation de sa pièce “Le cercle de craie caucasien” à l'occasion du Festival International d'Art Dramatique ([8]).
 </p>
