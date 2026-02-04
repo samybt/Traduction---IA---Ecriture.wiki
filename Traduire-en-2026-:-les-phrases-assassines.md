@@ -35,7 +35,7 @@ Dans cette dynamique techniciste, on assiste à une énième hécatombe. Après 
 </td></tr></table>
 </cite>
 
-Le genre littéraire n'est pas, de loin, le seul qui mérite de bénéficier de retraductions. Nous illustrerons la nécessité de cet effort de "retraduction" dans les textes s'inspirant du réel, à travers l'exemple suivant, tiré du film de science-fiction est-allemand "Der schweigende Stern" (Kurt Maetzig, 1959, ([5]), d'après la nouvelle "Austronauci" (Les astronautes) von Stanislaw Lem (1951) :
+Le genre littéraire n'est pas, de loin, le seul qui mérite de bénéficier de retraductions. Nous illustrerons la nécessité de cet effort de "retraduction" dans les textes s'inspirant du réel, à travers l'exemple suivant, tiré du film de science-fiction est-allemand "Der schweigende Stern" (Kurt Maetzig, 1959, ([5]), d'après la nouvelle "Austronauci" (Les astronautes) de Stanislaw Lem (1951) :
 </p>
 <img width="900" alt="Der schweigende Stern" src="https://github.com/user-attachments/assets/6b1191fe-cef5-4231-9e57-4c9ce27ad5e2"/>
 
@@ -67,17 +67,17 @@ Voici comment cet énoncé est traité par une poignée de traducteurs à base d
 </table>
 </p>
 <p>
-Dans cet énoncé simple, les IA utilisées donnent une traduction concordante. A l'exception de TranslateGemma, qui, à la manière du "traducteur cleptomane" imaginé par Dezsö Kosztolányi ([6]), réduit arbitrairement la multiplicité de "cerveaux électroniques" à un ordinateur unique. Ce choix est injustifiable lorsque l'on sait que, dans les années 50, plusieurs pays (non seulement aux USA, en Grande-Bretagne et en URSS, mais aussi en Allemagne de l'Est) concevaient et construisaient des "cerveaux électroniques", ordinateurs de première génération, à tubes sous vide, qui connurent plusieurs générations.  
+Dans cet énoncé simple, les IA utilisées donnent une traduction concordante. A l'exception de TranslateGemma, qui, à la manière du "traducteur cleptomane" imaginé par Dezsö Kosztolányi ([6]), réduit arbitrairement la multiplicité de "cerveaux électroniques" à un ordinateur unique. Ce choix est injustifiable lorsque l'on sait que, dans les années 50, plusieurs pays (non seulement aux USA, en Grande-Bretagne et en URSS, mais aussi en Allemagne de l'Est) concevaient et construisaient des "cerveaux électroniques", ordinateurs de première génération, à tubes sous vide, qui connurent plusieurs versions successives.
 </p>
-<p>En revanche, toutes les IA, servilement, traduisent "den Schlüssel einer Sprache finden" par "trouver la clé d'une langue" alors que la technologie de déchiffrement, bien connue imposerait de retenir la formulation "déchiffrer une langue".
+<p>En revanche, toutes les IA, servilement, traduisent "den Schlüssel einer Sprache finden" par "trouver la clé d'une langue" alors que les technologies de déchiffrement imposeraient de retenir la formulation "déchiffrer une langue".
 </p>
 <p>
 Ainsi, ces traductions brutes générées par les IA devront être "retraduites". Si l'on veut les débarrasser de l'impression d'étrangeté qu'elles donnent, il faudra bien appliquer la recommandation découlant de l'analyse de Ladmiral, selon laquelle les traductions, étant mortelles, doivent faire l'objet d'une retraduction.
 
 <H2>L'effacement du réel</H2>
 <p>
-***
-Dans un délire analogue à la démarche évoquée précédemment du "traducteur cleptomane", l'IA ajoute le vol au crime, travestissant ainsi le réel, comme nous allons l'illustrer brièvement.</p>
+
+Dans un délire analogue à la démarche évoquée précédemment du "traducteur cleptomane", l'IA ajoute au vol le crime, travestissant ainsi le réel, comme nous allons l'illustrer brièvement.</p>
 
 <p>Prenons pour cela un article de la presse allemande (Neue Zeit, 23/06/1955), relatant la tournée à Paris du Berliner Ensemble, la compagnie théâtrale fondée par le dramaturge allemand Bertolt Brecht ([7]), lors de la représentation de sa pièce “Le cercle de craie caucasien” à l'occasion du Festival International d'Art Dramatique ([8]).
 </p>
