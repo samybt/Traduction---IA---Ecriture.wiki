@@ -17,7 +17,31 @@ L’allemand, en particulier, a eu, pendant longtemps, cette réputation d’êt
 <p>Pour en juger, examinons de quoi est capable “TranslateGemma” ([1]), le tout récent outil de traduction de Google, présenté en janvier 2026, et qui promet de rivaliser avec les modèles d’OpenAI.
 </p>
 
-<p>Prenons un article de la presse allemande (Neue Zeit, 23/06/1955), relatant la tournée à Paris du Berliner Ensemble, la compagnie théâtrale fondée par le dramaturge allemand Bertolt Brecht ([2]), lors de la représentation de sa pièce “Le cercle de craie caucasien” à l'occasion du Festival International d'Art Dramatique ([3]).
+<p>Les modèles de traduction basés sur l'IA sont, comme tout discours produisant du sens, jaugés à l'aune de leurs énoncés, selon des critères qui balancent entre deux extrêmes : le critère quantitatif (exprimé par la vitesse et le volume, ces grandeurs étant synthétisées dans le débit de texte produit) et le critère qualitatif (exprimé, notamment, par la fidélité au texte source, mais aussi par l'adéquation au public cible).
+</p>
+<p>Dans l'état actuel de l'art, les deux extrêmes semblent difficilement conciliables : le traducteur humain est jugé dépassé par l'exigence quantitative (toujours plus de langues, à des volumes toujours plus considérables), imposée en particulier par la globalisation des échanges. Face à cette exigence, l'utopie du traducteur universel, machine omnisciente imaginée par la science-fiction, semble en passe de se réaliser, si l'on en croît les annonces de systèmes de traduction basées sur l'IA.
+</p>
+<p>
+Dans cette dynamique techniciste, on assiste à une énième hécatombe. Après la "mort du traducteur", évoquée par Mehran Zendehboudi ([2]), celle des traductions, qui, comme les civilisations, sont mortelles ([3]), nous assistons avec l'IA à l'effacement du réel, dont les textes ont vocation à rendre compte.
+</p>
+<H2>Des traductions mortelles</H2>
+<p>Le traductologue Jean-René Ladmiral, paraphrasant Paul Valéry, avance que les traductions, comme les civilisations, sont mortelles. De ce fait, il apparaît nécessaire de retraduire les textes qui ont pu l'être précédemment, afin de tenir compte des évolutions qui traversent les sociétés et, plus spécifiquement, afin de les adapter aux attentes des destinataires de ces traductions. Une position reconnue dans le genre "littéranre" ([4]).
+</p>
+
+<cite>
+"Qu'il soit nécessaire de retraduire les grandes oeuvres de fiction tous les vingt ans va désormais de soi : nombre d'éditeurs admettent que l'apparition d'une nouvelle génération de lecteurs l'impose ; la langue du traducteur étant le reflet de son temps, elle évolue ; parfois, il faut rétablir des morceaux du texte original abusivement supprimés ; mais le plus souvent ce sont des questions de droits, parfois insurmontables, qui font obstacle."
+</cite>
+
+Le genre littéraire n'est pas, de loin, le seul qui mérite de bénéficier de retraductions. Nous illustrerons la nécessité de cet effort de "retraduction" dans les textes s'inspirant du réel, à travers l'exemple suivant, tiré du film de science-fiction est-allemand "Der schweigende Stern" (Kurt Maetzig, 1959, ([5]), d'après la nouvelle "Austronauci" (Les astronautes) von Stanislaw Lem (1951) :
+</p>
+(<img width="1871" height="945" alt="Der schweigende Stern" src="https://github.com/user-attachments/assets/6b1191fe-cef5-4231-9e57-4c9ce27ad5e2" />)
+<cite>
+Die grössten Elektronenhirne der Welt wurden einer internationalen Übersetzerkommission zur Verfügung gestellt, um den Schlüssel zu dieser unbekannten Sprache zu finden.
+</cite>
+</p>
+
+<H2>L'effacement du réel</H2>
+<p>Prenons un article de la presse allemande (Neue Zeit, 23/06/1955), relatant la tournée à Paris du Berliner Ensemble, la compagnie théâtrale fondée par le dramaturge allemand Bertolt Brecht ([6]), lors de la représentation de sa pièce “Le cercle de craie caucasien” à l'occasion du Festival International d'Art Dramatique ([7]).
 </p>
 
 <img width="50%" alt="Neue Zeit 23-06-1955" src="https://github.com/user-attachments/assets/cd5c651e-c5b8-4408-b530-7e687b9a6635" />
@@ -25,7 +49,7 @@ L’allemand, en particulier, a eu, pendant longtemps, cette réputation d’êt
 (Neue Zeit, 23/06/1955)
 
 
-<p>Voici ce que produit TranslateGemma ([1]) :
+<p>Voici ce que produit TranslateGemma :
 
 <p>
 <table align="center"><em><strong>Paris célèbre la mort de Bertolt Brecht</strong>
@@ -141,13 +165,18 @@ Voici, sous forme tabulaire, quelques-unes de ces erreurs :
 </p>
 <p>Mais une utilisation non raisonnée est-elle judicieuse, lorsque ces outils persistent à “halluciner” et multiplient les bévues ? Les quelques exemples présentés ci-dessus imposent de douter de la pertinence de ces outils.
 </p>
-<p>A ce constat s'ajoute, comme trop souvent, celui d'une rédaction de piètre qualité, en dépit de la fluidité apparente. Inhérentes à l'approche neuronale des modèles de langue sur laquelle reposent les moteurs de traduction actuels, les failles de l'IA dénaturent le modèle humain que cette technique prétend reproduire et égaler. Par le volume de leurs productions, les modèles de langue basés sur l'IA contribuent au final à la diffusion d'un "junk language" ([4]), mélange de discours médiocres, tant sur le plan de la forme que des contenus.
+<p>A ce constat s'ajoute, comme trop souvent, celui d'une rédaction de piètre qualité, en dépit de la fluidité apparente. Inhérentes à l'approche neuronale des modèles de langue sur laquelle reposent les moteurs de traduction actuels, les failles de l'IA dénaturent le modèle humain que cette technique prétend reproduire et égaler. Par le volume de leurs productions, les modèles de langue basés sur l'IA contribuent au final à la diffusion d'un "junk language" ([7]), mélange de discours médiocres, tant sur le plan de la forme que des contenus.
 </p>
 <H2>Références</H2>
 <p>[1] https://blog.google/innovation-and-ai/technology/developers-tools/translategemma/
-<p>[2] https://www.akademie-der-kuenste.eu/de/archiv/archivabteilungen/bertolt-brecht-archiv/
-<p>[3] https://lesarchivesduspectacle.net/o/14499-Theatre-Sarah-Bernhardt/Saison:1954
-<p>[4] "Junk Language - Our Everyday Life is Swamped with Linguistic Trash", 04/05/2004, https://cafeamericainmag.com/junk-language/
+<p>[2] Mehran Zendehboudi. La mort du traducteur Théorie anti-intentionnaliste de la traduction. 2016.
+ffhal-01413662f ( https://hal.science/hal-01413662/document )
+<p>[3] LADMIRAL Jean-René, 2011, « Nous autres traductions, nous savons maintenant que nous sommes mortelles… », MONTI Enrico et SCHNYDER Peter (éd.), Autour de la retraduction, Paris, Orizons, collection « Universités », p. 29-47.
+<p>[4] https://www.lhistoire.fr/carte-blanche/plaidoyer-pour-la-retraduction
+<p>[5] https://www.defa-stiftung.de/filme/filme-suchen/der-schweigende-stern/]
+<p>[6] https://www.akademie-der-kuenste.eu/de/archiv/archivabteilungen/bertolt-brecht-archiv/
+<p>[7] https://lesarchivesduspectacle.net/o/14499-Theatre-Sarah-Bernhardt/Saison:1954
+<p>[8] "Junk Language - Our Everyday Life is Swamped with Linguistic Trash", 04/05/2004, https://cafeamericainmag.com/junk-language/
 </section>
 <section><!-- Licence  -->
 <p xmlns:cc="http://creativecommons.org/ns#" xmlns:dct="http://purl.org/dc/terms/"><a property="dct:title" rel="cc:attributionURL" href="[https://github.com/samybt/Traduction---IA---Ecriture/wiki/Traduire-en-2026-:-les-phrases-assassines">Traduction : les phrases assassines</a> by <a rel="cc:attributionURL dct:creator" property="cc:attributionName" href="https://www.linkedin.com/in/samy-boutayeb/">Samy Boutayeb</a> is licensed under <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/?ref=chooser-v1" target="_blank" rel="license noopener noreferrer" style="display:inline-block;">CC BY-NC-ND 4.0<img style="height:22px!important;margin-left:3px;vertical-align:text-bottom;" src="https://mirrors.creativecommons.org/presskit/icons/cc.svg?ref=chooser-v1"><img style="height:22px!important;margin-left:3px;vertical-align:text-bottom;" src="https://mirrors.creativecommons.org/presskit/icons/by.svg?ref=chooser-v1"><img style="height:22px!important;margin-left:3px;vertical-align:text-bottom;" src="https://mirrors.creativecommons.org/presskit/icons/nc.svg?ref=chooser-v1"><img style="height:22px!important;margin-left:3px;vertical-align:text-bottom;" src="https://mirrors.creativecommons.org/presskit/icons/nd.svg?ref=chooser-v1"></a></p>
