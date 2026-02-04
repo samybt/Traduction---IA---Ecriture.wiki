@@ -26,7 +26,7 @@ Dans cette dynamique techniciste, on assiste à une énième hécatombe. Après 
 </p>
 
 <H2>Des traductions mortelles</H2>
-<p>Le traductologue Jean-René Ladmiral, paraphrasant Paul Valéry, avance que les traductions, comme les civilisations, sont mortelles. De ce fait, il apparaît nécessaire de retraduire les textes qui ont pu l'être précédemment, afin de tenir compte des évolutions qui traversent les sociétés et, plus spécifiquement, afin de les adapter aux attentes des destinataires de ces traductions. Une position reconnue dans le genre "littéranre" ([4]).
+<p>Le traductologue Jean-René Ladmiral, paraphrasant Paul Valéry, avance que les traductions, comme les civilisations, sont mortelles. De ce fait, il apparaît nécessaire de retraduire les textes qui ont pu l'être précédemment, afin de tenir compte des évolutions qui traversent les sociétés et, plus spécifiquement, afin de les adapter aux attentes des destinataires de ces traductions. Une position reconnue dans le genre littérare ([4]).
 </p>
 
 <table><tr><td>
@@ -72,7 +72,7 @@ Dans cet énoncé simple, les IA utilisées donnent une traduction concordante. 
 <p>En revanche, toutes les IA, servilement, traduisent "den Schlüssel einer Sprache finden" par "trouver la clé d'une langue" alors que les technologies de déchiffrement imposeraient de retenir la formulation "déchiffrer une langue".
 </p>
 <p>
-Ainsi, ces traductions brutes générées par les IA devront être "retraduites". Si l'on veut les débarrasser de l'impression d'étrangeté qu'elles donnent, il faudra bien appliquer la recommandation découlant de l'analyse de Ladmiral, selon laquelle les traductions, étant mortelles, doivent faire l'objet d'une retraduction.
+Ainsi, ces traductions brutes générées par les IA devront être "retraduites". Si l'on veut les débarrasser de l'impression d'étrangeté qu'elles donnent, il faudra bien appliquer la recommandation découlant de l'analyse de Ladmiral, selon laquelle les traductions, étant mortelles, doivent faire l'objet d'une retraduction. Pour nous autres traducteurs humains, voici donc l'ère de la "post-édition", variante honteuse de la retraduction, devenue désormais une pratique courante, inspirée du "turc" joueur d'échecs dissimulant dans un compartiment secret un humain manipulant les pièces de l'échiquier, forgeant ainsi un artifice destiné à susciter l'étonnement du public.
 
 <H2>L'effacement du réel</H2>
 <p>
