@@ -13,8 +13,6 @@ L’allemand, en particulier, a eu, pendant longtemps, cette réputation d’êt
 </p>
 <p>Peut-on pour autant se reposer en toute confiance sur des outils récents comme l’intelligence artificielle (IA) loués à grand renfort de marketing, pour répondre aux besoins de la traduction ?
 </p>
-<img width="900" alt="Der schweigende Stern" src="https://github.com/user-attachments/assets/acff207d-44cd-48d5-8a98-b9610dfd104a" />
-
 <p>Pour en juger, examinons de quoi est capable “TranslateGemma” ([1]), le tout récent outil de traduction de Google, présenté en janvier 2026, et qui promet de rivaliser avec les modèles d’OpenAI.
 </p>
 <H2>A qui profite le crime ?<H2>
