@@ -35,7 +35,7 @@ Dans cette dynamique techniciste, on assiste à une énième hécatombe. Après 
 </cite>
 
 <p>
-D'ailleurs, les relecteurs des maisons d'édition ne se privent pas, parfois, d'abuser de ce privilège, sur des critères géopolitiques discutables, dans une pratique de laquelle émane un parfum suranné de guerre froide, comme ici, dans les différentes adaptations de la nouvelle de Stanislaw Lem, dans lesquelles les circosntances (pays et ou villes) sont modifiés arbitrairement :
+D'ailleurs, les relecteurs des maisons d'édition ne se privent pas, parfois, d'abuser de ce privilège, sur des critères géopolitiques discutables, dans une pratique de laquelle émane un parfum suranné de guerre froide, comme ici, dans les différentes adaptations de la nouvelle de Stanislaw Lem, dans lesquelles les circonstances (pays et ou villes) sont modifiées arbitrairement :
 </p>
 
 <table>
