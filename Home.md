@@ -8,7 +8,7 @@
 </section>
 <HR>
 <section><!-- Sommaire  -->
-  <H1>TRADUCTION, IA, ECRITURE</H1>
+  <H1>TRADUCTION, IA, RÉ-ÉCRITURES</H1>
 <p>
 Dans cet espace, nous développerons quelques réflexions et analyses tirées de notre pratique de la traduction et des langues.
 <p>Cette pratique se nourrit désormais d'interactions inédites avec une nouvelle technologie : celle de l'intelligence artificielle.
