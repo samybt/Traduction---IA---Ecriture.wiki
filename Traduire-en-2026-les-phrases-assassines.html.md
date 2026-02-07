@@ -35,7 +35,7 @@ Dans cette dynamique techniciste, on assiste à une énième hécatombe. Après 
 </cite>
 
 <p>
-D'ailleurs, les relecteurs des maisons d'édition ne se privent pas, parfois, d'abuser de ce privilège, sur des critères géopolitiques discutables, dans une pratique de laquelle émane un parfum suranné de guerre froide, comme ici, dans les différentes adaptations de la nouvelle Astronauci ("Les astronautes") de Stanislaw Lem (1951, [5]), dans lesquelles les circonstances (pays et ou villes) sont modifiées sans égard à l'auteur :
+D'ailleurs, les relecteurs des maisons d'édition ne se privent pas, parfois, d'abuser de ce privilège, sur des critères géopolitiques discutables, dans une pratique de laquelle émane un parfum suranné de guerre froide, comme ici, dans les différentes adaptations de la nouvelle Astronauci ("Les astronautes") de Stanislaw Lem (1951, [5]), dans lesquelles les circonstances (pays et villes) sont modifiées sans égard à l'auteur :
 </p>
 
 <table>
@@ -106,9 +106,9 @@ l’expédition soviétique devient... américain.
 </cite>
 </p>
 <p>
-Si la pratique de la retraduction n'est pas nouvelle, comme nous venons de l'illustrer, l'IA, de par son approche générative, n'échappe pas non plus à ce travers, imposant à son tour des retouches opérées par un humain.
+Si la pratique de la retraduction n'est pas nouvelle, comme nous venons de l'illustrer, l'IA, de par son approche générative, n'échappe pas non plus à ce travers, imposant à son tour des rééditions opérées par un humain, sans que l'on puisse, à proprement parler, de censure.
 
-Nous illustrerons la nécessité de cet effort de "retraduction" dans les textes s'inspirant du réel, à travers l'exemple suivant, tiré de la bande son (voir off) du film de science-fiction de RDA "Der schweigende Stern" ("L'Étoile du silence"), réalisé par Kurt Maetzig (1959, ([7]), d'après la nouvelle "Astronauci" :
+Du constat de la réalité de la pratique de la retraduction, nous illustrerons la nécessité de cet effort dans les textes s'inspirant du réel, à travers l'exemple suivant, tiré de la bande son (voie off) du film de science-fiction de RDA "Der schweigende Stern" ("L'Étoile du silence"), réalisé par Kurt Maetzig (1959, ([7]), d'après la nouvelle de Stanislaw Lem, évoquée précédemment :
 </p>
 <img width="900" alt="Der schweigende Stern" src="https://github.com/user-attachments/assets/6b1191fe-cef5-4231-9e57-4c9ce27ad5e2"/>
 
@@ -149,7 +149,7 @@ L'hypothèse selon laquelle l'IA aurait consulté la nouvelle de Stanislaw Lem, 
 Par ailleurs, toutes les IA, servilement, traduisent "den Schlüssel einer Sprache finden" par "trouver la clé d'une langue" alors que les connaissances communes sur les technologies de déchiffrement imposeraient de retenir la formulation "déchiffrer une langue", car plus précise.
 </p>
 <p>
-Ainsi, ces traductions brutes générées par les IA devront être "retraduites". Si l'on veut les débarrasser de l'impression d'étrangeté qu'elles donnent et écarter toute suspicion d'imprécision, il faudra bien appliquer la recommandation découlant de l'analyse de Ladmiral, selon laquelle les traductions, étant mortelles, doivent faire l'objet d'une retraduction. 
+Ainsi, ces traductions brutes générées par les IA devront être "retraduites". Si l'on veut les débarrasser de l'impression d'étrangeté qu'elles donnent et écarter toute suspicion d'imprécision, il faudra bien appliquer la recommandation découlant de l'analyse de Ladmiral, selon laquelle les traductions, potentiellement dépassables, doivent être rééditées. 
 </p>
 <p>
 Pour nous autres traducteurs humains, voici donc l'ère de la "post-édition", variante non assumée de la retraduction, devenue désormais une pratique courante, et inspirée de la mystification du "Turc mécanique", du baron Johann Wolfgang von Kempelen, dissimulant dans un compartiment secret un joueur humain manipulant les pièces de l'échiquier.
@@ -234,7 +234,7 @@ Voici, sous forme tabulaire, quelques-unes de ces erreurs :
 <td>Paris applaudit Bertolt Brecht</td>
 </tr>
 <tr>
-<td>das Berliner Ensemble</td>
+<td>(...) wurde das Berliner Ensemble enthusiastisch gefeiert. das mit Brechts „Der kaukasische Kreidekreis" bei den II. Internationalen Theaterfestspielen gastierte (...).</td>
 <td>(...) l'ensemble de Berlin qui, avec "Le cercle de crayon du Caucase" de Brecht, a été invité au (...). </td>
 <td>(...) le Berliner Ensemble a été célébré avec enthousiasme, venu présenter (...)./td>
 <td>le Berliner Ensemble, venu présenter la pièce de Brecht  (...), a suscité l'enthousiasme du public</td>
