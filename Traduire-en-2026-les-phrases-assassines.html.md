@@ -105,6 +105,9 @@ que de paix –, L’étoile du silence fut l’un des grands succès du cinéma
 l’expédition soviétique devient... américain.
 </cite>
 </p>
+<p>
+Si la pratique de la retraduction n'est pas nouvelle, comme nous venons de l'illustrer, l'IA, de par son approche générative, n'échappe pas non plus à ce travers, imposant à son tour, des retouches opérées par un humain.
+
 Nous illustrerons la nécessité de cet effort de "retraduction" dans les textes s'inspirant du réel, à travers l'exemple suivant, tiré de la bande son (voir off) du film de science-fiction de RDA "Der schweigende Stern" ("L'Étoile du silence"), réalisé par Kurt Maetzig (1959, ([5]), d'après la nouvelle "Austronauci" ("Les astronautes") de Stanislaw Lem (1951, [7]) :
 </p>
 <img width="900" alt="Der schweigende Stern" src="https://github.com/user-attachments/assets/6b1191fe-cef5-4231-9e57-4c9ce27ad5e2"/>
