@@ -93,7 +93,7 @@ Des transmetteurs automatiques branchèrent alors ses câbles souterrains à d�
 </table>
 
 <p>
-Le genre littéraire n'est pas, de loin, le seul qui fait l'objet de retraductions, réalisées sur différents critères et dont la nécessité peut être discutée.
+Le genre littéraire n'est pas, de loin, le seul qui fasse l'objet de retraductions, réalisées sur différents critères et dont la nécessité peut être discutée.
 </p>
 <p>
 Ainsi, le changement de nationalité ou de nom des protagonistes, l'effacement de circonstances, en fonction du public ([6]) :
