@@ -25,7 +25,7 @@ Dans cette dynamique techniciste, on assiste à une énième hécatombe. Après 
 </p>
 
 <H2>Des traductions mortelles</H2>
-<p>Le traductologue Jean-René Ladmiral, paraphrasant Paul Valéry, avance que les traductions, comme les civilisations, sont mortelles. De ce fait, il apparaît nécessaire de retraduire les textes qui ont pu l'être précédemment, afin de tenir compte des évolutions qui traversent les sociétés et, plus spécifiquement, afin de les adapter aux attentes des destinataires de ces traductions. Une position reconnue dans le genre littéraire ([4]).
+<p>Le traductologue Jean-René Ladmiral, paraphrasant Paul Valéry, avance que les traductions, comme les civilisations, sont mortelles. De ce fait, il apparaît nécessaire de retraduire les textes qui ont pu l'être précédemment, afin de tenir compte des évolutions qui traversent les sociétés et, plus spécifiquement, afin de les adapter aux attentes des destinataires de ces traductions. Une position reconnue dans le genre littéraire ([4]) : 
 </p>
 
 <table><tr><td>
@@ -34,7 +34,79 @@ Dans cette dynamique techniciste, on assiste à une énième hécatombe. Après 
 </td></tr></table>
 </cite>
 
-Le genre littéraire n'est pas, de loin, le seul qui mérite de bénéficier de retraductions. Nous illustrerons la nécessité de cet effort de "retraduction" dans les textes s'inspirant du réel, à travers l'exemple suivant, tiré du film de science-fiction de RDA "Der schweigende Stern" ("L'Étoile du silence"), réalisé par Kurt Maetzig (1959, ([5]), d'après la nouvelle "Austronauci" ("Les astronautes") de Stanislaw Lem (1951, [6]) :
+<p>
+D'ailleurs, les relecteurs des maisons d'édition ne se privent pas, parfois, d'abuser de ce privilège, sur des critères géopolitiques discutables, dans une pratique de laquelle émane un parfum suranné de guerre froide, comme ici, dans les différentes adaptations de la nouvelle de Stanislaw Lem :
+</p>
+
+<table>
+<tr>
+<td>
+Tchèque</td>
+<td>
+Allemand</td>
+<td>
+Allemand</td>
+<td>
+Français</td>
+</tr>
+
+<tr>
+<td>
+Astronauti, Státní nakladatelství dětské knihy, 1956</td>
+<td>
+Der Planet des Todes, Verlag Volk und Welt, 195**</td>
+<td>
+Die Astronauten, Suhrkamp, 2013
+</td>
+<td>
+Feu Vénus, Hachette / Gallimard, 1962
+</td>
+</tr>
+
+<tr>
+<td>
+Komise překladatelů měla k disposici tehdy největší na světě existující elektronový mozek, gigantický stroj,
+umístěný na čtyřech patrech Matematického ústavu v Leningradě.</td>
+<td>
+Der Übersetzungskommission stand das damals größte Elektronenhirn der Welt zur Verfügung, eine
+mächtige Maschine, die vier Stockwerke des Mathematischen Instituts in Leningrad einnahm.
+</td>
+<td>
+Der Übersetzungskommission stand das damals größte Elektronengehirn
+der Welt zur Verfügung, eine mächtige Maschine, die vier Stockwerke des
+Mathematischen Instituts in Berlin einnahm.</td>
+<td>
+</td>
+</tr>
+
+<tr>
+<td>
+V těchto chvílích zapojovala automatická relé podzemní kabely, spojující hlavní mozek s ostatními, které pracovaly rovněž v obvodu Leningradu. Nejčastěji vypomáhal elektronový mozek Ústavu pro theoretickou aerodynamiku.</td>
+<td>
+In solchen Fällen schalteten Sicherungen unterirdische Kabel ein, die das Zentralhirn mit anderen Elektronenhirnen im Gebiete Leningrads
+verbanden.</td>
+<td>
+In solchen Fällen schalteten Sicherungen unterirdische Kabel ein, die das Zentralhirn mit anderen Elektronengehirnen in Deutschland verbanden.
+</td>
+<td>
+Des transmetteurs automatiques branchèrent alors ses câbles souterrains à d’autres ordinateurs électroniques de Leningrad, comme par exemple au cerveau électrique de l’institut d’aérodynamique théorique</td>
+</tr>
+</table>
+
+<p>
+Le genre littéraire n'est pas, de loin, le seul qui fait l'objet de retraductions, réalisées sur différents critères et dont la nécessité peut être discutée.
+</p>
+<p>
+Ainsi, le changement de nationalité ou de nom des protagonistes, l'effacement de circonstances, en fonction du public ([6])) :
+</p>
+<p>
+<cite>
+Mêlant habilement utopies scientificotechnologiques et message idéologique – les tenants du “socialisme réel” ne rêvent
+que de paix –, L’étoile du silence fut l’un des grands succès du cinéma est-allemand (4,3 millions d’entrées en RDA !) et séduisit même les Occidentaux. Ceux-ci en ont proposé des versions plus ou moins tronquées, notamment First spaceship on Venus (1962), dans laquelle le chef de
+l’expédition soviétique devient... américain.
+</cite>
+</p>
+Nous illustrerons la nécessité de cet effort de "retraduction" dans les textes s'inspirant du réel, à travers l'exemple suivant, tiré de la bande son (voir off) du film de science-fiction de RDA "Der schweigende Stern" ("L'Étoile du silence"), réalisé par Kurt Maetzig (1959, ([5]), d'après la nouvelle "Austronauci" ("Les astronautes") de Stanislaw Lem (1951, [7]) :
 </p>
 <img width="900" alt="Der schweigende Stern" src="https://github.com/user-attachments/assets/6b1191fe-cef5-4231-9e57-4c9ce27ad5e2"/>
 
@@ -66,7 +138,7 @@ Voici comment cet énoncé est traité par une poignée de traducteurs à base d
 </table>
 </p>
 <p>
-Dans cet énoncé simple, les IA utilisées donnent une traduction concordante. A l'exception de TranslateGemma, qui, à la manière du "traducteur cleptomane" imaginé par Dezsö Kosztolányi ([7]), réduit arbitrairement la multiplicité de "cerveaux électroniques" à un ordinateur unique. Ce choix est surprenant lorsque l'on sait que, dans les années 50, plusieurs pays (aux USA, en Grande-Bretagne, en URSS, notamment) concevaient et construisaient des "cerveaux électroniques", ordinateurs de première génération, à tubes sous vide, qui connurent plusieurs versions successives.
+Dans cet énoncé simple, les IA utilisées donnent une traduction concordante. A l'exception de TranslateGemma, qui, à la manière du "traducteur cleptomane" imaginé par Dezsö Kosztolányi ([8]), réduit arbitrairement la multiplicité de "cerveaux électroniques" à un ordinateur unique. Ce choix est surprenant lorsque l'on sait que, dans les années 50, plusieurs pays (aux USA, en Grande-Bretagne, en URSS, notamment) concevaient et construisaient des "cerveaux électroniques", ordinateurs de première génération, à tubes sous vide, qui connurent plusieurs versions successives.
 </p>
 <p>
 L'hypothèse selon laquelle l'IA aurait consulté le livre de Stanislaw Lem, dans lequel il est effectivement question du plus grand cerveau électronique du monde ("das damals größte Elektronenhirn der Welt"), situé dans les locaux de l'institut de mathématiques - à Leningrad dans l'édition polonaise de 1951 et l'édition allemande de 1958 (Verlag Volk und Welt) et à Berlin dans une édition ultérieure (Suhrkamp, 2013) - est en revanche très improbable.
@@ -86,7 +158,7 @@ Pour nous autres traducteurs humains, voici donc l'ère de la "post-édition", v
 
 Prisonnière de son délire analogue à la démarche évoquée précédemment du "traducteur cleptomane", l'IA ajoute au vol le crime, travestissant ainsi le réel, comme nous allons l'illustrer brièvement.</p>
 
-<p>Prenons pour cela un article de la presse allemande (Neue Zeit, 23/06/1955), relatant la tournée à Paris du Berliner Ensemble, la compagnie théâtrale fondée par le dramaturge allemand Bertolt Brecht ([8]), lors de la représentation de sa pièce “Le cercle de craie caucasien” à l'occasion du Festival International d'Art Dramatique ([9]).
+<p>Prenons pour cela un article de la presse allemande (Neue Zeit, 23/06/1955), relatant la tournée à Paris du Berliner Ensemble, la compagnie théâtrale fondée par le dramaturge allemand Bertolt Brecht ([9]), lors de la représentation de sa pièce “Le cercle de craie caucasien” à l'occasion du Festival International d'Art Dramatique ([10]).
 </p>
 
 <img width="50%" alt="Neue Zeit 23-06-1955" src="https://github.com/user-attachments/assets/cd5c651e-c5b8-4408-b530-7e687b9a6635" />
@@ -117,7 +189,7 @@ Le Théâtre Sarah Bernhardt de Paris a accueilli avec enthousiasme l'ensemble d
 </p>
 
 
-<p>N'en déplaise à l'interprétation fantaisiste que donne l'IA, le dramaturge était donc bien vivant, lorsque l'article a été publié :
+<p>N'en déplaise à l'interprétation fantaisiste que donne l'IA, le dramaturge était donc bien vivant, lorsque l'article a été publié.
 </p>
 <p>
 
@@ -125,7 +197,7 @@ Le Théâtre Sarah Bernhardt de Paris a accueilli avec enthousiasme l'ensemble d
 (Brecht, 2e à partir de la gauche, Paris, 1955)
 </p>
 
-<p>Son décès surviendra en 1956 :
+<p>Son décès surviendra en effet en 1956 :
 </p>
 
 <img width="1411" width="50%" alt="Berliner Zeitung 16-08-1956_1" src="https://github.com/user-attachments/assets/d5effee8-9a24-471b-8816-327f59666862" />
@@ -161,10 +233,15 @@ Voici, sous forme tabulaire, quelques-unes de ces erreurs :
 </tr>
 <tr>
 <td>das Berliner Ensemble</td>
+<td>(...) l'ensemble de Berlin qui, avec "Le cercle de crayon du Caucase" de Brecht, a été invité au (...). </td>
+<td>(...) le Berliner Ensemble a été célébré avec enthousiasme, venu présenter (...)./td>
+<td>le Berliner Ensemble, venu présenter la pièce de Brecht  (...), a suscité l'enthousiasme du public</td>
+</tr>
+<tr>
+<td>das Berliner Ensemble</td>
 <td>l'ensemble de Berlin</td>
 <td>Berliner Ensemble</td>
 <td>Berliner Ensemble</td>
-</tr>
 </tr>
 <tr>
 <td>der kaukasische Kreidekreis</td>
@@ -211,7 +288,7 @@ Voici, sous forme tabulaire, quelques-unes de ces erreurs :
 </p>
 <p>Mais une utilisation non raisonnée est-elle judicieuse, lorsque ces outils persistent à “halluciner” et multiplient les bévues ? Les quelques exemples présentés ci-dessus imposent de douter de la pertinence de ces outils.
 </p>
-<p>A ce constat s'ajoute, comme trop souvent, celui d'une rédaction de piètre qualité, en dépit de la fluidité apparente. Inhérentes à l'approche neuronale des modèles de langue sur laquelle reposent les moteurs de traduction actuels, les failles de l'IA dénaturent le modèle humain que cette technique prétend reproduire et égaler. Par le volume de leurs productions, les modèles de langue basés sur l'IA contribuent au final à la diffusion d'un "junk language" ([10]), une langue malmenée et brutalisée, mélange de discours médiocres, tant sur le plan de la forme que des contenus.
+<p>A ce constat s'ajoute, comme trop souvent, celui d'une rédaction de piètre qualité, en dépit de la fluidité apparente. Inhérentes à l'approche neuronale des modèles de langue sur laquelle reposent les moteurs de traduction actuels, les failles de l'IA dénaturent le modèle humain que cette technique prétend reproduire et égaler. Par le volume de leurs productions, les modèles de langue basés sur l'IA contribuent au final à la diffusion d'un "junk language" ([11]), une langue malmenée et brutalisée, mélange de discours médiocres, tant sur le plan de la forme que des contenus.
 </p>
 <H2>Références</H2>
 <p>[1] https://blog.google/innovation-and-ai/technology/developers-tools/translategemma/
@@ -220,11 +297,12 @@ ffhal-01413662f ( https://hal.science/hal-01413662/document )
 <p>[3] LADMIRAL Jean-René, 2011, « Nous autres traductions, nous savons maintenant que nous sommes mortelles… », MONTI Enrico et SCHNYDER Peter (éd.), Autour de la retraduction, Paris, Orizons, collection « Universités », p. 29-47.
 <p>[4] https://www.lhistoire.fr/carte-blanche/plaidoyer-pour-la-retraduction
 <p>[5] https://www.defa-stiftung.de/filme/filme-suchen/der-schweigende-stern/]
-<p>[6] https://is.muni.cz/el/phil/jaro2019/PH0255/54275645/Lem_Astronauti__1951_.pdf
-<p>[7] https://fr.wikipedia.org/wiki/Dezs%C5%91_Kosztol%C3%A1nyi
-<p>[8] https://www.akademie-der-kuenste.eu/de/archiv/archivabteilungen/bertolt-brecht-archiv/
-<p>[9] https://lesarchivesduspectacle.net/o/14499-Theatre-Sarah-Bernhardt/Saison:1954
-<p>[10] "Junk Language - Our Everyday Life is Swamped with Linguistic Trash", 04/05/2004, https://cafeamericainmag.com/junk-language/
+<p>[6] https://download.arte-magazine.arte.tv/webmag/magazine/41-2014.pdf
+<p>[7] https://is.muni.cz/el/phil/jaro2019/PH0255/54275645/Lem_Astronauti__1951_.pdf
+<p>[8] https://fr.wikipedia.org/wiki/Dezs%C5%91_Kosztol%C3%A1nyi
+<p>[9] https://www.akademie-der-kuenste.eu/de/archiv/archivabteilungen/bertolt-brecht-archiv/
+<p>[10] https://lesarchivesduspectacle.net/o/14499-Theatre-Sarah-Bernhardt/Saison:1954
+<p>[11] "Junk Language - Our Everyday Life is Swamped with Linguistic Trash", 04/05/2004, https://cafeamericainmag.com/junk-language/
 </section>
 <HR>
 <section><!-- Licence  -->
