@@ -35,7 +35,7 @@ Dans cette dynamique techniciste, on assiste à une énième hécatombe. Après 
 </cite>
 
 <p>
-D'ailleurs, les relecteurs des maisons d'édition ne se privent pas, parfois, d'abuser de ce privilège, sur des critères géopolitiques discutables, dans une pratique de laquelle émane un parfum suranné de guerre froide, comme ici, dans les différentes adaptations de la nouvelle Astronauci (1951) de Stanislaw Lem, dans lesquelles les circonstances (pays et ou villes) sont modifiées sans égard à l'auteur :
+D'ailleurs, les relecteurs des maisons d'édition ne se privent pas, parfois, d'abuser de ce privilège, sur des critères géopolitiques discutables, dans une pratique de laquelle émane un parfum suranné de guerre froide, comme ici, dans les différentes adaptations de la nouvelle Astronauci ("Les astronautes") de Stanislaw Lem (1951, [5]) de Stanislaw Lem, dans lesquelles les circonstances (pays et ou villes) sont modifiées sans égard à l'auteur :
 </p>
 
 <table>
@@ -108,7 +108,7 @@ l’expédition soviétique devient... américain.
 <p>
 Si la pratique de la retraduction n'est pas nouvelle, comme nous venons de l'illustrer, l'IA, de par son approche générative, n'échappe pas non plus à ce travers, imposant à son tour des retouches opérées par un humain.
 
-Nous illustrerons la nécessité de cet effort de "retraduction" dans les textes s'inspirant du réel, à travers l'exemple suivant, tiré de la bande son (voir off) du film de science-fiction de RDA "Der schweigende Stern" ("L'Étoile du silence"), réalisé par Kurt Maetzig (1959, ([5]), d'après la nouvelle "Austronauci" ("Les astronautes") de Stanislaw Lem (1951, [7]) :
+Nous illustrerons la nécessité de cet effort de "retraduction" dans les textes s'inspirant du réel, à travers l'exemple suivant, tiré de la bande son (voir off) du film de science-fiction de RDA "Der schweigende Stern" ("L'Étoile du silence"), réalisé par Kurt Maetzig (1959, ([7]), d'après la nouvelle "Astronauci" :
 </p>
 <img width="900" alt="Der schweigende Stern" src="https://github.com/user-attachments/assets/6b1191fe-cef5-4231-9e57-4c9ce27ad5e2"/>
 
@@ -298,9 +298,9 @@ Voici, sous forme tabulaire, quelques-unes de ces erreurs :
 ffhal-01413662f ( https://hal.science/hal-01413662/document )
 <p>[3] LADMIRAL Jean-René, 2011, « Nous autres traductions, nous savons maintenant que nous sommes mortelles… », MONTI Enrico et SCHNYDER Peter (éd.), Autour de la retraduction, Paris, Orizons, collection « Universités », p. 29-47.
 <p>[4] https://www.lhistoire.fr/carte-blanche/plaidoyer-pour-la-retraduction
-<p>[5] https://www.defa-stiftung.de/filme/filme-suchen/der-schweigende-stern/]
+<p>[5] https://pl.wikipedia.org/wiki/Astronauci_(powie%C5%9B%C4%87)
 <p>[6] https://download.arte-magazine.arte.tv/webmag/magazine/41-2014.pdf
-<p>[7] https://is.muni.cz/el/phil/jaro2019/PH0255/54275645/Lem_Astronauti__1951_.pdf
+<p>[7] https://www.defa-stiftung.de/filme/filme-suchen/der-schweigende-stern/
 <p>[8] https://fr.wikipedia.org/wiki/Dezs%C5%91_Kosztol%C3%A1nyi
 <p>[9] https://www.akademie-der-kuenste.eu/de/archiv/archivabteilungen/bertolt-brecht-archiv/
 <p>[10] https://lesarchivesduspectacle.net/o/14499-Theatre-Sarah-Bernhardt/Saison:1954
