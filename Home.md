@@ -10,7 +10,13 @@
 <section><!-- Sommaire  -->
   <H1>TRADUCTION, IA, RÉ-ÉCRITURES</H1>
 <p>
+<table><tr><td>
 <img width="900" alt="Der schweigende Stern" src="https://github.com/user-attachments/assets/acff207d-44cd-48d5-8a98-b9610dfd104a" />
+</td></tr>
+<tr><td>
+<i>Der Schweigende Stern / L'étoile du silence (Kurt Maeztig, Filmstudio Wroclaw, Gruppe "Iluzjon" / DEFA-Studio für Spielfilme, 1959)</i>
+</td></tr></table>
+<p>
 <p>
 Dans cet espace, nous développerons quelques réflexions et analyses tirées de notre pratique de la traduction et des langues.
 <p>Cette pratique se nourrit désormais d'interactions inédites avec une nouvelle technologie : celle de l'intelligence artificielle.
