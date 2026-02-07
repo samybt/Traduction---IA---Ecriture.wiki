@@ -10,8 +10,11 @@
 <section><!-- Sommaire  -->
   <H1>TRADUCTION, IA, RÉ-ÉCRITURES</H1>
 <p>
+<img width="900" alt="Der schweigende Stern" src="https://github.com/user-attachments/assets/acff207d-44cd-48d5-8a98-b9610dfd104a" />
+<p>
 Dans cet espace, nous développerons quelques réflexions et analyses tirées de notre pratique de la traduction et des langues.
 <p>Cette pratique se nourrit désormais d'interactions inédites avec une nouvelle technologie : celle de l'intelligence artificielle.
+
 </p>
 <H2><a href="Traduction--IA--Ecriture.html">Traduction - IA - Ecriture</a></H2>
 <H2><a href="Traduire-en-2026-les-phrases-assassines.html">Traduire en 2026 : les phrases assassines</a></H2>
