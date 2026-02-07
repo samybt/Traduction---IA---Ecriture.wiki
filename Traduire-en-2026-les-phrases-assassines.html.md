@@ -106,7 +106,7 @@ l’expédition soviétique devient... américain.
 </cite>
 </p>
 <p>
-Si la pratique de la retraduction n'est pas nouvelle, comme nous venons de l'illustrer, l'IA, de par son approche générative, n'échappe pas non plus à ce travers, imposant à son tour des rééditions opérées par un humain, sans que l'on puisse, à proprement parler, de censure.
+Si la pratique de la retraduction n'est pas nouvelle, comme nous venons de l'illustrer, l'IA, de par son approche générative, n'échappe pas non plus à ce travers, imposant à son tour des rééditions opérées par un humain, sans que l'on puisse réellement parler de censure.
 
 Du constat de la réalité de la pratique de la retraduction, nous illustrerons la nécessité de cet effort dans les textes s'inspirant du réel, à travers l'exemple suivant, tiré de la bande son (voie off) du film de science-fiction de RDA "Der schweigende Stern" ("L'Étoile du silence"), réalisé par Kurt Maetzig (1959, ([7]), d'après la nouvelle de Stanislaw Lem, évoquée précédemment :
 </p>
