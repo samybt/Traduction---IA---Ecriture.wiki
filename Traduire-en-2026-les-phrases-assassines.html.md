@@ -35,7 +35,7 @@ Dans cette dynamique techniciste, on assiste à une énième hécatombe. Après 
 </cite>
 
 <p>
-D'ailleurs, les relecteurs des maisons d'édition ne se privent pas, parfois, d'abuser de ce privilège, sur des critères géopolitiques discutables, dans une pratique de laquelle émane un parfum suranné de guerre froide, comme ici, dans les différentes adaptations de la nouvelle Astronauci ("Les astronautes") de Stanislaw Lem (1951, [5]) de Stanislaw Lem, dans lesquelles les circonstances (pays et ou villes) sont modifiées sans égard à l'auteur :
+D'ailleurs, les relecteurs des maisons d'édition ne se privent pas, parfois, d'abuser de ce privilège, sur des critères géopolitiques discutables, dans une pratique de laquelle émane un parfum suranné de guerre froide, comme ici, dans les différentes adaptations de la nouvelle Astronauci ("Les astronautes") de Stanislaw Lem (1951, [5]), dans lesquelles les circonstances (pays et ou villes) sont modifiées sans égard à l'auteur :
 </p>
 
 <table>
@@ -143,7 +143,7 @@ Voici comment cet énoncé est traité par une poignée de traducteurs à base d
 Dans cet énoncé simple, les IA utilisées donnent une traduction concordante. A l'exception de TranslateGemma, qui, à la manière du "traducteur cleptomane" imaginé par Dezsö Kosztolányi ([8]), réduit arbitrairement la multiplicité de "cerveaux électroniques" à un ordinateur unique. Ce choix est surprenant lorsque l'on sait que, dans les années 50, plusieurs pays (aux USA, en Grande-Bretagne, en URSS, notamment) concevaient et construisaient des "cerveaux électroniques", ordinateurs de première génération, à tubes sous vide, qui connurent plusieurs versions successives.
 </p>
 <p>
-L'hypothèse selon laquelle l'IA aurait consulté le livre de Stanislaw Lem, dans lequel il est effectivement question du plus grand cerveau électronique du monde ("das damals größte Elektronenhirn der Welt"), situé dans les locaux de l'institut de mathématiques - à Leningrad dans l'édition polonaise de 1951 et l'édition allemande de 1958 (Verlag Volk und Welt) et à Berlin dans une édition ultérieure (Suhrkamp, 2013) - est en revanche très improbable.
+L'hypothèse selon laquelle l'IA aurait consulté la nouvelle de Stanislaw Lem, dans laquelle il est effectivement question d'un cerveau électronique, le plus grand du monde, ("das damals größte Elektronenhirn der Welt") est en revanche très improbable.
 </p>
 <p>
 Par ailleurs, toutes les IA, servilement, traduisent "den Schlüssel einer Sprache finden" par "trouver la clé d'une langue" alors que les connaissances communes sur les technologies de déchiffrement imposeraient de retenir la formulation "déchiffrer une langue", car plus précise.
