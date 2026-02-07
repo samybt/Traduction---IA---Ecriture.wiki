@@ -35,7 +35,7 @@ Dans cette dynamique techniciste, on assiste à une énième hécatombe. Après 
 </cite>
 
 <p>
-D'ailleurs, les relecteurs des maisons d'édition ne se privent pas, parfois, d'abuser de ce privilège, sur des critères géopolitiques discutables, dans une pratique de laquelle émane un parfum suranné de guerre froide, comme ici, dans les différentes adaptations de la nouvelle de Stanislaw Lem :
+D'ailleurs, les relecteurs des maisons d'édition ne se privent pas, parfois, d'abuser de ce privilège, sur des critères géopolitiques discutables, dans une pratique de laquelle émane un parfum suranné de guerre froide, comme ici, dans les différentes adaptations de la nouvelle de Stanislaw Lem, dans lesquelles les circosntances (pays et ou villes) sont modifiés arbitrairement :
 </p>
 
 <table>
@@ -54,7 +54,7 @@ Français</td>
 <td>
 Astronauti, Státní nakladatelství dětské knihy, 1956</td>
 <td>
-Der Planet des Todes, Verlag Volk und Welt, 195**</td>
+Der Planet des Todes, Verlag Volk und Welt, 1958</td>
 <td>
 Die Astronauten, Suhrkamp, 2013
 </td>
@@ -66,30 +66,29 @@ Feu Vénus, Hachette / Gallimard, 1962
 <tr>
 <td>
 Komise překladatelů měla k disposici tehdy největší na světě existující elektronový mozek, gigantický stroj,
-umístěný na čtyřech patrech Matematického ústavu v Leningradě.</td>
+umístěný na čtyřech patrech Matematického ústavu v <u>Leningradě</u>.</td>
 <td>
 Der Übersetzungskommission stand das damals größte Elektronenhirn der Welt zur Verfügung, eine
-mächtige Maschine, die vier Stockwerke des Mathematischen Instituts in Leningrad einnahm.
+mächtige Maschine, die vier Stockwerke des Mathematischen Instituts in <u>Leningrad</u> einnahm.
 </td>
 <td>
 Der Übersetzungskommission stand das damals größte Elektronengehirn
 der Welt zur Verfügung, eine mächtige Maschine, die vier Stockwerke des
-Mathematischen Instituts in Berlin einnahm.</td>
+Mathematischen Instituts in <u>Berlin</u> einnahm.</td>
 <td>
 </td>
 </tr>
 
 <tr>
 <td>
-V těchto chvílích zapojovala automatická relé podzemní kabely, spojující hlavní mozek s ostatními, které pracovaly rovněž v obvodu Leningradu. Nejčastěji vypomáhal elektronový mozek Ústavu pro theoretickou aerodynamiku.</td>
+V těchto chvílích zapojovala automatická relé podzemní kabely, spojující hlavní mozek s ostatními, které pracovaly rovněž v obvodu <u>Leningradu</u>. Nejčastěji vypomáhal elektronový mozek Ústavu pro theoretickou aerodynamiku.</td>
 <td>
-In solchen Fällen schalteten Sicherungen unterirdische Kabel ein, die das Zentralhirn mit anderen Elektronenhirnen im Gebiete Leningrads
-verbanden.</td>
+In solchen Fällen schalteten Sicherungen unterirdische Kabel ein, die das Zentralhirn mit anderen Elektronenhirnen im Gebiete <u>Leningrads</u> verbanden.</td>
 <td>
-In solchen Fällen schalteten Sicherungen unterirdische Kabel ein, die das Zentralhirn mit anderen Elektronengehirnen in Deutschland verbanden.
+In solchen Fällen schalteten Sicherungen unterirdische Kabel ein, die das Zentralhirn mit anderen Elektronengehirnen in <u>Deutschland</u> verbanden.
 </td>
 <td>
-Des transmetteurs automatiques branchèrent alors ses câbles souterrains à d’autres ordinateurs électroniques de Leningrad, comme par exemple au cerveau électrique de l’institut d’aérodynamique théorique</td>
+Des transmetteurs automatiques branchèrent alors ses câbles souterrains à d’autres ordinateurs électroniques de <u>Leningrad</u>, comme par exemple au cerveau électrique de l’institut d’aérodynamique théorique</td>
 </tr>
 </table>
 
@@ -97,11 +96,11 @@ Des transmetteurs automatiques branchèrent alors ses câbles souterrains à d�
 Le genre littéraire n'est pas, de loin, le seul qui fait l'objet de retraductions, réalisées sur différents critères et dont la nécessité peut être discutée.
 </p>
 <p>
-Ainsi, le changement de nationalité ou de nom des protagonistes, l'effacement de circonstances, en fonction du public ([6])) :
+Ainsi, le changement de nationalité ou de nom des protagonistes, l'effacement de circonstances, en fonction du public ([6]) :
 </p>
 <p>
 <cite>
-Mêlant habilement utopies scientificotechnologiques et message idéologique – les tenants du “socialisme réel” ne rêvent
+Mêlant habilement utopies scientifico-technologiques et message idéologique – les tenants du “socialisme réel” ne rêvent
 que de paix –, L’étoile du silence fut l’un des grands succès du cinéma est-allemand (4,3 millions d’entrées en RDA !) et séduisit même les Occidentaux. Ceux-ci en ont proposé des versions plus ou moins tronquées, notamment First spaceship on Venus (1962), dans laquelle le chef de
 l’expédition soviétique devient... américain.
 </cite>
