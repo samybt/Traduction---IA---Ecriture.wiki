@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8"/>
+</head>
+<body>
+<H1>Traduire en 2026 : les phrases assassines</H1>
+<p>Les langues étrangères, c’est trop dur, à ce qu’il paraît. C'est le jugement porté, peu ou prou, sur toutes les langues.
+<p>
+L’allemand, en particulier, a eu, pendant longtemps, cette réputation d’être une langue difficile.
+</p>
+<p>On entend d’ailleurs parfois l’affirmation : “<em>Deutsche Sprache, schwere Sprache</em>” (Langue allemande, langue difficile) qui semble une évidence, faute d’argumentation.
+</p>
+<p>Peut-on pour autant se reposer en toute confiance sur des outils récents comme l’intelligence artificielle (IA) loués à grand renfort de marketing, pour répondre aux besoins de la traduction ?
+</p>
+
+<p>Pour en juger, examinons de quoi est capable “TranslateGemma” ([1]), le tout récent outil de traduction de Google, présenté en janvier 2026, et qui promet de rivaliser avec les modèles d’OpenAI.
+</p>
+<H2>A qui profite le crime ?<H2>
+<p>Les modèles de traduction basés sur l'IA sont, comme tout discours produisant du sens, jaugés à l'aune de leurs énoncés, selon des critères qui balancent entre deux extrêmes : le critère quantitatif (exprimé par la vitesse et le volume, ces grandeurs étant synthétisées dans le débit de texte produit) et le critère qualitatif (exprimé, notamment, par la fidélité au texte source, mais aussi par l'adéquation au public cible).
+</p>
+<p>Dans l'état actuel de l'art, les deux extrêmes semblent difficilement conciliables : le traducteur humain est jugé dépassé par l'exigence quantitative (toujours plus de langues, à des volumes toujours plus considérables), imposée en particulier par la globalisation des échanges. Face à cette exigence, l'utopie du traducteur universel, machine omnisciente imaginée par la science-fiction, semble en passe de se réaliser, si l'on en croît les annonces de systèmes de traduction basées sur l'IA.
+</p>
+<p>
+Dans cette dynamique techniciste, on assiste à une énième hécatombe. Après la "mort du traducteur", évoquée par Mehran Zendehboudi ([2]), celle des traductions, qui, comme les civilisations, sont reconnues mortelles ([3]), nous assistons avec l'IA à l'effacement du réel, dont les textes ont vocation à rendre compte.
+</p>
+
+<H2>Des traductions mortelles</H2>
+<p>Le traductologue Jean-René Ladmiral, paraphrasant Paul Valéry, avance que les traductions, comme les civilisations, sont mortelles. De ce fait, il apparaît nécessaire de retraduire les textes qui ont pu l'être précédemment, afin de tenir compte des évolutions qui traversent les sociétés et, plus spécifiquement, afin de les adapter aux attentes des destinataires de ces traductions. Une position reconnue dans le genre littéraire ([4]).
+</p>
+
+<table><tr><td>
+<cite>
+"Qu'il soit nécessaire de retraduire les grandes œuvres de fiction tous les vingt ans va désormais de soi : nombre d'éditeurs admettent que l'apparition d'une nouvelle génération de lecteurs l'impose ; la langue du traducteur étant le reflet de son temps, elle évolue ; parfois, il faut rétablir des morceaux du texte original abusivement supprimés ; mais le plus souvent ce sont des questions de droits, parfois insurmontables, qui font obstacle."
+</td></tr></table>
+</cite>
+
+Le genre littéraire n'est pas, de loin, le seul qui mérite de bénéficier de retraductions. Nous illustrerons la nécessité de cet effort de "retraduction" dans les textes s'inspirant du réel, à travers l'exemple suivant, tiré du film de science-fiction de RDA "Der schweigende Stern" ("L'Étoile du silence"), réalisé par Kurt Maetzig (1959, ([5]), d'après la nouvelle "Austronauci" ("Les astronautes") de Stanislaw Lem (1951, [6]) :
+</p>
+<img width="900" alt="Der schweigende Stern" src="https://github.com/user-attachments/assets/6b1191fe-cef5-4231-9e57-4c9ce27ad5e2"/>
+
+<table><tr><td>
+<cite>
+Die grössten Elektronenhirne der Welt wurden einer internationalen Übersetzerkommission zur Verfügung gestellt, um den Schlüssel zu dieser unbekannten Sprache zu finden.
+</cite>
+</td></tr></table>
+Voici comment cet énoncé est traité par une poignée de traducteurs à base d'IA, en regard d'une contre-traduction humaine :
+</p>
+<p>
+<table border="1">
+<tr>
+<td><strong>Original</strong></td>
+<td><strong>Translate Gemma</strong></td>
+<td><strong>ChatGPT Translate</strong></td>
+<td><strong>Bing Translator</strong></td>
+<td><strong>Deepl</strong></td>
+<td><strong>Traduction humaine</strong></td>
+</tr>
+<tr>
+<td>Die grössten Elektronenhirne der Welt wurden einer internationalen Übersetzerkommission zur Verfügung gestellt, um den Schlüssel zu dieser unbekannten Sprache zu finden.</td>
+<td>Le plus grand cerveau électronique du monde a été mis à la disposition d'une commission internationale de traducteurs pour trouver la clé de cette langue inconnue.</td>
+<td>Les plus grands cerveaux électroniques du monde ont été mis à la disposition d’une commission internationale de traducteurs afin de trouver la clé de cette langue inconnue.</td>
+<td>Les plus grands cerveaux électroniques du monde ont été mis à la disposition d'une commission internationale de traducteurs afin de trouver la clé de cette langue inconnue</td>
+<td>Les plus grands cerveaux électroniques du monde ont été mis à la disposition d'une commission internationale de traducteurs afin de trouver la clé de cette langue inconnue.</td>
+<td>Les plus grands cerveaux électroniques du monde ont été mobilisés par une commission internationale de traducteurs afin de déchiffrer cette langue inconnue.</td>
+</tr>
+</table>
+</p>
+<p>
+Dans cet énoncé simple, les IA utilisées donnent une traduction concordante. A l'exception de TranslateGemma, qui, à la manière du "traducteur cleptomane" imaginé par Dezsö Kosztolányi ([7]), réduit arbitrairement la multiplicité de "cerveaux électroniques" à un ordinateur unique. Ce choix est surprenant lorsque l'on sait que, dans les années 50, plusieurs pays (aux USA, en Grande-Bretagne, en URSS, notamment) concevaient et construisaient des "cerveaux électroniques", ordinateurs de première génération, à tubes sous vide, qui connurent plusieurs versions successives.
+</p>
+<p>
+L'hypothèse selon laquelle l'IA aurait consulté le livre de Stanislaw Lem, dans lequel il est effectivement question du plus grand cerveau électronique du monde ("das damals größte Elektronenhirn der Welt"), situé dans les locaux de l'institut de mathématiques - à Leningrad dans l'édition polonaise de 1951 et l'édition allemande de 1958 (Verlag Volk und Welt) et à Berlin dans une édition ultérieure (Suhrkamp, 2013) - est en revanche très improbable.
+</p>
+<p>
+Par ailleurs, toutes les IA, servilement, traduisent "den Schlüssel einer Sprache finden" par "trouver la clé d'une langue" alors que les connaissances communes sur les technologies de déchiffrement imposeraient de retenir la formulation "déchiffrer une langue", car plus précise.
+</p>
+<p>
+Ainsi, ces traductions brutes générées par les IA devront être "retraduites". Si l'on veut les débarrasser de l'impression d'étrangeté qu'elles donnent et écarter toute suspicion d'imprécision, il faudra bien appliquer la recommandation découlant de l'analyse de Ladmiral, selon laquelle les traductions, étant mortelles, doivent faire l'objet d'une retraduction. 
+</p>
+<p>
+Pour nous autres traducteurs humains, voici donc l'ère de la "post-édition", variante non assumée de la retraduction, devenue désormais une pratique courante, et inspirée de la mystification du "Turc mécanique", du baron Johann Wolfgang von Kempelen, dissimulant dans un compartiment secret un joueur humain manipulant les pièces de l'échiquier.
+</p>
+
+<H2>L'effacement du réel</H2>
+<p>
+
+Prisonnière de son délire analogue à la démarche évoquée précédemment du "traducteur cleptomane", l'IA ajoute au vol le crime, travestissant ainsi le réel, comme nous allons l'illustrer brièvement.</p>
+
+<p>Prenons pour cela un article de la presse allemande (Neue Zeit, 23/06/1955), relatant la tournée à Paris du Berliner Ensemble, la compagnie théâtrale fondée par le dramaturge allemand Bertolt Brecht ([8]), lors de la représentation de sa pièce “Le cercle de craie caucasien” à l'occasion du Festival International d'Art Dramatique ([9]).
+</p>
+
+<img width="50%" alt="Neue Zeit 23-06-1955" src="https://github.com/user-attachments/assets/cd5c651e-c5b8-4408-b530-7e687b9a6635" />
+<p>
+(Neue Zeit, 23/06/1955)
+
+
+<p>Voici ce que produit TranslateGemma :
+
+<p>
+<table align="center"><em><strong>Paris célèbre la mort de Bertolt Brecht</strong>
+<tr>
+<td>
+Le Théâtre Sarah Bernhardt de Paris a accueilli avec enthousiasme l'ensemble de Berlin qui, avec "Le cercle de crayon du Caucase" de Brecht, a été invité au IIe Festival international du théâtre. Des personnalités de la vie culturelle, telles que Louis Aragon, Jean-Paul Sartre, Albert Camus, Gérard Philipe et Marcel Marceau, étaient présentes à la première. Des applaudissements furieux ont appelé les artistes autour d'Hélène Weigel à se mobiliser à maintes reprises. Le public parisien a acclamé avec enthousiasme Bert Brecht, qui, depuis sa loge, a remercié pour les applaudissements.
+<p>"Bert Brecht a remporté un grand succès avec son cercle de crayons du Caucase, confirmant l'impression forte qu'il avait laissée l'année précédente avec 'Mère Courage', écrit l'agence de presse AFP dans son reportage théâtral. En général, les représentations de l'Opéra de Pékin et de l'Ensemble de Berlin sont considérées comme les points culminants des festivals de théâtre de cette année.
+</em>
+</td>
+</tr>
+</table>
+
+<p>Impressionnant ? En apparence, en tout cas.
+
+<p>En effet, forgeant dans le titre une phrase assassine et factuellement fausse, l'IA contredit contre toute évidence la réalité, alors que le "Théâtre des Nations", mieux informé, titrait, dans un compte-rendu sur la représentation théâtrale : "Paris applaudit Brecht". Illustration à l'appui, corroborant l'article contemporain, tiré du quotidien est-allemand "Neue Zeit" :
+
+![Brecht 1955 Paris 2](https://github.com/user-attachments/assets/002c5a9e-f1dc-4ed5-b8c1-e67612248a3b)
+<p>
+(Brecht, Paris, 1955)
+</p>
+
+
+<p>N'en déplaise à l'interprétation fantaisiste que donne l'IA, le dramaturge était donc bien vivant, lorsque l'article a été publié :
+</p>
+<p>
+
+![Brecht 1955 Paris 1](https://github.com/user-attachments/assets/b2b07c4e-709c-43ad-b4d7-998cbd3c905e)
+(Brecht, 2e à partir de la gauche, Paris, 1955)
+</p>
+
+<p>Son décès surviendra en 1956 :
+</p>
+
+<img width="1411" width="50%" alt="Berliner Zeitung 16-08-1956_1" src="https://github.com/user-attachments/assets/d5effee8-9a24-471b-8816-327f59666862" />
+<p>(Berliner Zeitung, 16/08/1956)
+</p>
+
+<p>Les maladresses du modèle de langue, qui sont partagées avec d'autres IA, comme "ChatGPT Translate", sont mises en évidence dans le tableau ci-après :
+</p>
+
+<p>
+<table align="center"><em><strong>Paris célèbre Bertolt Brecht</strong>
+<tr>
+<td>
+Au Théâtre Sarah Bernhardt à Paris, le Berliner Ensemble a été célébré avec enthousiasme, venu présenter la pièce de Brecht « Le Cercle de craie caucasien » dans le cadre des IIe Festival international de théâtre. Des personnalités éminentes de la vie culturelle, telles que Louis Aragon, Jean-Paul Sartre, Albert Camus, Gérard Philipe et Marcel Marceau, avaient assisté à la première. Des applaudissements tempétueux rappelaient sans cesse sur scène les artistes autour d’Hélène Weigel. Le public parisien acclama avec ferveur Bert Brecht, qui remerciait pour les ovations depuis sa loge.
+« Avec son “Cercle de craie caucasien”, Bert Brecht a remporté un grand succès, confirmant la forte impression qu’il avait laissée l’année précédente avec “Mère Courage” », écrit l’agence de presse AFP dans son compte rendu théâtral. De manière générale, l’opinion publique parisienne considère les représentations de l’Opéra de Pékin et du Berliner Ensemble comme les temps forts exceptionnels des festivals de théâtre de cette année.</em>
+</td></tr></table>
+
+<p>
+Voici, sous forme tabulaire, quelques-unes de ces erreurs :
+</p>
+<table border="1">
+<tr>
+<td><strong>Original</strong></td>
+<td><strong>Translate Gemma</strong></td>
+<td><strong>ChatGPT Translate</strong></td>
+<td><strong>Traduction humaine</strong></td>
+</tr>
+<tr>
+<td>Paris feiert Bertolt Brecht</td>
+<td>Paris célèbre la mort de Bertolt Brecht</td>
+<td>Paris célèbre Bertolt Brecht</td>
+<td>Paris applaudit Bertolt Brecht</td>
+</tr>
+<tr>
+<td>das Berliner Ensemble</td>
+<td>l'ensemble de Berlin</td>
+<td>Berliner Ensemble</td>
+<td>Berliner Ensemble</td>
+</tr>
+</tr>
+<tr>
+<td>der kaukasische Kreidekreis</td>
+<td>le cercle de crayon(s) du Caucase</td>
+<td>Le Cercle de craie caucasien</td>
+<td>le Cercle de craie caucasien</td>
+</tr>
+<tr>
+<td>Stürmischer Beifall</td>
+<td>des applaudissements furieux</td>
+<td>des applaudissements tempétueux</td>
+<td>abondamment ovationnés</td>
+</tr>
+<tr>
+<td>... rief die Künstler ... immer wieder auf die Bühne</td>
+<td>... ont appelé les artistes ... à se mobiliser à maintes reprises</td>
+<td>rappelaient sans cesse sur scène les artistes</td>
+<td>... les artistes ... ont été rappelés plusieurs fois</td>
+</tr>
+<tr>
+<td>Theaterbericht</td>
+<td>reportage théâtral</td>
+<td>compte rendu théâtral</td>
+<td>article</td>
+</tr>
+<tr>
+<td>Höhepunkte</td>
+<td>points culminants</td>
+<td>temps forts</td>
+<td>temps forts</td>
+</tr>
+<tr>
+<td>Internationale Theaterfestspiele</td>
+<td>Festival international du théâtre</td>
+<td>Festival international de théâtre</td>
+<td>Festival International d'Art Dramatique </td>
+</tr>
+</table>
+<p>
+</p>
+
+<H2>En guise de conclusion</H2>
+<p>En conclusion, et nous le constatons dans notre pratique des langues, utiliser un outil comme l'IA pour traduire ce n'est pas une pratique anodine.
+</p>
+<p>Mais une utilisation non raisonnée est-elle judicieuse, lorsque ces outils persistent à “halluciner” et multiplient les bévues ? Les quelques exemples présentés ci-dessus imposent de douter de la pertinence de ces outils.
+</p>
+<p>A ce constat s'ajoute, comme trop souvent, celui d'une rédaction de piètre qualité, en dépit de la fluidité apparente. Inhérentes à l'approche neuronale des modèles de langue sur laquelle reposent les moteurs de traduction actuels, les failles de l'IA dénaturent le modèle humain que cette technique prétend reproduire et égaler. Par le volume de leurs productions, les modèles de langue basés sur l'IA contribuent au final à la diffusion d'un "junk language" ([10]), une langue malmenée et brutalisée, mélange de discours médiocres, tant sur le plan de la forme que des contenus.
+</p>
+<H2>Références</H2>
+<p>[1] https://blog.google/innovation-and-ai/technology/developers-tools/translategemma/
+<p>[2] Mehran Zendehboudi. La mort du traducteur Théorie anti-intentionnaliste de la traduction. 2016.
+ffhal-01413662f ( https://hal.science/hal-01413662/document )
+<p>[3] LADMIRAL Jean-René, 2011, « Nous autres traductions, nous savons maintenant que nous sommes mortelles… », MONTI Enrico et SCHNYDER Peter (éd.), Autour de la retraduction, Paris, Orizons, collection « Universités », p. 29-47.
+<p>[4] https://www.lhistoire.fr/carte-blanche/plaidoyer-pour-la-retraduction
+<p>[5] https://www.defa-stiftung.de/filme/filme-suchen/der-schweigende-stern/]
+<p>[6] https://is.muni.cz/el/phil/jaro2019/PH0255/54275645/Lem_Astronauti__1951_.pdf
+<p>[7] https://fr.wikipedia.org/wiki/Dezs%C5%91_Kosztol%C3%A1nyi
+<p>[8] https://www.akademie-der-kuenste.eu/de/archiv/archivabteilungen/bertolt-brecht-archiv/
+<p>[9] https://lesarchivesduspectacle.net/o/14499-Theatre-Sarah-Bernhardt/Saison:1954
+<p>[10] "Junk Language - Our Everyday Life is Swamped with Linguistic Trash", 04/05/2004, https://cafeamericainmag.com/junk-language/
+</section>
+<HR>
+<section><!-- Licence  -->
+<p xmlns:cc="http://creativecommons.org/ns#" xmlns:dct="http://purl.org/dc/terms/"><a property="dct:title" rel="cc:attributionURL" href="https://github.com/samybt/Traduction---IA---Ecriture/wiki/">Traduction, IA, écriture</a> by <a rel="cc:attributionURL dct:creator" property="cc:attributionName" href="https://www.linkedin.com/in/samy-boutayeb/">Samy Boutayeb</a> is licensed under <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/?ref=chooser-v1" target="_blank" rel="license noopener noreferrer" style="display:inline-block;">CC BY-NC-ND 4.0<img style="height:22px!important;margin-left:3px;vertical-align:text-bottom;" src="https://mirrors.creativecommons.org/presskit/icons/cc.svg?ref=chooser-v1"><img style="height:22px!important;margin-left:3px;vertical-align:text-bottom;" src="https://mirrors.creativecommons.org/presskit/icons/by.svg?ref=chooser-v1"><img style="height:22px!important;margin-left:3px;vertical-align:text-bottom;" src="https://mirrors.creativecommons.org/presskit/icons/nc.svg?ref=chooser-v1"><img style="height:22px!important;margin-left:3px;vertical-align:text-bottom;" src="https://mirrors.creativecommons.org/presskit/icons/nd.svg?ref=chooser-v1"></a></p>
+</section>
+</body>
+</html>
