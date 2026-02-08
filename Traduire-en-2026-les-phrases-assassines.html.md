@@ -35,7 +35,7 @@ Dans cette dynamique techniciste, on assiste à une énième hécatombe. Après 
 </cite>
 
 <p>
-D'ailleurs, les relecteurs des maisons d'édition ne se privent pas, parfois, d'abuser de ce privilège, sur des critères géopolitiques discutables, dans une pratique de laquelle émane un parfum suranné de guerre froide, comme ici, dans les différentes adaptations de la nouvelle Astronauci ("Les astronautes") de Stanislaw Lem (1951, [5]), dans lesquelles les circonstances (pays et villes) sont modifiées sans égard à l'auteur :
+D'ailleurs, les relecteurs des maisons d'édition ne se privent pas, parfois, d'abuser de ce privilège, sur des critères variés : ici, en raison de considérations géopolitiques discutables, dans une pratique de laquelle émane un parfum suranné de guerre froide, comme ici, dans les différentes adaptations de la nouvelle Astronauci ("Les astronautes") de Stanislaw Lem (1951, [5]), dans lesquelles les circonstances (pays et villes) sont modifiées sans égard à l'auteur :
 </p>
 
 <table>
@@ -108,7 +108,7 @@ l’expédition soviétique devient... américain.
 <p>
 La pratique de la retraduction n'est pas nouvelle, comme nous venons de l'illustrer. Lui attribuer le caractère de censure ouvre un autre débat, qui dépasse notre propos. Quant à l'IA, de par son approche générative, elle n'échappe pas non plus à cette pratique, imposant à son tour des rééditions opérées par un humain, pour des raisons liées à des défaillances spécifiques.
 
-Partant du constat de la réalité de la pratique de la retraduction, nous illustrerons à présent la nécessité de cet effort dans les textes s'inspirant du réel, à travers l'exemple suivant, tiré de la bande son (voie off) du film de science-fiction de RDA "Der schweigende Stern" ("L'Étoile du silence"), réalisé par Kurt Maetzig (1959, ([7]), d'après la nouvelle de Stanislaw Lem, évoquée précédemment :
+Partant du constat de la réalité de la pratique de la retraduction, nous illustrerons à présent la nécessité de cet effort dans les textes s'inspirant du réel, à travers l'exemple suivant, tiré de la bande son (voie off) du film de science-fiction "Der schweigende Stern" ("L'Étoile du silence"), co-produit par la RDA et la Pologne, et réalisé par Kurt Maetzig (1959, ([7]), d'après la nouvelle de Stanislaw Lem, évoquée précédemment :
 </p>
 <img width="900" alt="Der schweigende Stern" src="https://github.com/user-attachments/assets/6b1191fe-cef5-4231-9e57-4c9ce27ad5e2"/>
 
