@@ -114,7 +114,7 @@ Partant du constat de la réalité de la pratique de la retraduction, nous illus
 
 <table><tr><td>
 <cite>
-Die grössten Elektronenhirne der Welt wurden einer internationalen Übersetzerkommission zur Verfügung gestellt, um den Schlüssel zu dieser unbekannten Sprache zu finden.
+Die grössten Elektronenhirne der Welt wurden einer internationalen Übersetzerkommission zur Verfügung gestellt, um den Schlüssel zu dieser unbekannten Sprache zu finden (capture d'écran du film "Der schweigende Stern", de Kurt Maetzig, 1959).
 </cite>
 </td></tr></table>
 Voici comment cet énoncé est traité par une poignée de traducteurs à base d'IA, en regard d'une contre-traduction humaine :
@@ -187,7 +187,7 @@ Le Théâtre Sarah Bernhardt de Paris a accueilli avec enthousiasme l'ensemble d
 
 ![Brecht 1955 Paris 2](https://github.com/user-attachments/assets/002c5a9e-f1dc-4ed5-b8c1-e67612248a3b)
 <p>
-(Brecht, Paris, 1955)
+(Brecht, Paris, 1955, capture d'écran du film "Brecht", de Heinrich Breloer, 2019)
 </p>
 
 
@@ -196,7 +196,7 @@ Le Théâtre Sarah Bernhardt de Paris a accueilli avec enthousiasme l'ensemble d
 <p>
 
 ![Brecht 1955 Paris 1](https://github.com/user-attachments/assets/b2b07c4e-709c-43ad-b4d7-998cbd3c905e)
-(Brecht, 2e à partir de la gauche, Paris, 1955)
+(Brecht, 2e à partir de la gauche, Paris, 1955, capture d'écran du film "Brecht", de Heinrich Breloer, 2019)
 </p>
 
 <p>Son décès surviendra en effet en 1956 :
