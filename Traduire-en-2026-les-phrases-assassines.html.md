@@ -290,8 +290,17 @@ Voici, sous forme tabulaire, quelques-unes de ces erreurs :
 </p>
 <p>Mais une utilisation non raisonnée est-elle judicieuse, lorsque ces outils persistent à “halluciner” et multiplient les bévues ? Les quelques exemples présentés ci-dessus imposent de douter de la pertinence de ces outils.
 </p>
-<p>A ce constat s'ajoute, comme trop souvent, celui d'une rédaction de piètre qualité, en dépit de la fluidité apparente. Inhérentes à l'approche neuronale des modèles de langue sur laquelle reposent les moteurs de traduction actuels, les failles de l'IA dénaturent le modèle humain que cette technique prétend reproduire et égaler. Par le volume de leurs productions, les modèles de langue basés sur l'IA contribuent au final à la diffusion d'un "junk language" ([11]), une langue malmenée et brutalisée, mélange de discours médiocres, tant sur le plan de la forme que des contenus.
+<p>A ce constat s'ajoute, comme trop souvent, celui d'une rédaction de piètre qualité, en dépit de la fluidité apparente.
 </p>
+<p>Inhérentes à l'approche neuronale des modèles de langue sur laquelle reposent les moteurs de traduction actuels, les failles de l'IA dénaturent le modèle humain que cette technique prétend reproduire et égaler. Par le volume de leurs productions, les modèles de langue basés sur l'IA contribuent au final à la diffusion d'un "junk language" ([11]), une langue malmenée et brutalisée, mélange de discours médiocres, tant sur le plan de la forme que des contenus.
+<p>Partant de ce constat, nous rejoignons les conclusions d'une étude récente ([12]) :
+<p><i>
+GenAI and LLMs in particular offer powerful tools but not catch-all solutions. Translation and interpreting are complex, human-centred communication activities that require much more than probabilistic prediction. In contexts where understanding, trustworthiness, and clarity are crucial, and especially where sensitive data and high-stakes settings are involved, professional expertise remains irreplaceable and should be pursued and duly rewarded at fair rates. Responsible AI use—anchored in human values, ethics, equity and the pursuit of quality in communication—is the only sustainable path forward.
+</i>
+</p>
+
+</p>
+
 <H2>Références</H2>
 <p>[1] https://blog.google/innovation-and-ai/technology/developers-tools/translategemma/
 <p>[2] Mehran Zendehboudi. La mort du traducteur Théorie anti-intentionnaliste de la traduction. 2016.
@@ -305,6 +314,8 @@ ffhal-01413662f ( https://hal.science/hal-01413662/document )
 <p>[9] https://www.akademie-der-kuenste.eu/de/archiv/archivabteilungen/bertolt-brecht-archiv/
 <p>[10] https://lesarchivesduspectacle.net/o/14499-Theatre-Sarah-Bernhardt/Saison:1954
 <p>[11] "Junk Language - Our Everyday Life is Swamped with Linguistic Trash", 04/05/2004, https://cafeamericainmag.com/junk-language/
+<p>[12] Peeters, K., Daems, J., Plieseis, C., Rivas Ginel, M. I., Şahin, M. et al. (2025). AI for Translation and Interpreting.
+A Roadmap for Users and Policy Makers. Conseil Européen pour les Langues / European Language Council. doi: 10.5281/zenodo.17531283 ( https://www.reseau-ltt.net/wp-content/uploads/2025/11/AI-for-Translation-and-Interpreting.-A-roadmap-for-users-and-policy-makers.pdf )
 </section>
 <HR>
 <section><!-- Licence  -->
