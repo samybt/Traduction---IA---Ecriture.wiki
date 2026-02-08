@@ -13,7 +13,7 @@ L’allemand, en particulier, a eu, pendant longtemps, cette réputation d’êt
 </p>
 <p>Peut-on pour autant se reposer en toute confiance sur des outils récents comme l’intelligence artificielle (IA) loués à grand renfort de marketing, pour répondre aux besoins de la traduction ?
 </p>
-<p>Pour en juger, examinons de quoi est capable “TranslateGemma” ([1]), le tout récent outil de traduction de Google, présenté en janvier 2026, et qui promet de rivaliser avec les modèles d’OpenAI.
+<p>Pour en juger, examinons de quoi est capable “TranslateGemma” ([1]), le tout récent outil de traduction de Google, présenté en janvier 2026, et qui promet de rivaliser avec des modèles tels qu’OpenAI.
 </p>
 <H2>A qui profite le crime ?<H2>
 <p>Les modèles de traduction basés sur l'IA sont, comme tout discours produisant du sens, jaugés à l'aune de leurs énoncés, selon des critères qui balancent entre deux extrêmes : le critère quantitatif (exprimé par la vitesse et le volume, ces grandeurs étant synthétisées dans le débit de texte produit) et le critère qualitatif (exprimé, notamment, par la fidélité au texte source, mais aussi par l'adéquation au public cible).
@@ -35,7 +35,7 @@ Dans cette dynamique techniciste, on assiste à une énième hécatombe. Après 
 </cite>
 
 <p>
-D'ailleurs, les relecteurs des maisons d'édition ne se privent pas, parfois, d'abuser de ce privilège, sur des critères variés : ici, en raison de considérations géopolitiques discutables, dans une pratique de laquelle émane un parfum suranné de guerre froide, comme ici, dans les différentes adaptations de la nouvelle Astronauci ("Les astronautes") de Stanislaw Lem (1951, [5]), dans lesquelles les circonstances (pays et villes) sont modifiées sans égard pour l'auteur :
+D'ailleurs, les relecteurs des maisons d'édition ne se privent pas, parfois, d'abuser de ce privilège, sur des critères variés : par exemple, en raison de considérations géopolitiques discutables, dans une pratique de laquelle émane un parfum suranné de guerre froide, comme ici, dans les différentes adaptations de la nouvelle "Astronauci" ("Les astronautes") de Stanislaw Lem (1951, [5]), dans lesquelles les circonstances (pays et villes) sont modifiées sans égard pour l'auteur :
 </p>
 
 <table>
@@ -106,9 +106,9 @@ l’expédition soviétique devient... américain.
 </cite>
 </p>
 <p>
-La pratique de la retraduction n'est pas nouvelle, comme nous venons de l'illustrer. Lui attribuer le caractère de censure ouvre un autre débat, qui dépasse notre propos. Quant à l'IA, de par son approche générative, elle n'échappe pas non plus à cette pratique, imposant à son tour des rééditions opérées par un humain, pour des raisons liées, plus précisément, à des défaillances spécifiques.
+La pratique de la retraduction n'est pas nouvelle, comme nous venons de l'illustrer. Lui attribuer le caractère de censure ouvrirait un autre débat, qui dépasse notre propos. Quant à l'IA, de par son approche générative, elle n'échappe pas non plus à cette pratique, imposant à son tour des rééditions opérées par un correcteur humain, pour des raisons liées, plus précisément, à des défaillances spécifiques à l'IA.
 
-Partant du constat de la réalité de la pratique de la retraduction, nous illustrerons à présent la nécessité de cet effort dans les textes s'inspirant du réel, à travers l'exemple suivant, tiré de la bande son (voix off) du film de science-fiction "Der schweigende Stern" ("L'Étoile du silence"), co-produit par la RDA et la Pologne, et réalisé par Kurt Maetzig (1959, ([7]), d'après la nouvelle de Stanislaw Lem, évoquée précédemment :
+Partant du constat de la réalité que représente la pratique de la retraduction, nous illustrerons à présent la nécessité d'un effort de réécriture dans les textes. Examinons pour cela l'exemple suivant, tiré de la bande son (voix off) du film de science-fiction "Der schweigende Stern" ("L'Étoile du silence"), co-produit par la RDA et la Pologne, et réalisé par Kurt Maetzig (1959, ([7]), d'après la nouvelle de Stanislaw Lem, évoquée précédemment :
 </p>
 <img width="900" alt="Der schweigende Stern" src="https://github.com/user-attachments/assets/6b1191fe-cef5-4231-9e57-4c9ce27ad5e2"/>
 
