@@ -186,23 +186,15 @@ Le Théâtre Sarah Bernhardt de Paris a accueilli avec enthousiasme l'ensemble d
 
 <p>En effet, forgeant dans le titre une phrase assassine et factuellement fausse, l'IA contredit contre toute évidence la réalité, alors que le "Théâtre des Nations", mieux informé, titrait, dans un compte-rendu sur la représentation théâtrale : "Paris applaudit Brecht". Illustration à l'appui, corroborant l'article contemporain, tiré du quotidien est-allemand "Neue Zeit" :
 
-<table><tr><td>
 ![Brecht 1955 Paris 2](https://github.com/user-attachments/assets/002c5a9e-f1dc-4ed5-b8c1-e67612248a3b)
-</td></tr>
-<tr><td>
 (Brecht, Paris, 1955, capture d'écran du film "Brecht", de Heinrich Breloer, 2019)
-</td></tr></table>
 
 <p>N'en déplaise à l'interprétation fantaisiste que donne l'IA, le dramaturge était donc bien vivant, lorsque l'article a été publié.
 </p>
 <p>
 
-<table><tr><td>
 ![Brecht 1955 Paris 1](https://github.com/user-attachments/assets/b2b07c4e-709c-43ad-b4d7-998cbd3c905e)
-</td>
-</tr><tr><td>
 (Brecht, 2e à partir de la gauche, Paris, 1955, capture d'écran du film "Brecht", de Heinrich Breloer, 2019)
-</td></tr></table>
 
 <p>Son décès surviendra en effet en 1956 :
 </p>
