@@ -307,9 +307,8 @@ GenAI and LLMs in particular offer powerful tools but not catch-all solutions. T
 
 <H2>Références</H2>
 <p>[1] https://blog.google/innovation-and-ai/technology/developers-tools/translategemma/
-<p>[2] Mehran Zendehboudi. La mort du traducteur Théorie anti-intentionnaliste de la traduction. 2016.
-ffhal-01413662f ( https://hal.science/hal-01413662/document )
-<p>[3] LADMIRAL Jean-René, 2011, « Nous autres traductions, nous savons maintenant que nous sommes mortelles… », MONTI Enrico et SCHNYDER Peter (éd.), Autour de la retraduction, Paris, Orizons, collection « Universités », p. 29-47.
+<p>[2] Zendehboudi Mehran. La mort du traducteur Théorie anti-intentionnaliste de la traduction. 2016. ( https://hal.science/hal-01413662/document )
+<p>[3] Ladmiral Jean-René, 2011, « Nous autres traductions, nous savons maintenant que nous sommes mortelles… », MONTI Enrico et SCHNYDER Peter (éd.), Autour de la retraduction, Paris, Orizons, collection « Universités », p. 29-47.
 <p>[4] https://www.lhistoire.fr/carte-blanche/plaidoyer-pour-la-retraduction
 <p>[5] https://pl.wikipedia.org/wiki/Astronauci_(powie%C5%9B%C4%87)
 <p>[6] https://download.arte-magazine.arte.tv/webmag/magazine/41-2014.pdf
