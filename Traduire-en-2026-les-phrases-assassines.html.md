@@ -290,12 +290,12 @@ Voici, sous forme tabulaire, quelques-unes de ces erreurs :
 </p>
 <p>Mais une utilisation non raisonnée est-elle judicieuse, lorsque ces outils persistent à “halluciner” et multiplient les bévues ? Les quelques exemples présentés ci-dessus imposent de douter de la pertinence de ces outils.
 </p>
-<p>A ce constat s'ajoute, comme trop souvent, celui d'une rédaction de piètre qualité, en dépit de la fluidité apparente.
+<p>A cette appréciation s'ajoute, comme trop souvent, le constat d'une rédaction de piètre qualité, en dépit de la fluidité apparente.
 </p>
 <p>
-Par conséquent, si l'on veut bien répondre à la question "A qui profite le crime ?", posée plus haut, si l'on considère les milliards d'investissements consentis en faveur de l'IA, les gagnants seront, à n'en pas douter, les quelques acteurs majeurs qui réussiront à imposer leur produit et à le monnayer.
+Par conséquent, si l'on veut bien répondre à la question "A qui profite le crime ?", posée plus haut, en considérant les milliards d'investissements consentis en faveur de l'IA, les gagnants seront, à n'en pas douter, les quelques acteurs majeurs qui réussiront à imposer leur produit et à le monnayer.
 </p>
-<p>Quant aux perdants, qui se profilent dès à présent, ce sont les usagers de la langue (qu'il s'agisse du grand public ou bien des professionnels), dans la mesure où l'impact porte sur les moyens de communication des usagers (la langue) et les contenus (les discours) qu'ils échangent.
+<p>Quant aux perdants, qui se profilent dès à présent, ce sont les usagers de la langue (qu'il s'agisse du grand public ou bien des professionnels), dans la mesure où l'impact de cette évolution technologique porte sur les moyens de communication des usagers (la langue) et les contenus (les discours) qu'ils échangent.
 </p>
 <p>En effet, les failles de l'IA, inhérentes à l'approche neuronale des modèles de langue sur laquelle reposent les moteurs de traduction actuels, dénaturent le modèle humain que cette technique prétend reproduire et égaler. Par le volume de leurs productions, les modèles de langue basés sur l'IA contribuent au final à la diffusion d'un "junk language" ([11]), une langue malmenée et brutalisée, mélange de discours médiocres, tant sur le plan de la forme que des contenus.
 </p>
