@@ -96,13 +96,11 @@ Des transmetteurs automatiques branchèrent alors ses câbles souterrains à d�
 Le genre littéraire n'est pas, de loin, le seul qui fasse l'objet de retraductions, réalisées sur différents critères et dont la nécessité peut être discutée.
 </p>
 <p>
-Ainsi, le changement de nationalité ou de nom des protagonistes, l'effacement de circonstances, en fonction du public ([6]) :
+Ainsi, le changement de nationalité ou de nom des protagonistes, l'effacement de circonstances, en fonction du public, comme dans le film "Der schweigende Stern", inspiré de la nouvelle de Lem, et ses adaptations successives ("l'étoile du silence", "First spaceship on Venus") ([6]) :
 </p>
 <p>
 <cite>
-Mêlant habilement utopies scientifico-technologiques et message idéologique – les tenants du “socialisme réel” ne rêvent
-que de paix –, L’étoile du silence fut l’un des grands succès du cinéma est-allemand (4,3 millions d’entrées en RDA !) et séduisit même les Occidentaux. Ceux-ci en ont proposé des versions plus ou moins tronquées, notamment First spaceship on Venus (1962), dans laquelle le chef de
-l’expédition soviétique devient... américain.
+Mêlant habilement utopies scientifico-technologiques et message idéologique – les tenants du “socialisme réel” ne rêvent que de paix –, L’étoile du silence fut l’un des grands succès du cinéma est-allemand (4,3 millions d’entrées en RDA !) et séduisit même les Occidentaux. Ceux-ci en ont proposé des versions plus ou moins tronquées, notamment First spaceship on Venus (1962), dans laquelle le chef de l’expédition soviétique devient... américain.
 </cite>
 </p>
 <p>
@@ -113,8 +111,7 @@ Partant du constat de la réalité que représente la pratique de la retraductio
 <img width="900" alt="Der schweigende Stern" src="https://github.com/user-attachments/assets/6b1191fe-cef5-4231-9e57-4c9ce27ad5e2"/>
 
 <table><tr><td>
-<cite>
-Die grössten Elektronenhirne der Welt wurden einer internationalen Übersetzerkommission zur Verfügung gestellt, um den Schlüssel zu dieser unbekannten Sprache zu finden</cite>
+<cite>"Die grössten Elektronenhirne der Welt wurden einer internationalen Übersetzerkommission zur Verfügung gestellt, um den Schlüssel zu dieser unbekannten Sprache zu finden"</cite>
 <p>(capture d'écran du film "Der schweigende Stern", de Kurt Maetzig, 1959)
 </td></tr></table>
 Voici comment cet énoncé est traité par une poignée de traducteurs à base d'IA, en regard d'une contre-traduction humaine :
