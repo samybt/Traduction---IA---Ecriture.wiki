@@ -292,13 +292,17 @@ Voici, sous forme tabulaire, quelques-unes de ces erreurs :
 </p>
 <p>A ce constat s'ajoute, comme trop souvent, celui d'une rédaction de piètre qualité, en dépit de la fluidité apparente.
 </p>
-<p>Inhérentes à l'approche neuronale des modèles de langue sur laquelle reposent les moteurs de traduction actuels, les failles de l'IA dénaturent le modèle humain que cette technique prétend reproduire et égaler. Par le volume de leurs productions, les modèles de langue basés sur l'IA contribuent au final à la diffusion d'un "junk language" ([11]), une langue malmenée et brutalisée, mélange de discours médiocres, tant sur le plan de la forme que des contenus.
-<p>Partant de ce constat, nous rejoignons les conclusions d'une étude récente ([12]) :
+<p>
+Par conséquent, si l'on veut bien répondre à la question "A qui profite le crime ?", posée plus haut, si l'on considère les milliards d'investissements consentis en faveur de l'IA, les gagnants seront, à n'en pas douter, les quelques acteurs majeurs qui réussiront à imposer leur produit et à le monnayer.
+</p>
+<p>Quant aux perdants, qui se profilent dès à présent, ce sont les usagers de la langue (qu'il s'agisse du grand public ou bien des professionnels), dans la mesure où l'impact porte sur les moyens de communication des usagers (la langue) et les contenus (les discours) qu'ils échangent.
+</p>
+<p>En effet, les failles de l'IA, inhérentes à l'approche neuronale des modèles de langue sur laquelle reposent les moteurs de traduction actuels, dénaturent le modèle humain que cette technique prétend reproduire et égaler. Par le volume de leurs productions, les modèles de langue basés sur l'IA contribuent au final à la diffusion d'un "junk language" ([11]), une langue malmenée et brutalisée, mélange de discours médiocres, tant sur le plan de la forme que des contenus.
+</p>
+<p>Partant de ce constat, nous rejoignons les conclusions d'une étude publiée fin 2025 ([12]) :
 <p><i>
 GenAI and LLMs in particular offer powerful tools but not catch-all solutions. Translation and interpreting are complex, human-centred communication activities that require much more than probabilistic prediction. In contexts where understanding, trustworthiness, and clarity are crucial, and especially where sensitive data and high-stakes settings are involved, professional expertise remains irreplaceable and should be pursued and duly rewarded at fair rates. Responsible AI use—anchored in human values, ethics, equity and the pursuit of quality in communication—is the only sustainable path forward.
 </i>
-</p>
-
 </p>
 
 <H2>Références</H2>
