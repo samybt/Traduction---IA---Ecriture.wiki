@@ -114,8 +114,8 @@ Partant du constat de la réalité que représente la pratique de la retraductio
 
 <table><tr><td>
 <cite>
-Die grössten Elektronenhirne der Welt wurden einer internationalen Übersetzerkommission zur Verfügung gestellt, um den Schlüssel zu dieser unbekannten Sprache zu finden (capture d'écran du film "Der schweigende Stern", de Kurt Maetzig, 1959).
-</cite>
+Die grössten Elektronenhirne der Welt wurden einer internationalen Übersetzerkommission zur Verfügung gestellt, um den Schlüssel zu dieser unbekannten Sprache zu finden</cite>
+<p>(capture d'écran du film "Der schweigende Stern", de Kurt Maetzig, 1959)
 </td></tr></table>
 Voici comment cet énoncé est traité par une poignée de traducteurs à base d'IA, en regard d'une contre-traduction humaine :
 </p>
@@ -162,11 +162,12 @@ Prisonnière de son délire analogue à la démarche évoquée précédemment du
 
 <p>Prenons pour cela un article de la presse allemande (Neue Zeit, 23/06/1955), relatant la tournée à Paris du Berliner Ensemble, la compagnie théâtrale fondée par le dramaturge allemand Bertolt Brecht ([9]), lors de la représentation de sa pièce “Le cercle de craie caucasien” à l'occasion du Festival International d'Art Dramatique ([10]).
 </p>
-
+<table><tr><td>
 <img width="50%" alt="Neue Zeit 23-06-1955" src="https://github.com/user-attachments/assets/cd5c651e-c5b8-4408-b530-7e687b9a6635" />
-<p>
+</td></tr>
+<tr><td>
 (Neue Zeit, 23/06/1955)
-
+</td></tr></table>
 
 <p>Voici ce que produit TranslateGemma :
 
@@ -185,26 +186,33 @@ Le Théâtre Sarah Bernhardt de Paris a accueilli avec enthousiasme l'ensemble d
 
 <p>En effet, forgeant dans le titre une phrase assassine et factuellement fausse, l'IA contredit contre toute évidence la réalité, alors que le "Théâtre des Nations", mieux informé, titrait, dans un compte-rendu sur la représentation théâtrale : "Paris applaudit Brecht". Illustration à l'appui, corroborant l'article contemporain, tiré du quotidien est-allemand "Neue Zeit" :
 
+<table><tr><td>
 ![Brecht 1955 Paris 2](https://github.com/user-attachments/assets/002c5a9e-f1dc-4ed5-b8c1-e67612248a3b)
-<p>
+</td></tr>
+<tr><td>
 (Brecht, Paris, 1955, capture d'écran du film "Brecht", de Heinrich Breloer, 2019)
-</p>
-
+</td></tr></table>
 
 <p>N'en déplaise à l'interprétation fantaisiste que donne l'IA, le dramaturge était donc bien vivant, lorsque l'article a été publié.
 </p>
 <p>
 
+<table><tr><td>
 ![Brecht 1955 Paris 1](https://github.com/user-attachments/assets/b2b07c4e-709c-43ad-b4d7-998cbd3c905e)
+</td>
+</tr><tr><td>
 (Brecht, 2e à partir de la gauche, Paris, 1955, capture d'écran du film "Brecht", de Heinrich Breloer, 2019)
-</p>
+</td></tr></table>
 
 <p>Son décès surviendra en effet en 1956 :
 </p>
 
+<table><tr><td>
 <img width="1411" width="50%" alt="Berliner Zeitung 16-08-1956_1" src="https://github.com/user-attachments/assets/d5effee8-9a24-471b-8816-327f59666862" />
-<p>(Berliner Zeitung, 16/08/1956)
-</p>
+</td>
+</tr><tr><td>
+(Berliner Zeitung, 16/08/1956)
+</td></tr></table>
 
 <p>Les maladresses du modèle de langue, qui sont partagées avec d'autres IA, comme "ChatGPT Translate", sont mises en évidence dans le tableau ci-après :
 </p>
