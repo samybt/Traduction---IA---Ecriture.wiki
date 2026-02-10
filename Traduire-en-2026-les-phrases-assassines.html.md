@@ -202,9 +202,9 @@ Le Théâtre Sarah Bernhardt de Paris a accueilli avec enthousiasme l'ensemble d
 (Berliner Zeitung, 16/08/1956)
 </td></tr></table>
 
-<p>Alors, l'IA aurait-elle dû effectuer un travail de recherche historique pour éviter le contresens flagrant ? Pas forcément. Et d'ailleurs, ce n'était pas nécessaire non plus, puisque la tâche demandée à Translate Gemma consistait - tout simplement - à traduire l'énoncé qui lui était présenté, et non pas à extrapoler à partir de cet énoncé, qui plus est, en introduisant une incohérence qui était absente du texte original, pris dans son ensemble.
+<p>Alors, l'IA aurait-elle dû effectuer un travail de recherche historique pour éviter le contresens flagrant ? Pas forcément. Et d'ailleurs, ce n'était pas non plus son rôle, puisque la tâche demandée à Translate Gemma consistait - tout "simplement" - à traduire l'énoncé qui lui était présenté. L'IA  n'avait pas à extrapoler à partir de cet énoncé, qui plus est, en introduisant une incohérence (un dramaturge déclaré mort dans le titre, et qui, 3 lignes plus loin, se lève à l'appel du public !) qui était absente du texte original, pris dans son ensemble. En revanche, le traducteur humain lui, a tout intérêt à mobiliser son intelligence.
 <p>
-<p>Les erreurs du modèle de langue sont en réalité des échecs, car il faut bien les qualifier pour ce qu'elles sont réellement. Elles sont en outre partagées avec d'autres IA, comme "ChatGPT Translate", et sont mises en évidence dans le tableau ci-après :
+<p>Les erreurs du modèle de langue sont en réalité des échecs, car il faut bien les qualifier pour ce qu'elles sont réellement. Elles sont en outre partagées avec d'autres IA, comme "ChatGPT Translate", qui génère ce texte :
 </p>
 
 <p>
@@ -216,7 +216,7 @@ Au Théâtre Sarah Bernhardt à Paris, le Berliner Ensemble a été célébré a
 </td></tr></table>
 
 <p>
-Voici, sous forme tabulaire, quelques-unes de ces erreurs :
+Voici, sous forme tabulaire, quelques-unes de ces erreurs relevées et, dans la dernière colonne, des corrections en vue de la version post-éditée :
 </p>
 <table border="1">
 <tr>
@@ -232,7 +232,7 @@ Voici, sous forme tabulaire, quelques-unes de ces erreurs :
 <td>Paris applaudit Bertolt Brecht</td>
 </tr>
 <tr>
-<td>(...) wurde das Berliner Ensemble enthusiastisch gefeiert. das mit Brechts „Der kaukasische Kreidekreis" bei den II. Internationalen Theaterfestspielen gastierte (...).</td>
+<td>(...) wurde das Berliner Ensemble enthusiastisch gefeiert, das mit Brechts „Der kaukasische Kreidekreis" bei den II. Internationalen Theaterfestspielen gastierte (...).</td>
 <td>(...) l'ensemble de Berlin qui, avec "Le cercle de crayon du Caucase" de Brecht, a été invité au (...). </td>
 <td>(...) le Berliner Ensemble a été célébré avec enthousiasme, venu présenter (...).</td>
 <td>le Berliner Ensemble, venu présenter la pièce de Brecht  (...), a suscité l'enthousiasme du public</td>
