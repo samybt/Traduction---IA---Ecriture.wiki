@@ -281,7 +281,7 @@ Voici, sous forme tabulaire, quelques-unes de ces erreurs :
 </tr>
 </table>
 <p>
-La visualisation des différences, dans le document ci-après documente l'intensité du travail de post-édition à réaliser sur ce court texte, après traduction par le modèle de langue TranslateGemma :
+La visualisation des différences, dans le document ci-après, documente l'intensité du travail de post-édition à réaliser sur ce court texte, après traduction par le modèle de langue TranslateGemma :
 
 <table><tr><td>
 <img width="1008" height="492" src="https://github.com/user-attachments/assets/c63df463-ccdb-431e-a95c-682245de81b8" />
