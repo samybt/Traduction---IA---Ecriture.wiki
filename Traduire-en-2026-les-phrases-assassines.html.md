@@ -284,7 +284,7 @@ Voici, sous forme tabulaire, quelques-unes de ces erreurs :
 La visualisation des différences, dans le document ci-après documente l'intensité du travail de post-édition à réaliser sur ce court texte, après traduction par le modèle de langue TranslateGemma :
 
 <table><tr><td>
-![Différences entre la traduction par TranslateGemma et la post-édition](<img width="1008" height="492" alt="Diff_Doc3_FR_TranslateGemma_posted" src="https://github.com/user-attachments/assets/0e8a8313-6c15-419c-bf24-92c655c1a114" />)
+![alt="Différences entre la traduction par TranslateGemma et la post-édition]<img width="1008" height="492" alt="Diff_Doc4_FR_TranslateGemma_posted" src="https://github.com/user-attachments/assets/c63df463-ccdb-431e-a95c-682245de81b8" />
 </td></tr>
 <tr><td>
 Différences (surlignées) entre la traduction par TranslateGemma (sur fond rose) et la post-édition (sur fond vert)
