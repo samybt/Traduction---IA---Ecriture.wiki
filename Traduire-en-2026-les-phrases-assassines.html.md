@@ -5,7 +5,7 @@
 </head>
 <body>
 <H1>Traduire en 2026 : les phrases assassines</H1>
-<p>Les langues étrangères, c’est trop dur, à ce qu’il paraît. C'est le jugement porté, peu ou prou, sur toutes les langues.
+<p>Les langues étrangères, c’est trop dur, à ce qu’il paraît. C'est le jugement porté, peu ou prou, sur bien des langues.
 <p>
 L’allemand, en particulier, a eu, pendant longtemps, cette réputation d’être une langue difficile.
 </p>
