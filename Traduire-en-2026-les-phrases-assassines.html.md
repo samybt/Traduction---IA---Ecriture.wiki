@@ -314,7 +314,7 @@ Différences (surlignées) entre la traduction par TranslateGemma (sur fond rose
 </p>
 <p>La visualisation des différences, pour la traduction réalisée par le modèle HIXTranslate, est présentée dans le document ci-après :
 <table><tr><td>
-<img width="1005" height="570" alt="Diff_Doc5_FR_HIXTranslate_posted" src="https://github.com/user-attachments/assets/c8806c57-a88a-420f-a04d-f7ab56bb3bac" />
+<img width="1297" height="387" alt="Diff_Doc6_FR_HIXTranslate_posted" src="https://github.com/user-attachments/assets/6cd04757-6f17-4588-8143-e127caf490c5" />
 </td></tr>
 <tr><td>
 Différences (surlignées) entre la traduction par HIXTranslate (sur fond rose) et la post-édition (sur fond vert)
