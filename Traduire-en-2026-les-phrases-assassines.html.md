@@ -215,6 +215,18 @@ Au Théâtre Sarah Bernhardt à Paris, le Berliner Ensemble a été célébré a
 « Avec son “Cercle de craie caucasien”, Bert Brecht a remporté un grand succès, confirmant la forte impression qu’il avait laissée l’année précédente avec “Mère Courage” », écrit l’agence de presse AFP dans son compte rendu théâtral. De manière générale, l’opinion publique parisienne considère les représentations de l’Opéra de Pékin et du Berliner Ensemble comme les temps forts exceptionnels des festivals de théâtre de cette année.</em>
 </td></tr></table>
 
+<p>Dernier outil testé : HIX Translate, de ChatGPT, dont voici le texte :
+</p>
+
+<p>
+<table align="center"><em><strong>Paris célèbre Bertolt Brecht</strong>
+<tr>
+<td>
+Au théâtre Sarah Bernhardt à Paris, l'Ensemble Berlinois a été chaleureusement applaudi pour sa représentation de "Le Cercle de craie caucasien" de Brecht, lors des II. Festivals Internationaux de Théâtre. Des personnalités éminentes de la vie culturelle, comme Louis Aragon, Jean-Paul Sartre, Albert Camus, Gérard Philipe et Marcel Marceau, étaient présentes à la première. Des applaudissements nourris ont fait revenir plusieurs fois les artistes autour d'Hélène Weigel sur scène. Le public parisien a acclamé avec enthousiasme Bert Brecht, qui, de sa loge, a remercié pour les ovations.  
+« Bert Brecht a obtenu un grand succès avec son 'Cercle de craie caucasien', qui a confirmé l'impression forte qu'il avait laissée l'année précédente avec 'Mère Courage', écrit l'agence de presse AFP dans son rapport théâtral. En général, les spectacles invités de l'Opéra de Pékin et de l'Ensemble Berlinois sont considérés comme des moments forts de cette année des festivals de théâtre à Paris. »</em>
+</td></tr></table>
+ 
+ 
 <p>
 Voici, sous forme tabulaire, quelques-unes de ces erreurs relevées et, dans la dernière colonne, des corrections en vue de la version post-éditée :
 </p>
@@ -223,11 +235,13 @@ Voici, sous forme tabulaire, quelques-unes de ces erreurs relevées et, dans la 
 <td><strong>Original</strong></td>
 <td><strong>Translate Gemma</strong></td>
 <td><strong>ChatGPT Translate</strong></td>
+<td><strong>HIX Translate</strong></td>
 <td><strong>Traduction humaine</strong></td>
 </tr>
 <tr>
 <td>Paris feiert Bertolt Brecht</td>
 <td>Paris célèbre la mort de Bertolt Brecht</td>
+<td>Paris célèbre Bertolt Brecht</td>
 <td>Paris célèbre Bertolt Brecht</td>
 <td>Paris applaudit Bertolt Brecht</td>
 </tr>
@@ -235,17 +249,20 @@ Voici, sous forme tabulaire, quelques-unes de ces erreurs relevées et, dans la 
 <td>(...) wurde das Berliner Ensemble enthusiastisch gefeiert, das mit Brechts „Der kaukasische Kreidekreis" bei den II. Internationalen Theaterfestspielen gastierte (...).</td>
 <td>(...) l'ensemble de Berlin qui, avec "Le cercle de crayon du Caucase" de Brecht, a été invité au (...). </td>
 <td>(...) le Berliner Ensemble a été célébré avec enthousiasme, venu présenter (...).</td>
+<td>l'Ensemble Berlinois a été chaleureusement applaudi pour sa représentation de "Le Cercle de craie caucasien" de Brecht</td>
 <td>le Berliner Ensemble, venu présenter la pièce de Brecht  (...), a suscité l'enthousiasme du public</td>
 </tr>
 <tr>
 <td>das Berliner Ensemble</td>
 <td>l'ensemble de Berlin</td>
 <td>Berliner Ensemble</td>
+<td>l'ensemble Berlinois</td>
 <td>Berliner Ensemble</td>
 </tr>
 <tr>
 <td>der kaukasische Kreidekreis</td>
 <td>le cercle de crayon(s) du Caucase</td>
+<td>Le Cercle de craie caucasien</td>
 <td>Le Cercle de craie caucasien</td>
 <td>le Cercle de craie caucasien</td>
 </tr>
@@ -253,30 +270,35 @@ Voici, sous forme tabulaire, quelques-unes de ces erreurs relevées et, dans la 
 <td>Stürmischer Beifall</td>
 <td>des applaudissements furieux</td>
 <td>des applaudissements tempétueux</td>
+<td>des applaudissements nourris</td>
 <td>abondamment ovationnés</td>
 </tr>
 <tr>
 <td>... rief die Künstler ... immer wieder auf die Bühne</td>
-<td>... ont appelé les artistes ... à se mobiliser à maintes reprises</td>
+<td>... ont appelé les artistes (...) à se mobiliser à maintes reprises</td>
 <td>rappelaient sans cesse sur scène les artistes</td>
-<td>... les artistes ... ont été rappelés plusieurs fois</td>
+<td>ont fait revenir plusieurs fois les artistes (...) sur scène</td>
+<td>... les artistes (...) ont été rappelés plusieurs fois</td>
 </tr>
 <tr>
 <td>Theaterbericht</td>
 <td>reportage théâtral</td>
 <td>compte rendu théâtral</td>
+<td>rapport théâtral</td>
 <td>article</td>
 </tr>
 <tr>
 <td>Höhepunkte</td>
 <td>points culminants</td>
 <td>temps forts</td>
+<td>moments forts</td>
 <td>temps forts</td>
 </tr>
 <tr>
 <td>Internationale Theaterfestspiele</td>
 <td>Festival international du théâtre</td>
 <td>Festival international de théâtre</td>
+<td>Festivals International de Théâtre</td>
 <td>Festival International d'Art Dramatique </td>
 </tr>
 </table>
