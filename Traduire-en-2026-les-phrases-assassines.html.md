@@ -303,7 +303,7 @@ Voici, sous forme tabulaire, quelques-unes de ces erreurs relevées et, dans la 
 </tr>
 </table>
 <p>
-La visualisation des différences, dans le document ci-après, documente l'intensité du travail de post-édition à réaliser sur ce court texte, après traduction par le modèle de langue TranslateGemma :
+La visualisation des différences, reproduite ci-après, documente l'intensité du travail de post-édition à réaliser sur ce court texte, après traduction par le modèle de langue TranslateGemma :
 
 <table><tr><td>
 <img width="1297" height="407" alt="‎Doc7_FR_TranslateGemma" src="https://github.com/user-attachments/assets/7f06908f-582c-4728-9bbb-c6856c964967" />
