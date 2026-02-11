@@ -312,8 +312,17 @@ La visualisation des différences, dans le document ci-après, documente l'inten
 Différences (surlignées) entre la traduction par TranslateGemma (sur fond rose) et la post-édition (sur fond vert)
 </td></tr></table>
 </p>
-
-<H2>En guise de conclusion</H2>
+<p>La visualisation des différences, pour la traduction réalisée par le modèle HIXTranslate, est présentée dans le document ci-après :
+<table><tr><td>
+<img width="1005" height="570" alt="Diff_Doc5_FR_HIXTranslate_posted" src="https://github.com/user-attachments/assets/c8806c57-a88a-420f-a04d-f7ab56bb3bac" />
+</td></tr>
+<tr><td>
+Différences (surlignées) entre la traduction par HIXTranslate (sur fond rose) et la post-édition (sur fond vert)
+</td></tr></table>
+</p>
+<p>Sur ces deux outils présentés comme des outils professionnels et accessibles sur abonnement pour HIXTranslate, l'utisateur serait en droit d'exiger une qualité suffisante. Si l'on transpose les performances de ces outils aux flux de travail qui ont cours dans le secteur de la traduction professionnelle, les traductions livrées s'apparentent à ce que pourrait faire un stagiaire maladroit, dont le travail devrait être révisé et entièrement réédité par un traducteur senior. Le jugement d'incompétence serait la conséquence logique. Paradoxalement, c'est sur ce genre de productions que travaillent, depuis quelques années, nombre de traducteurs professionnels, en intégrant la post-édition à leurs processus.
+</p>
+<H2>Conclusion</H2>
 <p>En conclusion, comme nous le constatons dans notre pratique des langues, utiliser un outil comme l'IA pour traduire ce n'est pas une pratique anodine.
 </p>
 <p>Mais une utilisation non raisonnée est-elle judicieuse, lorsque ces outils persistent à “halluciner” et multiplient les bévues ? Les quelques exemples présentés ci-dessus imposent de douter de la pertinence de ces outils, d'autant plus que la densité des erreurs relevées, générées par l'IA dans des textes de langue générale relativement courts, s'avère objectivement excessive. Excessive, précisément parce que l'intensité de l'indispensable travail de post-édition équivaut, dans le scénario le plus courant, à réécrire massivement la traduction générée par l'IA.
