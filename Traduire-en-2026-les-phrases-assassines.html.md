@@ -76,6 +76,7 @@ Der Übersetzungskommission stand das damals größte Elektronengehirn
 der Welt zur Verfügung, eine mächtige Maschine, die vier Stockwerke des
 Mathematischen Instituts in <u>Berlin</u> einnahm.</td>
 <td>
+Le plus grand cerveau électronique de l'époque, une puissante machine qui occupait trois ailes de l'édifice de l'Institut des mathématiques de <u>Leningrad</u>, fut mis à la disposition de la commission de traduction.
 </td>
 </tr>
 
