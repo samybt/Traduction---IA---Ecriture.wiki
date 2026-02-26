@@ -204,7 +204,7 @@ Le Théâtre Sarah Bernhardt de Paris a accueilli avec enthousiasme l'ensemble d
 </td></tr></table>
 
 <p>
-Autre erreur notable : traduire par "cercle de crayon" puis par "cercle de crayons" le titre de la pièce, alors qu'en réalité, il s'agissait de représenter un cercle tracé à la craie sur le sol. Une instruction scénique observée de manière constante lors la représentation donnée en 1955 à Paris ([12]) et dans d'autres adaptations ([13, 14]).
+Autre erreur notable : la traduction du titre de la pièce par "cercle de crayon" puis par "cercle de crayons", alors qu'en réalité, il s'agissait de représenter un cercle tracé à la craie sur le sol. L'instruction scénique donnée par l'auteur ([12]) est observée de manière constante, en particulier lors la représentation donnée en 1955 à Paris ([13]) et dans d'autres adaptations ([14, 15]).
 </p>
 <table>
 <tr><td>
@@ -349,9 +349,9 @@ Par conséquent, si l'on veut bien répondre à la question "A qui profite le cr
 </p>
 <p>Quant aux perdants, qui se profilent dès à présent, ce sont les usagers de la langue (qu'il s'agisse du grand public ou bien des professionnels), dans la mesure où l'impact de cette évolution technologique porte sur les moyens de communication des usagers (la langue) et les contenus véhiculés par les discours qu'ils échangent.
 </p>
-<p>En effet, les failles de l'IA, inhérentes à l'approche neuronale des modèles de langue sur laquelle reposent les moteurs de traduction actuels, dénaturent le modèle humain que cette technique prétend reproduire et égaler. Par le volume de leurs productions, les modèles de langue basés sur l'IA contribuent au final à la diffusion d'un "junk language" ([15]), une langue malmenée et brutalisée, agglomérant un mélange hétérogène de discours trop souvent médiocres, tant sur le plan de la forme que des contenus.
+<p>En effet, les failles de l'IA, inhérentes à l'approche neuronale des modèles de langue sur laquelle reposent les moteurs de traduction actuels, dénaturent le modèle humain que cette technique prétend reproduire et égaler. Par le volume de leurs productions, les modèles de langue basés sur l'IA contribuent au final à la diffusion d'un "junk language" ([16]), une langue malmenée et brutalisée, agglomérant un mélange hétérogène de discours trop souvent médiocres, tant sur le plan de la forme que des contenus.
 </p>
-<p>Partant de ce constat, nous rejoignons les conclusions d'une étude publiée fin 2025 ([16]) :
+<p>Partant de ce constat, nous rejoignons les conclusions d'une étude publiée fin 2025 ([17]) :
 <p><i>
 GenAI and LLMs in particular offer powerful tools but not catch-all solutions. Translation and interpreting are complex, human-centred communication activities that require much more than probabilistic prediction. In contexts where understanding, trustworthiness, and clarity are crucial, and especially where sensitive data and high-stakes settings are involved, professional expertise remains irreplaceable and should be pursued and duly rewarded at fair rates. Responsible AI use—anchored in human values, ethics, equity and the pursuit of quality in communication—is the only sustainable path forward.
 </i>
@@ -380,15 +380,16 @@ GenAI and LLMs in particular offer powerful tools but not catch-all solutions. T
 <p>
 [11] Fondu, Q. (dir.). (2021, 21 juillet). Faire le mur. La circulation internationale de Brecht en temps de guerre froide (1954–1971). Politika. https://www.politika.io/fr/article/faire-mur-circulation-internationale-brecht-temps-guerre-froide-19541971
 <p>
-[12] Pic, R. (1955). Der Kaukasische Kreidekreis, mise en scène de Bertolt Brecht : Lot de photographies. Bibliothèque nationale de France. https://gallica.bnf.fr/ark:/12148/btv1b8419945t/f5.item
+<p>[12] Brecht, B. (1989). Le Cercle de craie caucasien. L'Arche.
+[13] Pic, R. (1955). Der Kaukasische Kreidekreis, mise en scène de Bertolt Brecht : Lot de photographies. Bibliothèque nationale de France. https://gallica.bnf.fr/ark:/12148/btv1b8419945t/f5.item
 <p>
-[13] Wirth, F. P. (réal.). (1958). Der Kaukasische Kreidekreis [Film]. Südwestrundfunk.
+[14] Wirth, F. P. (réal.). (1958). Der Kaukasische Kreidekreis [Film]. Südwestrundfunk.
 <p>
-[14] Besson, B. (réal.). (1978). Extrait du Cercle de craie caucasien [Vidéo]. Institut national de l’audiovisuel. https://fresques.ina.fr/en-scenes/fiche-media/Scenes00413/extrait-du-cercle-de-craie-caucasien-mis-en-scene-par-benno-besson.html
+[15] Besson, B. (réal.). (1978). Extrait du Cercle de craie caucasien [Vidéo]. Institut national de l’audiovisuel. https://fresques.ina.fr/en-scenes/fiche-media/Scenes00413/extrait-du-cercle-de-craie-caucasien-mis-en-scene-par-benno-besson.html
 <p>
-[15] Cafe Americain Magazine. (2004, 4 mai). Junk language – Our everyday life is swamped with linguistic trash. https://cafeamericainmag.com/junk-language/
+[16] Cafe Americain Magazine. (2004, 4 mai). Junk language – Our everyday life is swamped with linguistic trash. https://cafeamericainmag.com/junk-language/
 <p>
-[16] Peeters, K., Daems, J., Plieseis, C., Rivas Ginel, M. I., Şahin, M., et al. (2025). AI for translation and interpreting: A roadmap for users and policy makers. European Language Council. https://doi.org/10.5281/zenodo.17531283
+[17] Peeters, K., Daems, J., Plieseis, C., Rivas Ginel, M. I., Şahin, M., et al. (2025). AI for translation and interpreting: A roadmap for users and policy makers. European Language Council. https://doi.org/10.5281/zenodo.17531283
 </section>
 <HR>
 <section><!-- Licence  -->
