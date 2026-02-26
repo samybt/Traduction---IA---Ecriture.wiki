@@ -218,13 +218,16 @@ Le Théâtre Sarah Bernhardt de Paris a accueilli avec enthousiasme l'ensemble d
 <table><tr><td>
 <img width="1411" width="50%" alt="Berliner Zeitung 16-08-1956_1" src="https://github.com/user-attachments/assets/d5effee8-9a24-471b-8816-327f59666862" />
 </td>
-</tr><tr><td>
+</tr>
+<tr><td>
 <b>Figure 5 :</b> "Bertolt Brecht est mort. Le plus grand dramaturge allemand contemporain est décédé mardi / Lettres de condoléances", Berliner Zeitung, 16/08/1956
-</td></tr></table>
+</td></tr>
+</table>
 
 <p>
-Autre erreur notable : la traduction du titre de la pièce par "cercle de crayon" puis par "cercle de crayons", alors qu'en réalité ce titre fait référence à un passage central de la pièce dans lequel un cercle doit être tracé à la craie sur le sol. L'instruction scénique est donnée par  Adzak, l'écrivain public du village, au policier Schauwa ([12, 13]).
+Autre erreur notable : la traduction du titre de la pièce par "cercle de crayon" (ou "cercle de crayons"), alors qu'en réalité ce titre fait référence à un passage central de la pièce dans lequel un cercle doit être tracé à la craie sur le sol. L'instruction scénique est donnée par  Adzak, l'écrivain public du village, au policier Schauwa ([12, 13]) :
 </p>
+
 <table>
 <tr><td>
 <cite>
@@ -234,14 +237,14 @@ Schauwa, nimm ein Stück Kreide. Zieh einen Kreis auf den Boden. Schauwa zieht e
 [/table]
 
 <p>
-Cette indication scénique est mise en scène de manière conséquente, comme en attestent la représentation donnée en 1955 à Paris (voir les photos de scène, [14]), et d'autres représentations ([15]) ou adaptations ([16]).
+Cette indication scénique est mise en scène de manière conséquente, comme en attestent les représentations successives : celle donnée en 1955 à Paris (voir les photos de scène, [14]), celle de Bruno Besson en 1978 ([15]) ou des adaptations de la pièce ([16]).
 </p>
 <table>
 <tr><td>
 <img alt="Der Kaukasische Kreidekreis - Theaterverfilmung des SWR von 1958 - Regie Franz Peter Wirth" src="https://github.com/user-attachments/assets/4e90005a-63d8-40e7-8fc7-ad2722fb4976" />
 </td></tr>
 <tr><td>
-<b>Figure 6 :</b> Capture d'écran de "Der Kaukasische Kreidekreis", adaptation pour le Südwestrunkfunk (SWR), par Franz Peter Wirth, 1958
+<b>Figure 6 :</b> Capture d'écran de "Der Kaukasische Kreidekreis", adaptation pour le Südwestrundfunk (SWR), par Franz Peter Wirth, 1958
 </td></tr>
 </table>
 
@@ -253,7 +256,7 @@ Cette indication scénique est mise en scène de manière conséquente, comme en
 </p>
 
 <p>
-<table align="center"><em><strong>Paris célèbre Bertolt Brecht</strong>
+<table align="center"><em><strong>Paris célèbre Bertolt Brecht</strong></em>
 <tr>
 <td>
 Au Théâtre Sarah Bernhardt à Paris, le Berliner Ensemble a été célébré avec enthousiasme, venu présenter la pièce de Brecht « Le Cercle de craie caucasien » dans le cadre des IIe Festival international de théâtre. Des personnalités éminentes de la vie culturelle, telles que Louis Aragon, Jean-Paul Sartre, Albert Camus, Gérard Philipe et Marcel Marceau, avaient assisté à la première. Des applaudissements tempétueux rappelaient sans cesse sur scène les artistes autour d’Hélène Weigel. Le public parisien acclama avec ferveur Bert Brecht, qui remerciait pour les ovations depuis sa loge.
