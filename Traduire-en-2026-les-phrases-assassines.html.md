@@ -204,11 +204,11 @@ Le Théâtre Sarah Bernhardt de Paris a accueilli avec enthousiasme l'ensemble d
 </td></tr></table>
 
 <p>
-Autre erreur notable : la traduction du titre de la pièce par "cercle de crayon" puis par "cercle de crayons", alors qu'en réalité, il s'agissait de représenter un cercle tracé à la craie sur le sol. L'instruction scénique donnée par l'auteur ([12]) est observée de manière constante, en particulier lors la représentation donnée en 1955 à Paris ([13]) et dans d'autres adaptations ([14, 15]).
+Autre erreur notable : la traduction du titre de la pièce par "cercle de crayon" puis par "cercle de crayons", alors qu'en réalité, il s'agissait de représenter un cercle tracé à la craie sur le sol. L'instruction scénique donnée par l'auteur ([12]) est observée de manière constante, en particulier lors de la représentation donnée en 1955 à Paris ([13]) et dans d'autres représentations ([14]) ou adaptations ([15]).
 </p>
 <table>
 <tr><td>
-<img width="1389" height="1045" alt="Der Kaukasische Kreidekreis - Theaterverfilmung des SWR von 1958 - Regie Franz Peter Wirth" src="https://github.com/user-attachments/assets/4e90005a-63d8-40e7-8fc7-ad2722fb4976" />
+<img alt="Der Kaukasische Kreidekreis - Theaterverfilmung des SWR von 1958 - Regie Franz Peter Wirth" src="https://github.com/user-attachments/assets/4e90005a-63d8-40e7-8fc7-ad2722fb4976" />
 </td></tr>
 <tr><td>
 Capture d'écran de "Der Kaukasische Kreidekreis", adaptation pour la SWR, par Franz Peter Wirth, 1958
@@ -383,9 +383,9 @@ GenAI and LLMs in particular offer powerful tools but not catch-all solutions. T
 <p>[12] Brecht, B. (1989). Le Cercle de craie caucasien. L'Arche.
 [13] Pic, R. (1955). Der Kaukasische Kreidekreis, mise en scène de Bertolt Brecht : Lot de photographies. Bibliothèque nationale de France. https://gallica.bnf.fr/ark:/12148/btv1b8419945t/f5.item
 <p>
-[14] Wirth, F. P. (réal.). (1958). Der Kaukasische Kreidekreis [Film]. Südwestrundfunk.
+[14] Besson, B. (réal.). (1978). Extrait du Cercle de craie caucasien [Vidéo]. Institut national de l’audiovisuel. https://fresques.ina.fr/en-scenes/fiche-media/Scenes00413/extrait-du-cercle-de-craie-caucasien-mis-en-scene-par-benno-besson.html
 <p>
-[15] Besson, B. (réal.). (1978). Extrait du Cercle de craie caucasien [Vidéo]. Institut national de l’audiovisuel. https://fresques.ina.fr/en-scenes/fiche-media/Scenes00413/extrait-du-cercle-de-craie-caucasien-mis-en-scene-par-benno-besson.html
+[15] Wirth, F. P. (réal.). (1958). Der Kaukasische Kreidekreis [Film]. Südwestrundfunk.
 <p>
 [16] Cafe Americain Magazine. (2004, 4 mai). Junk language – Our everyday life is swamped with linguistic trash. https://cafeamericainmag.com/junk-language/
 <p>
