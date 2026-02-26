@@ -211,7 +211,7 @@ Autre erreur notable : traduire par "cercle de crayon" puis par "cercle de crayo
 <img width="1389" height="1045" alt="Der Kaukasische Kreidekreis - Theaterverfilmung des SWR von 1958 - Regie Franz Peter Wirth" src="https://github.com/user-attachments/assets/4e90005a-63d8-40e7-8fc7-ad2722fb4976" />
 </td></tr>
 <tr><td>
-Der Kaukasische Kreidekreis, adaptation pour la SWR, par Franz Peter Wirth, 1958
+Capture d'écran de "Der Kaukasische Kreidekreis", adaptation pour la SWR, par Franz Peter Wirth, 1958
 </td></tr>
 </table>
 
