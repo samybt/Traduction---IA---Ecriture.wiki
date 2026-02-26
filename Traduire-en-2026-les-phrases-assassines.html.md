@@ -148,25 +148,25 @@ Voici comment cet énoncé est traité par une poignée de traducteurs à base d
 </table>
 </p>
 <p>
-Dans cet énoncé simple, les IA utilisées donnent une traduction concordante. A l'exception de TranslateGemma, qui, à la manière du "traducteur cleptomane" imaginé par Dezsö Kosztolányi ([8]), réduit arbitrairement la multiplicité de "cerveaux électroniques" à un ordinateur unique. Ce choix est surprenant lorsque l'on sait que, dans les années 50, plusieurs pays (aux USA, en Grande-Bretagne, en URSS, notamment) concevaient et construisaient des "cerveaux électroniques", ordinateurs de première génération, à tubes sous vide, qui connurent plusieurs versions successives.
+Dans cet énoncé simple, les IA utilisées donnent une traduction concordante. À l'exception de TranslateGemma, qui, à la manière du "traducteur cleptomane" imaginé par Dezsö Kosztolányi ([8]), réduit arbitrairement la multiplicité de "cerveaux électroniques" à un ordinateur unique. Ce choix, qui s'affranchit de l'énoncé qu'il s'agissait de traduire, est surprenant lorsque l'on sait que, dans les années 50, plusieurs pays (aux USA, en Grande-Bretagne, en URSS, notamment) concevaient et construisaient des "cerveaux électroniques", ordinateurs de première génération, à tubes sous vide, qui connurent plusieurs versions successives.
 </p>
 <p>
-L'hypothèse selon laquelle l'IA aurait consulté la nouvelle de Stanislaw Lem, dans laquelle il est effectivement question d'un cerveau électronique, le plus grand du monde, ("das damals größte Elektronenhirn der Welt") est en revanche très improbable.
+L'hypothèse selon laquelle l'IA aurait réalisé une recherche documentaire préalable consistant à consulter le texte de Stanislaw Lem, dans lequel il est effectivement question d'un cerveau électronique, le plus grand du monde, ("das damals größte Elektronenhirn der Welt") est en revanche très improbable. Quoi qu'il en soit, l'exigence de fidélité au texte source, à laquelle le traducteur humain a appris à se conformer, apparaît moins prioritaire, en raison de la tendance remarquée de l'IA à "halluciner".
 </p>
 <p>
-Par ailleurs, toutes les IA traduisent littéralement (servilement ?) l'expression "den Schlüssel einer Sprache finden" par "trouver la clé d'une langue". Une traduction qui en reste au mot à mot. Pourtant, les connaissances communes sur les technologies de déchiffrement imposeraient de retenir la formulation consacrée "déchiffrer une langue", car plus précise.
+Par ailleurs, toutes les IA testées traduisent littéralement (faut-il dire "servilement"?) l'expression "den Schlüssel einer Sprache finden" par "trouver la clé d'une langue". Une traduction qui en reste au mot à mot. Pourtant, les connaissances communes sur les technologies de déchiffrement imposeraient de retenir la formulation "déchiffrer une langue", consacrée par l'usage car plus précise.
 </p>
 <p>
 Ainsi, dans ces exemples particuliers, ces traductions brutes générées par les IA devront être "retraduites". Plus généralement, si l'on veut les débarrasser de l'impression d'étrangeté qu'elles donnent et écarter toute suspicion d'imprécision, il faudra bien se faire une règle d'appliquer la recommandation découlant de l'analyse de Ladmiral, selon laquelle les traductions, potentiellement dépassables, doivent être rééditées. 
 </p>
 <p>
-Pour les traducteurs humains, voici donc l'ère de la "post-édition", variante non assumée de la retraduction. Une pratique qui, de marginale ("tous les 20 ans", pour remettre des traductions au goût du jour), devient désormais courante, systématique car indispensable. Le traducteur humain voit alors son métier profondément transformé, car inspiré de la mystification du fameux "Turc mécanique", du baron Johann Wolfgang von Kempelen, dissimulant dans un compartiment secret un joueur humain manipulant les pièces de l'échiquier.
+Pour les traducteurs humains, voici donc l'ère de la "post-édition", variante non assumée de la retraduction. Une pratique qui, de marginale ("tous les 20 ans", pour remettre des traductions au goût du jour, d'après Ladmiral), devient désormais courante, systématique car indispensable. Le traducteur humain voit alors son métier profondément transformé, car inspiré de la mystification du fameux "Turc mécanique", du baron Johann Wolfgang von Kempelen, dissimulant dans un compartiment secret un joueur humain manipulant les pièces de l'échiquier.
 </p>
 
 <H2>L'effacement du réel</H2>
 <p>
 
-Prisonnière de son délire analogue à la démarche évoquée précédemment du "traducteur cleptomane", l'IA ajoute au vol le crime, travestissant ainsi le réel, comme nous allons l'illustrer brièvement.</p>
+Prisonnière d'une propension au délire analogue à la démarche évoquée précédemment du "traducteur cleptomane", l'IA ajoute aux faits de "vol" celui du "crime". Tout virtuels qu'ils soient, ce faits n'en travestissant pas moins le réel, comme nous allons l'illustrer brièvement.</p>
 
 <p>Prenons pour cela un article de la presse allemande (Neue Zeit, 23/06/1955), relatant la tournée à Paris du Berliner Ensemble, la compagnie théâtrale fondée par le dramaturge allemand Bertolt Brecht ([9]), lors de la représentation de sa pièce “Le cercle de craie caucasien” à l'occasion du Festival International d'Art Dramatique ([10]).
 </p>
@@ -225,7 +225,7 @@ Le Théâtre Sarah Bernhardt de Paris a accueilli avec enthousiasme l'ensemble d
 </table>
 
 <p>
-Autre erreur notable : la traduction du titre de la pièce par "cercle de crayon" (ou "cercle de crayons"), alors qu'en réalité ce titre fait référence à un passage central de la pièce dans lequel un cercle doit être tracé à la craie sur le sol. L'instruction scénique est donnée par  Azdak, l'écrivain public du village, au policier Schauwa/Chauva :
+Autre erreur notable : la traduction malvenue du titre de la pièce par "cercle de crayon" (ou "cercle de crayons"), alors qu'en réalité ce titre fait référence à un passage central de la pièce, dans lequel un cercle doit être tracé à la craie sur le sol. L'instruction scénique est donnée au policier Schauwa (ou Chauva dans le texte français) par le personnage Azdak, écrivain public du village, et désigné juge de circonstance :
 </p>
 
 <table>
@@ -258,7 +258,7 @@ Cette indication scénique est mise en scène de manière conséquente, comme en
 </table>
 
 <p>Alors, l'IA aurait-elle dû effectuer un travail de recherche historique ou documentaire pour éviter ces contresens flagrants ? Pas forcément. Et d'ailleurs, ce n'était pas non plus son rôle, puisque la tâche demandée à TranslateGemma consistait - "tout simplement" - à traduire l'énoncé qui lui était présenté. L'IA  n'avait pas à extrapoler à partir de cet énoncé, qui plus est, en introduisant une incohérence (en l'occurence, un dramaturge déclaré mort dans le titre, et qui, quelques lignes plus loin, se lève à l'appel du public !) et une réinterprétation (des crayons, inappropriés dans le contexte) qui étaient absentes du texte original, pris dans son ensemble.
-</p>En revanche, le traducteur humain a pour sa part tout intérêt à mobiliser son intelligence et, suprême difficulté pour une IA, à s'appuyer sur le bon sens le plus commun et également, en fonction du degré de spécialité du texte, sur son expertise. Est-il nécessaire de rappeler l'utilité, voire le caractère indispensable du travail de recherche qu'implique l'intervention du traducteur ?
+</p>En revanche, le traducteur humain a pour sa part tout intérêt à mobiliser son intelligence et, suprême difficulté pour une IA, à s'appuyer sur le bon sens le plus commun et également, en fonction du degré de spécialité du texte, sur son expertise. Est-il nécessaire, en outre, de rappeler l'utilité, voire le caractère indispensable du travail de recherche qu'implique l'intervention du traducteur ?
 </p>
 <p>
 <p>Les erreurs du modèle de langue basé sur l'IA, que nous venons de relever, dans le cas de TranslateGemma, sont en réalité des échecs, car il faut bien les qualifier pour ce qu'elles sont réellement. Elles sont en outre partagées avec d'autres IA, comme "ChatGPT Translate", qui génère ce texte :
@@ -387,7 +387,7 @@ La visualisation des différences, reproduite ci-après, documente l'intensité 
 <p>Sur ces deux outils présentés comme des outils professionnels et accessibles sur abonnement pour HIXTranslate, l'utilisateur serait en droit d'exiger une qualité suffisante. Si l'on transpose les performances de ces outils aux flux de travail qui ont cours dans le secteur de la traduction professionnelle, les traductions livrées s'apparentent à ce que pourrait faire un stagiaire maladroit, dont le travail devrait être révisé et entièrement réédité par un traducteur senior. Le jugement d'incompétence serait la conséquence logique. Paradoxalement, c'est sur ce genre de productions que travaillent, depuis quelques années, nombre de traducteurs professionnels, en intégrant la post-édition à leurs processus.
 </p>
 <H2>Conclusion</H2>
-<p>En conclusion, comme nous le constatons dans notre pratique des langues, utiliser un outil comme l'IA pour traduire ce n'est pas une pratique anodine.
+<p>En conclusion, comme nous le constatons dans notre pratique des langues, utiliser un outil comme l'IA pour traduire ce n'est pas une démarche anodine.
 </p>
 <p>Mais une utilisation non raisonnée est-elle judicieuse, lorsque ces outils persistent à “halluciner” et multiplient les bévues ? Les quelques exemples présentés ci-dessus imposent de douter de la pertinence de ces outils, d'autant plus que la densité des erreurs relevées, générées par l'IA dans des textes de langue générale relativement courts, s'avère objectivement excessive. Excessive, précisément parce que l'intensité de l'indispensable travail de post-édition équivaut, dans le scénario le plus courant, à réécrire massivement la traduction générée par l'IA.
 </p>
@@ -407,7 +407,7 @@ GenAI and LLMs in particular offer powerful tools but not catch-all solutions. T
 </p>
 
 <H2>Références</H2>
-[1] Google. (s. d.). Introducing Gemma for developers. Google Blog. https://blog.google/innovation-and-ai/technology/developers-tools/translategemma/
+[1] Google. (s. d.). Introducing Gemma for developers. Google Blog. https://blog.google/innovation-and-ai/technology/developers-tools/translategemma/ 
 <p>
 [2] Zendehboudi, M. (2016). La mort du traducteur : Théorie anti-intentionnaliste de la traduction [Thèse de doctorat]. HAL. https://hal.science/hal-01413662/document
 <p>
