@@ -120,7 +120,7 @@ Voici comment cet énoncé est traité par une poignée de traducteurs à base d
 <table border="1">
 <tr>
 <td><strong>Original</strong></td>
-<td><strong>Translate Gemma</strong></td>
+<td><strong>TranslateGemma</strong></td>
 <td><strong>ChatGPT Translate</strong></td>
 <td><strong>Bing Translator</strong></td>
 <td><strong>Deepl</strong></td>
@@ -203,9 +203,23 @@ Le Théâtre Sarah Bernhardt de Paris a accueilli avec enthousiasme l'ensemble d
 (Berliner Zeitung, 16/08/1956)
 </td></tr></table>
 
-<p>Alors, l'IA aurait-elle dû effectuer un travail de recherche historique pour éviter le contresens flagrant ? Pas forcément. Et d'ailleurs, ce n'était pas non plus son rôle, puisque la tâche demandée à Translate Gemma consistait - "tout simplement" - à traduire l'énoncé qui lui était présenté. L'IA  n'avait pas à extrapoler à partir de cet énoncé, qui plus est, en introduisant une incohérence (un dramaturge déclaré mort dans le titre, et qui, quelques lignes plus loin, se lève à l'appel du public !) qui était absente du texte original, pris dans son ensemble. En revanche, le traducteur humain a, pour sa part, tout intérêt à mobiliser son intelligence et, suprême difficulté pour une IA, à s'appuyer sur le bon sens le plus commun et également, en fonction du degré de spécialité du texte, sur son expertise.
 <p>
-<p>Les erreurs du modèle de langue sont en réalité des échecs, car il faut bien les qualifier pour ce qu'elles sont réellement. Elles sont en outre partagées avec d'autres IA, comme "ChatGPT Translate", qui génère ce texte :
+Autre erreur notable : traduire par "cercle de crayon" puis par "cercle de crayons" le titre de la pièce, alors qu'en réalité, il s'agissait de représenter un cercle tracé à la craie sur le sol. Une instruction scénique observée de manière constante lors la représentation donnée en 1955 à Paris ([12]) et dans d'autres adaptations ([13, 14]).
+</p>
+<table>
+<tr><td>
+<img width="1389" height="1045" alt="Der Kaukasische Kreidekreis - Theaterverfilmung des SWR von 1958 - Regie Franz Peter Wirth" src="https://github.com/user-attachments/assets/4e90005a-63d8-40e7-8fc7-ad2722fb4976" />
+</td></tr>
+<tr><td>
+Der Kaukasische Kreidekreis, adaptation pour la SWR, par Franz Peter Wirth, 1958
+</td></tr>
+</table>
+
+<p>Alors, l'IA aurait-elle dû effectuer un travail de recherche historique pour éviter ces contresens flagrants ? Pas forcément. Et d'ailleurs, ce n'était pas non plus son rôle, puisque la tâche demandée à TranslateGemma consistait - "tout simplement" - à traduire l'énoncé qui lui était présenté. L'IA  n'avait pas à extrapoler à partir de cet énoncé, qui plus est, en introduisant une incohérence (en l'occurence, un dramaturge déclaré mort dans le titre, et qui, quelques lignes plus loin, se lève à l'appel du public !) et une réinterprétation (des crayons, inappropriés dans le contexte) qui étaient absentes du texte original, pris dans son ensemble.
+</p>En revanche, le traducteur humain a, pour sa part, tout intérêt à mobiliser son intelligence et, suprême difficulté pour une IA, à s'appuyer sur le bon sens le plus commun et également, en fonction du degré de spécialité du texte, sur son expertise, sans oublier le travail de recherche qu'implique son intervention.
+</p>
+<p>
+<p>Les erreurs du modèle de langue basé sur l'IA sont en réalité des échecs, car il faut bien les qualifier pour ce qu'elles sont réellement. Elles sont en outre partagées avec d'autres IA, comme "ChatGPT Translate", qui génère ce texte :
 </p>
 
 <p>
@@ -234,7 +248,7 @@ Voici, sous forme tabulaire, quelques-unes de ces erreurs relevées et, dans la 
 <table border="1">
 <tr>
 <td><strong>Original</strong></td>
-<td><strong>Translate Gemma</strong></td>
+<td><strong>TranslateGemma</strong></td>
 <td><strong>ChatGPT Translate</strong></td>
 <td><strong>HIX Translate</strong></td>
 <td><strong>Traduction humaine</strong></td>
@@ -335,9 +349,9 @@ Par conséquent, si l'on veut bien répondre à la question "A qui profite le cr
 </p>
 <p>Quant aux perdants, qui se profilent dès à présent, ce sont les usagers de la langue (qu'il s'agisse du grand public ou bien des professionnels), dans la mesure où l'impact de cette évolution technologique porte sur les moyens de communication des usagers (la langue) et les contenus véhiculés par les discours qu'ils échangent.
 </p>
-<p>En effet, les failles de l'IA, inhérentes à l'approche neuronale des modèles de langue sur laquelle reposent les moteurs de traduction actuels, dénaturent le modèle humain que cette technique prétend reproduire et égaler. Par le volume de leurs productions, les modèles de langue basés sur l'IA contribuent au final à la diffusion d'un "junk language" ([12]), une langue malmenée et brutalisée, agglomérant un mélange hétérogène de discours trop souvent médiocres, tant sur le plan de la forme que des contenus.
+<p>En effet, les failles de l'IA, inhérentes à l'approche neuronale des modèles de langue sur laquelle reposent les moteurs de traduction actuels, dénaturent le modèle humain que cette technique prétend reproduire et égaler. Par le volume de leurs productions, les modèles de langue basés sur l'IA contribuent au final à la diffusion d'un "junk language" ([15]), une langue malmenée et brutalisée, agglomérant un mélange hétérogène de discours trop souvent médiocres, tant sur le plan de la forme que des contenus.
 </p>
-<p>Partant de ce constat, nous rejoignons les conclusions d'une étude publiée fin 2025 ([13]) :
+<p>Partant de ce constat, nous rejoignons les conclusions d'une étude publiée fin 2025 ([16]) :
 <p><i>
 GenAI and LLMs in particular offer powerful tools but not catch-all solutions. Translation and interpreting are complex, human-centred communication activities that require much more than probabilistic prediction. In contexts where understanding, trustworthiness, and clarity are crucial, and especially where sensitive data and high-stakes settings are involved, professional expertise remains irreplaceable and should be pursued and duly rewarded at fair rates. Responsible AI use—anchored in human values, ethics, equity and the pursuit of quality in communication—is the only sustainable path forward.
 </i>
@@ -355,8 +369,11 @@ GenAI and LLMs in particular offer powerful tools but not catch-all solutions. T
 <p>[9] https://www.akademie-der-kuenste.eu/de/archiv/archivabteilungen/bertolt-brecht-archiv/
 <p>[10] https://lesarchivesduspectacle.net/o/14499-Theatre-Sarah-Bernhardt/Saison:1954
 <p>[11] Fondu, Quentin (dir.), « Faire le mur. La circulation internationale de Brecht en temps de guerre froide (1954-1971) », Politika, mis en ligne le 21/07/2021 ( https://www.politika.io/fr/article/faire-mur-circulation-internationale-brecht-temps-guerre-froide-19541971 )
-<p>[12] "Junk Language - Our Everyday Life is Swamped with Linguistic Trash", 04/05/2004, https://cafeamericainmag.com/junk-language/
-<p>[13] Peeters, K., Daems, J., Plieseis, C., Rivas Ginel, M. I., Şahin, M. et al. (2025). AI for Translation and Interpreting.
+<p>[12] Pic, Roger, 1955, Der Kaukasische Kreidekreis, mise en scène de Bertolt Brecht : lot de photographies, https://gallica.bnf.fr/ark:/12148/btv1b8419945t/f5.item
+<p>[13] Der Kaukasische Kreidekreis, adaptation cinématographique, SWR, 1958 - mise en scène de Franz Peter Wirth
+<p>[14] Extrait du Cercle de craie caucasien de Bertolt Brecht, mise en scène de Benno Besson, 1978, https://fresques.ina.fr/en-scenes/fiche-media/Scenes00413/extrait-du-cercle-de-craie-caucasien-mis-en-scene-par-benno-besson.html
+<p>[15] "Junk Language - Our Everyday Life is Swamped with Linguistic Trash", 04/05/2004, https://cafeamericainmag.com/junk-language/
+<p>[16] Peeters, K., Daems, J., Plieseis, C., Rivas Ginel, M. I., Şahin, M. et al. (2025). AI for Translation and Interpreting.
 A Roadmap for Users and Policy Makers. Conseil Européen pour les Langues / European Language Council. doi: 10.5281/zenodo.17531283 ( https://www.reseau-ltt.net/wp-content/uploads/2025/11/AI-for-Translation-and-Interpreting.-A-roadmap-for-users-and-policy-makers.pdf )
 </section>
 <HR>
