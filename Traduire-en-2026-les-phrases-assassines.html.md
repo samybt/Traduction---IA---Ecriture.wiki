@@ -91,7 +91,11 @@ In solchen Fällen schalteten Sicherungen unterirdische Kabel ein, die das Zentr
 <td>
 Des transmetteurs automatiques branchèrent alors ses câbles souterrains à d’autres ordinateurs électroniques de <u>Leningrad</u>, comme par exemple au cerveau électrique de l’institut d’aérodynamique théorique</td>
 </tr>
-</table>
+<tr>
+<td>
+<b>Tableau 1 :</b> Retraductions de 2 passages de "Astronauci" de Stanislaw Lem.
+</td>
+</tr></table>
 
 <p>
 Le genre littéraire n'est pas, de loin, le seul qui fasse l'objet de retraductions, réalisées sur différents critères et dont la nécessité peut être discutée.
@@ -109,11 +113,12 @@ La pratique de la retraduction n'est pas nouvelle, comme nous venons de l'illust
 
 Partant du constat de la réalité que représente la pratique de la retraduction, nous illustrerons à présent la nécessité d'un effort de réécriture dans les textes. Examinons pour cela l'exemple suivant, tiré de la bande son (voix off) du film de science-fiction "Der schweigende Stern" ("L'Étoile du silence") :
 </p>
-<img width="900" alt="Der schweigende Stern" src="https://github.com/user-attachments/assets/6b1191fe-cef5-4231-9e57-4c9ce27ad5e2"/>
-
 <table><tr><td>
+<img width="900" alt="Der schweigende Stern" src="https://github.com/user-attachments/assets/6b1191fe-cef5-4231-9e57-4c9ce27ad5e2"/>
+</td></tr>
+<tr><td>
 <cite>"Die grössten Elektronenhirne der Welt wurden einer internationalen Übersetzerkommission zur Verfügung gestellt, um den Schlüssel zu dieser unbekannten Sprache zu finden"</cite>
-<p>(capture d'écran du film "Der schweigende Stern", de Kurt Maetzig, 1959)
+<b>Figure 1 :</b> Transcription et capture d'écran du film "Der schweigende Stern", de Kurt Maetzig, 1959
 </td></tr></table>
 Voici comment cet énoncé est traité par une poignée de traducteurs à base d'IA, en regard d'une "contre-traduction" humaine (dernière colonne du tableau ci-après), réalisée selon les modalités de la post-édition, variante post-IA de la retraduction :</p>
 <p>
@@ -134,6 +139,10 @@ Voici comment cet énoncé est traité par une poignée de traducteurs à base d
 <td>Les plus grands cerveaux électroniques du monde ont été mis à la disposition d'une commission internationale de traducteurs afin de trouver la clé de cette langue inconnue.</td>
 <td>Les plus grands cerveaux électroniques du monde ont été mobilisés par une commission internationale de traducteurs afin de déchiffrer cette langue inconnue.</td>
 </tr>
+<tr>
+<td>
+<b>Tableau 2 :</b>Traductions par l'IA et traduction humaine de l'énoncé extrait du film "Der schweigende Stern"
+</td>
 </table>
 </p>
 <p>
@@ -163,7 +172,7 @@ Prisonnière de son délire analogue à la démarche évoquée précédemment du
 <img width="50%" alt="Neue Zeit 23-06-1955" src="https://github.com/user-attachments/assets/cd5c651e-c5b8-4408-b530-7e687b9a6635" />
 </td></tr>
 <tr><td>
-(Neue Zeit, 23/06/1955)
+<b>Figure 2 :</b> Neue Zeit, 23/06/1955
 </td></tr></table>
 
 <p>Voici ce que produit TranslateGemma :
@@ -183,15 +192,23 @@ Le Théâtre Sarah Bernhardt de Paris a accueilli avec enthousiasme l'ensemble d
 </p>
 <p>En effet, forgeant dans le titre une phrase assassine et factuellement fausse, l'IA contredit contre toute évidence la réalité, alors que le "Théâtre des Nations", mieux informé, titrait, dans un compte-rendu sur la représentation théâtrale : "Paris applaudit Brecht". Illustration à l'appui, corroborant l'article contemporain, tiré du quotidien est-allemand "Neue Zeit" :
 
+<table><tr><td>
 ![Brecht 1955 Paris 2](https://github.com/user-attachments/assets/002c5a9e-f1dc-4ed5-b8c1-e67612248a3b)
-(Brecht, Paris, 20/06/1955, capture d'écran du film "Brecht", de Heinrich Breloer, 2019, reproduisant le Fascicule du Théâtre des Nations, Hommage international à Bertolt Brecht (4 avril – 21 avril 1957), 1957 [11])
-
-<p>N'en déplaise à l'interprétation fantaisiste que donne l'IA, le dramaturge était donc bien vivant, lorsque l'article a été publié.
+</td></tr>
+<tr><td>
+<b>Figure 3 :</b> Brecht, Paris, 20/06/1955, capture d'écran du film "Brecht", de Heinrich Breloer, 2019, reproduisant le Fascicule du Théâtre des Nations, Hommage international à Bertolt Brecht (4 avril – 21 avril 1957), 1957 ([11])
+</td></tr>
+</table>
+<p>Contrairement à l'interprétation fantaisiste que donne l'IA, le dramaturge était donc bien vivant, lorsque l'article a été publié.
 </p>
 <p>
 
+<table><tr><td>
 ![Brecht 1955 Paris 1](https://github.com/user-attachments/assets/b2b07c4e-709c-43ad-b4d7-998cbd3c905e)
-(Brecht, 2e à partir de la gauche, Paris, 1955, capture d'écran du film "Brecht", de Heinrich Breloer, 2019)
+</td></tr>
+<tr><td>
+<b>Figure 4 :</b> Brecht, 2e à partir de la gauche, Paris, 1955, capture d'écran du film "Brecht", de Heinrich Breloer, 2019
+</td></tr></table>
 
 <p>Son décès surviendra en effet en 1956 :
 </p>
@@ -200,7 +217,7 @@ Le Théâtre Sarah Bernhardt de Paris a accueilli avec enthousiasme l'ensemble d
 <img width="1411" width="50%" alt="Berliner Zeitung 16-08-1956_1" src="https://github.com/user-attachments/assets/d5effee8-9a24-471b-8816-327f59666862" />
 </td>
 </tr><tr><td>
-(Berliner Zeitung, 16/08/1956)
+<b>Figure 5 :</b> Berliner Zeitung, 16/08/1956
 </td></tr></table>
 
 <p>
@@ -211,7 +228,7 @@ Autre erreur notable : la traduction du titre de la pièce par "cercle de crayon
 <img alt="Der Kaukasische Kreidekreis - Theaterverfilmung des SWR von 1958 - Regie Franz Peter Wirth" src="https://github.com/user-attachments/assets/4e90005a-63d8-40e7-8fc7-ad2722fb4976" />
 </td></tr>
 <tr><td>
-Capture d'écran de "Der Kaukasische Kreidekreis", adaptation pour la SWR, par Franz Peter Wirth, 1958
+<b>Figure 6 :</b> Capture d'écran de "Der Kaukasische Kreidekreis", adaptation pour la SWR, par Franz Peter Wirth, 1958
 </td></tr>
 </table>
 
@@ -316,6 +333,10 @@ Voici, sous forme tabulaire, quelques-unes de ces erreurs relevées et, dans la 
 <td>Festivals International de Théâtre</td>
 <td>Festival International d'Art Dramatique </td>
 </tr>
+<tr>
+<td>
+<b>Tableau 4 :</b> Traductions par l'IA et traduction humaine de l'article "Paris feiert Bertolt Brecht"
+</td>
 </table>
 <p>
 La visualisation des différences, reproduite ci-après, documente l'intensité du travail de post-édition à réaliser sur ce court texte, après traduction par le modèle de langue TranslateGemma :
@@ -324,15 +345,18 @@ La visualisation des différences, reproduite ci-après, documente l'intensité 
 <img width="1297" height="407" alt="‎Doc7_FR_TranslateGemma" src="https://github.com/user-attachments/assets/7f06908f-582c-4728-9bbb-c6856c964967" />
 </td></tr>
 <tr><td>
-Différences (surlignées) entre la traduction par TranslateGemma (sur fond rose) et la post-édition (sur fond vert)
+<tr>
+<td>
+<b>Figure 7 :</b> Différences (surlignées) entre la traduction par TranslateGemma (sur fond rose) et la post-édition (sur fond vert)
 </td></tr></table>
 </p>
 <p>La visualisation des différences, pour la traduction réalisée par le modèle HIXTranslate, est présentée dans le document ci-après :
 <table><tr><td>
 <img width="1314" height="409" alt="Diff_Doc7_FR_HIXTranslate_posted" src="https://github.com/user-attachments/assets/4c86f6d3-abcd-4a12-b07a-86e34a766f6a" />
 </td></tr>
-<tr><td>
-Différences (surlignées) entre la traduction par HIXTranslate (sur fond rose) et la post-édition (sur fond vert)
+<tr>
+<td>
+<b>Figure 8 :</b> Différences (surlignées) entre la traduction par HIXTranslate (sur fond rose) et la post-édition (sur fond vert)
 </td></tr></table>
 </p>
 <p>Sur ces deux outils présentés comme des outils professionnels et accessibles sur abonnement pour HIXTranslate, l'utilisateur serait en droit d'exiger une qualité suffisante. Si l'on transpose les performances de ces outils aux flux de travail qui ont cours dans le secteur de la traduction professionnelle, les traductions livrées s'apparentent à ce que pourrait faire un stagiaire maladroit, dont le travail devrait être révisé et entièrement réédité par un traducteur senior. Le jugement d'incompétence serait la conséquence logique. Paradoxalement, c'est sur ce genre de productions que travaillent, depuis quelques années, nombre de traducteurs professionnels, en intégrant la post-édition à leurs processus.
