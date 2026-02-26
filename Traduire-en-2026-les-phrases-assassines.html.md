@@ -225,19 +225,24 @@ Le Théâtre Sarah Bernhardt de Paris a accueilli avec enthousiasme l'ensemble d
 </table>
 
 <p>
-Autre erreur notable : la traduction du titre de la pièce par "cercle de crayon" (ou "cercle de crayons"), alors qu'en réalité ce titre fait référence à un passage central de la pièce dans lequel un cercle doit être tracé à la craie sur le sol. L'instruction scénique est donnée par  Adzak, l'écrivain public du village, au policier Schauwa ([12, 13]) :
+Autre erreur notable : la traduction du titre de la pièce par "cercle de crayon" (ou "cercle de crayons"), alors qu'en réalité ce titre fait référence à un passage central de la pièce dans lequel un cercle doit être tracé à la craie sur le sol. L'instruction scénique est donnée par  Azdak, l'écrivain public du village, au policier Schauwa/Chauva ([12, 13]) :
 </p>
 
 <table>
-<tr><td>
-<cite>
+<tr><td>Allemand</td>
+<td><cite>
 Schauwa, nimm ein Stück Kreide. Zieh einen Kreis auf den Boden. Schauwa zieht einen Kreis mit Kreide auf den Boden.
 </cite>
 </td></tr>
-[/table]
+<tr><td>Français</td>
+<td><cite>
+Chauva, prends un morceau de craie. Trace un cercle sur le sol.
+</cite>
+</td></tr>
 
+</table>
 <p>
-Cette indication scénique est mise en scène de manière conséquente, comme en attestent les représentations successives : celle donnée en 1955 à Paris (voir les photos de scène, [14]), celle de Bruno Besson en 1978 ([15]) ou des adaptations de la pièce ([16]).
+Cette indication scénique est mise en scène de manière conséquente, comme en attestent les représentations successives : celle donnée en 1955 à Paris (voir les photos de scène, [14]), celle de Benno Besson en 1978 ([15]) ou des adaptations de la pièce ([16]).
 </p>
 <table>
 <tr><td>
@@ -248,7 +253,7 @@ Cette indication scénique est mise en scène de manière conséquente, comme en
 </td></tr>
 </table>
 
-<p>Alors, l'IA aurait-elle dû effectuer un travail de recherche historique pour éviter ces contresens flagrants ? Pas forcément. Et d'ailleurs, ce n'était pas non plus son rôle, puisque la tâche demandée à TranslateGemma consistait - "tout simplement" - à traduire l'énoncé qui lui était présenté. L'IA  n'avait pas à extrapoler à partir de cet énoncé, qui plus est, en introduisant une incohérence (en l'occurence, un dramaturge déclaré mort dans le titre, et qui, quelques lignes plus loin, se lève à l'appel du public !) et une réinterprétation (des crayons, inappropriés dans le contexte) qui étaient absentes du texte original, pris dans son ensemble.
+<p>Alors, l'IA aurait-elle dû effectuer un travail de recherche historique ou documentaire pour éviter ces contresens flagrants ? Pas forcément. Et d'ailleurs, ce n'était pas non plus son rôle, puisque la tâche demandée à TranslateGemma consistait - "tout simplement" - à traduire l'énoncé qui lui était présenté. L'IA  n'avait pas à extrapoler à partir de cet énoncé, qui plus est, en introduisant une incohérence (en l'occurence, un dramaturge déclaré mort dans le titre, et qui, quelques lignes plus loin, se lève à l'appel du public !) et une réinterprétation (des crayons, inappropriés dans le contexte) qui étaient absentes du texte original, pris dans son ensemble.
 </p>En revanche, le traducteur humain a pour sa part tout intérêt à mobiliser son intelligence et, suprême difficulté pour une IA, à s'appuyer sur le bon sens le plus commun et également, en fonction du degré de spécialité du texte, sur son expertise. Est-il nécessaire de rappeler l'utilité, voire le caractère indispensable du travail de recherche qu'implique l'intervention du traducteur ?
 </p>
 <p>
