@@ -223,22 +223,33 @@ Le Théâtre Sarah Bernhardt de Paris a accueilli avec enthousiasme l'ensemble d
 </td></tr></table>
 
 <p>
-Autre erreur notable : la traduction du titre de la pièce par "cercle de crayon" puis par "cercle de crayons", alors qu'en réalité ce titre fait référence à un passage central de la pièce dans lequel un cercle est tracé à la craie sur le sol. L'instruction scénique donnée par l'auteur ([12]) est observée de manière constante, en particulier lors de la représentation donnée en 1955 à Paris ([13]) et dans d'autres représentations ([14]) ou adaptations ([15]).
+Autre erreur notable : la traduction du titre de la pièce par "cercle de crayon" puis par "cercle de crayons", alors qu'en réalité ce titre fait référence à un passage central de la pièce dans lequel un cercle doit être tracé à la craie sur le sol. L'instruction scénique est donnée par  Adzak, l'écrivain public du village, au policier Schauwa ([12, 13]).
+</p>
+<table>
+<tr><td>
+<cite>
+Schauwa, nimm ein Stück Kreide. Zieh einen Kreis auf den Boden. Schauwa zieht einen Kreis mit Kreide auf den Boden.
+</cite>
+</td></tr>
+[/table]
+
+<p>
+Cette indication scénique est mise en scène de manière conséquente, comme en attestent la représentation donnée en 1955 à Paris (voir les photos de scène, [14]), et d'autres représentations ([15]) ou adaptations ([16]).
 </p>
 <table>
 <tr><td>
 <img alt="Der Kaukasische Kreidekreis - Theaterverfilmung des SWR von 1958 - Regie Franz Peter Wirth" src="https://github.com/user-attachments/assets/4e90005a-63d8-40e7-8fc7-ad2722fb4976" />
 </td></tr>
 <tr><td>
-<b>Figure 6 :</b> Capture d'écran de "Der Kaukasische Kreidekreis", adaptation pour la SWR, par Franz Peter Wirth, 1958
+<b>Figure 6 :</b> Capture d'écran de "Der Kaukasische Kreidekreis", adaptation pour le Südwestrunkfunk (SWR), par Franz Peter Wirth, 1958
 </td></tr>
 </table>
 
 <p>Alors, l'IA aurait-elle dû effectuer un travail de recherche historique pour éviter ces contresens flagrants ? Pas forcément. Et d'ailleurs, ce n'était pas non plus son rôle, puisque la tâche demandée à TranslateGemma consistait - "tout simplement" - à traduire l'énoncé qui lui était présenté. L'IA  n'avait pas à extrapoler à partir de cet énoncé, qui plus est, en introduisant une incohérence (en l'occurence, un dramaturge déclaré mort dans le titre, et qui, quelques lignes plus loin, se lève à l'appel du public !) et une réinterprétation (des crayons, inappropriés dans le contexte) qui étaient absentes du texte original, pris dans son ensemble.
-</p>En revanche, le traducteur humain a, pour sa part, tout intérêt à mobiliser son intelligence et, suprême difficulté pour une IA, à s'appuyer sur le bon sens le plus commun et également, en fonction du degré de spécialité du texte, sur son expertise, sans oublier le travail de recherche qu'implique son intervention.
+</p>En revanche, le traducteur humain a pour sa part tout intérêt à mobiliser son intelligence et, suprême difficulté pour une IA, à s'appuyer sur le bon sens le plus commun et également, en fonction du degré de spécialité du texte, sur son expertise. Est-il nécessaire de rappeler l'utilité, voire le caractère indispensable du travail de recherche qu'implique l'intervention du traducteur ?
 </p>
 <p>
-<p>Les erreurs du modèle de langue basé sur l'IA sont en réalité des échecs, car il faut bien les qualifier pour ce qu'elles sont réellement. Elles sont en outre partagées avec d'autres IA, comme "ChatGPT Translate", qui génère ce texte :
+<p>Les erreurs du modèle de langue basé sur l'IA, que nous venons de relever, dans le cas de TranslateGemma, sont en réalité des échecs, car il faut bien les qualifier pour ce qu'elles sont réellement. Elles sont en outre partagées avec d'autres IA, comme "ChatGPT Translate", qui génère ce texte :
 </p>
 
 <p>
@@ -375,9 +386,9 @@ Par conséquent, si l'on veut bien répondre à la question "A qui profite le cr
 </p>
 <p>Quant aux perdants, qui se profilent dès à présent, ce sont les usagers de la langue (qu'il s'agisse du grand public ou bien des professionnels), dans la mesure où l'impact de cette évolution technologique porte sur les moyens de communication des usagers (la langue) et les contenus véhiculés par les discours qu'ils échangent.
 </p>
-<p>En effet, les failles de l'IA, inhérentes à l'approche neuronale des modèles de langue sur laquelle reposent les moteurs de traduction actuels, dénaturent le modèle humain que cette technique prétend reproduire et égaler. Par le volume de leurs productions, les modèles de langue basés sur l'IA contribuent au final à la diffusion d'un "junk language" ([16]), une langue malmenée et brutalisée, agglomérant un mélange hétérogène de discours trop souvent médiocres, tant sur le plan de la forme que des contenus.
+<p>En effet, les failles de l'IA, inhérentes à l'approche neuronale des modèles de langue sur laquelle reposent les moteurs de traduction actuels, dénaturent le modèle humain que cette technique prétend reproduire et égaler. Par le volume de leurs productions, les modèles de langue basés sur l'IA contribuent au final à la diffusion d'un "junk language" ([17]), une langue malmenée et brutalisée, agglomérant un mélange hétérogène de discours trop souvent médiocres, tant sur le plan de la forme que des contenus.
 </p>
-<p>Partant de ce constat, nous rejoignons les conclusions d'une étude publiée fin 2025 ([17]) :
+<p>Partant de ce constat, nous rejoignons les conclusions d'une étude publiée fin 2025 ([18]) :
 <p><i>
 GenAI and LLMs in particular offer powerful tools but not catch-all solutions. Translation and interpreting are complex, human-centred communication activities that require much more than probabilistic prediction. In contexts where understanding, trustworthiness, and clarity are crucial, and especially where sensitive data and high-stakes settings are involved, professional expertise remains irreplaceable and should be pursued and duly rewarded at fair rates. Responsible AI use—anchored in human values, ethics, equity and the pursuit of quality in communication—is the only sustainable path forward.
 </i>
@@ -407,16 +418,17 @@ GenAI and LLMs in particular offer powerful tools but not catch-all solutions. T
 [11] Fondu, Q. (dir.). (2021, 21 juillet). Faire le mur. La circulation internationale de Brecht en temps de guerre froide (1954–1971). Politika. https://www.politika.io/fr/article/faire-mur-circulation-internationale-brecht-temps-guerre-froide-19541971
 <p>
 <p>[12] Brecht, B. (1989). Le Cercle de craie caucasien. L'Arche.
+<p>[13] Brecht, B. (2013). Der Kaukasische Kreidekreis. Suhrkamp.
 <p>
-[13] Pic, R. (1955). Der Kaukasische Kreidekreis, mise en scène de Bertolt Brecht : Lot de photographies. Bibliothèque nationale de France. https://gallica.bnf.fr/ark:/12148/btv1b8419945t/f5.item
+[14] Pic, R. (1955). Der Kaukasische Kreidekreis, mise en scène de Bertolt Brecht : Lot de photographies. Bibliothèque nationale de France. https://gallica.bnf.fr/ark:/12148/btv1b8419945t/f5.item
 <p>
-[14] Besson, B. (réal.). (1978). Extrait du Cercle de craie caucasien [Vidéo]. Institut national de l’audiovisuel. https://fresques.ina.fr/en-scenes/fiche-media/Scenes00413/extrait-du-cercle-de-craie-caucasien-mis-en-scene-par-benno-besson.html
+[15] Besson, B. (réal.). (1978). Extrait du Cercle de craie caucasien [Vidéo]. Institut national de l’audiovisuel. https://fresques.ina.fr/en-scenes/fiche-media/Scenes00413/extrait-du-cercle-de-craie-caucasien-mis-en-scene-par-benno-besson.html
 <p>
-[15] Wirth, F. P. (réal.). (1958). Der Kaukasische Kreidekreis [Film]. Südwestrundfunk.
+[16] Wirth, F. P. (réal.). (1958). Der Kaukasische Kreidekreis [Film]. Südwestrundfunk.
 <p>
-[16] Cafe Americain Magazine. (2004, 4 mai). Junk language – Our everyday life is swamped with linguistic trash. https://cafeamericainmag.com/junk-language/
+[17] Cafe Americain Magazine. (2004, 4 mai). Junk language – Our everyday life is swamped with linguistic trash. https://cafeamericainmag.com/junk-language/
 <p>
-[17] Peeters, K., Daems, J., Plieseis, C., Rivas Ginel, M. I., Şahin, M., et al. (2025). AI for translation and interpreting: A roadmap for users and policy makers. European Language Council. https://doi.org/10.5281/zenodo.17531283
+[18] Peeters, K., Daems, J., Plieseis, C., Rivas Ginel, M. I., Şahin, M., et al. (2025). AI for translation and interpreting: A roadmap for users and policy makers. European Language Council. https://doi.org/10.5281/zenodo.17531283
 </section>
 <HR>
 <section><!-- Licence  -->
