@@ -143,7 +143,7 @@ Voici comment cet énoncé est traité par une poignée de traducteurs à base d
 </tr>
 <tr>
 <td colspan="6">
-<b>Tableau 2 :</b>Traductions par l'IA et traduction humaine de l'énoncé extrait du film "Der schweigende Stern"
+<b>Tableau 2 :</b> Traductions par l'IA et traduction humaine de l'énoncé extrait du film "Der schweigende Stern"
 </td>
 </table>
 </p>
@@ -337,7 +337,7 @@ Voici, sous forme tabulaire, quelques-unes de ces erreurs relevées et, dans la 
 </tr>
 <tr>
 <td colspan="5">
-<b>Tableau 4 :</b> Traductions par l'IA et traduction humaine de l'article "Paris feiert Bertolt Brecht"
+<b>Tableau 3 :</b> Traductions par l'IA et traduction humaine de l'article "Paris feiert Bertolt Brecht"
 </td>
 </table>
 <p>
