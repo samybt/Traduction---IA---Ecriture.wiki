@@ -13,7 +13,7 @@ L’allemand, en particulier, a eu, pendant longtemps, cette réputation d’êt
 </p>
 <p>Peut-on pour autant se reposer en toute confiance sur des outils récents comme l’intelligence artificielle (IA) loués à grand renfort de marketing lorsque l'on a besoin d'accéder à des contenus rédigés dans cette langue et que l'on décide, pour cela, de passer par la traduction ?
 </p>
-<p>Pour en juger, examinons de quoi est capable “TranslateGemma” ([1]), le tout récent outil de traduction de Google, présenté en janvier 2026, et qui promet de rivaliser avec des modèles de langue tels que ceux développés par OpenAI, dont nous examinerons également les productions, à partir de ses produits "ChatGPT Translate" et "HIX Translate". Les exemples sur lesquels nous testerons ces modèles de langue seront axés autour de l'allemand et relèvent du registre de la langue générale.
+<p>Pour en juger, examinons de quoi est capable “TranslateGemma” ([1]), le tout récent outil de traduction de Google, présenté en janvier 2026, et qui promet de rivaliser avec des modèles de langue tels que ceux développés par OpenAI, dont nous examinerons également les productions, à partir de ses produits "ChatGPT Translate" et "HIX Translate". Les exemples sur lesquels nous testerons ces modèles de langue seront axés autour de l'allemand et relèvent du registre de la langue générale. Ils seront empruntés à la presse, à la littérature et au cinéma sur la période débutant aux années 1950.
 </p>
 <H2>A qui profite le crime ?<H2>
 <p>Les modèles de traduction basés sur l'IA génèrent des discours. Et, comme pour tout discours produisant du sens, ils sont jaugés à l'aune de leurs énoncés. Cette appréciation repose sur des critères qui balancent entre deux extrêmes : d'un côté le critère quantitatif. Ce premier critère, généralement mis en avant par ces modèles IA, est exprimé par la vitesse et le volume, ces grandeurs étant synthétisées dans le débit de texte produit, ou dans le nombre de langues couvertes. De l'autre côté, le critère qualitatif, exprimé, notamment, par la fidélité au texte source, mais aussi par l'adéquation au public destinataire du discours.
@@ -28,7 +28,7 @@ Dans cette dynamique techniciste, on assiste pourtant à une énième hécatombe
 <p>Paraphrasant Paul Valéry, le traductologue Jean-René Ladmiral avance que les traductions, comme les civilisations, sont mortelles. De ce fait, il apparaît nécessaire de retraduire les textes qui ont pu l'être précédemment, afin de tenir compte des évolutions qui traversent les sociétés et, plus spécifiquement, afin de les adapter aux attentes - parfois supposées - des destinataires de ces traductions. Une position reconnue dans le genre littéraire ([4]) : 
 </p>
 
-<table><tr><td>
+<table align="center"><tr><td>
 <cite>
 "Qu'il soit nécessaire de retraduire les grandes œuvres de fiction tous les vingt ans va désormais de soi : nombre d'éditeurs admettent que l'apparition d'une nouvelle génération de lecteurs l'impose ; la langue du traducteur étant le reflet de son temps, elle évolue ; parfois, il faut rétablir des morceaux du texte original abusivement supprimés ; mais le plus souvent ce sont des questions de droits, parfois insurmontables, qui font obstacle."
 </td></tr></table>
@@ -92,7 +92,7 @@ In solchen Fällen schalteten Sicherungen unterirdische Kabel ein, die das Zentr
 Des transmetteurs automatiques branchèrent alors ses câbles souterrains à d’autres ordinateurs électroniques de <u>Leningrad</u>, comme par exemple au cerveau électrique de l’institut d’aérodynamique théorique</td>
 </tr>
 <tr>
-<td>
+<td colspan="4">
 <b>Tableau 1 :</b> Retraductions de 2 passages de "Astronauci" de Stanislaw Lem.
 </td>
 </tr></table>
@@ -118,6 +118,8 @@ Partant du constat de la réalité que représente la pratique de la retraductio
 </td></tr>
 <tr><td>
 <cite>"Die grössten Elektronenhirne der Welt wurden einer internationalen Übersetzerkommission zur Verfügung gestellt, um den Schlüssel zu dieser unbekannten Sprache zu finden"</cite>
+</td></tr>
+<tr><td>
 <b>Figure 1 :</b> Transcription et capture d'écran du film "Der schweigende Stern", de Kurt Maetzig, 1959
 </td></tr></table>
 Voici comment cet énoncé est traité par une poignée de traducteurs à base d'IA, en regard d'une "contre-traduction" humaine (dernière colonne du tableau ci-après), réalisée selon les modalités de la post-édition, variante post-IA de la retraduction :</p>
@@ -140,7 +142,7 @@ Voici comment cet énoncé est traité par une poignée de traducteurs à base d
 <td>Les plus grands cerveaux électroniques du monde ont été mobilisés par une commission internationale de traducteurs afin de déchiffrer cette langue inconnue.</td>
 </tr>
 <tr>
-<td>
+<td colspan="6">
 <b>Tableau 2 :</b>Traductions par l'IA et traduction humaine de l'énoncé extrait du film "Der schweigende Stern"
 </td>
 </table>
@@ -193,7 +195,7 @@ Le Théâtre Sarah Bernhardt de Paris a accueilli avec enthousiasme l'ensemble d
 <p>En effet, forgeant dans le titre une phrase assassine et factuellement fausse, l'IA contredit contre toute évidence la réalité, alors que le "Théâtre des Nations", mieux informé, titrait, dans un compte-rendu sur la représentation théâtrale : "Paris applaudit Brecht". Illustration à l'appui, corroborant l'article contemporain, tiré du quotidien est-allemand "Neue Zeit" :
 
 <table><tr><td>
-![Brecht 1955 Paris 2](https://github.com/user-attachments/assets/002c5a9e-f1dc-4ed5-b8c1-e67612248a3b)
+<img alt="‎Brecht 1955 Paris 1" src="https://github.com/user-attachments/assets/002c5a9e-f1dc-4ed5-b8c1-e67612248a3b"</img>
 </td></tr>
 <tr><td>
 <b>Figure 3 :</b> Brecht, Paris, 20/06/1955, capture d'écran du film "Brecht", de Heinrich Breloer, 2019, reproduisant le Fascicule du Théâtre des Nations, Hommage international à Bertolt Brecht (4 avril – 21 avril 1957), 1957 ([11])
@@ -204,7 +206,7 @@ Le Théâtre Sarah Bernhardt de Paris a accueilli avec enthousiasme l'ensemble d
 <p>
 
 <table><tr><td>
-![Brecht 1955 Paris 1](https://github.com/user-attachments/assets/b2b07c4e-709c-43ad-b4d7-998cbd3c905e)
+<img alt="‎Brecht 1955 Paris 2" src="https://github.com/user-attachments/assets/b2b07c4e-709c-43ad-b4d7-998cbd3c905e"</img>
 </td></tr>
 <tr><td>
 <b>Figure 4 :</b> Brecht, 2e à partir de la gauche, Paris, 1955, capture d'écran du film "Brecht", de Heinrich Breloer, 2019
@@ -217,7 +219,7 @@ Le Théâtre Sarah Bernhardt de Paris a accueilli avec enthousiasme l'ensemble d
 <img width="1411" width="50%" alt="Berliner Zeitung 16-08-1956_1" src="https://github.com/user-attachments/assets/d5effee8-9a24-471b-8816-327f59666862" />
 </td>
 </tr><tr><td>
-<b>Figure 5 :</b> Berliner Zeitung, 16/08/1956
+<b>Figure 5 :</b> "Bertolt Brecht est mort. Le plus grand dramaturge allemand contemporain est décédé mardi / Lettres de condoléances", Berliner Zeitung, 16/08/1956
 </td></tr></table>
 
 <p>
@@ -334,7 +336,7 @@ Voici, sous forme tabulaire, quelques-unes de ces erreurs relevées et, dans la 
 <td>Festival International d'Art Dramatique </td>
 </tr>
 <tr>
-<td>
+<td colspan="5">
 <b>Tableau 4 :</b> Traductions par l'IA et traduction humaine de l'article "Paris feiert Bertolt Brecht"
 </td>
 </table>
