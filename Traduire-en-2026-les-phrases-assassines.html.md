@@ -358,23 +358,37 @@ GenAI and LLMs in particular offer powerful tools but not catch-all solutions. T
 </p>
 
 <H2>Références</H2>
-<p>[1] https://blog.google/innovation-and-ai/technology/developers-tools/translategemma/
-<p>[2] Zendehboudi Mehran. La mort du traducteur Théorie anti-intentionnaliste de la traduction. 2016. ( https://hal.science/hal-01413662/document )
-<p>[3] Ladmiral Jean-René, 2011, « Nous autres traductions, nous savons maintenant que nous sommes mortelles… », MONTI Enrico et SCHNYDER Peter (éd.), Autour de la retraduction, Paris, Orizons, collection « Universités », p. 29-47.
-<p>[4] https://www.lhistoire.fr/carte-blanche/plaidoyer-pour-la-retraduction
-<p>[5] https://pl.wikipedia.org/wiki/Astronauci_(powie%C5%9B%C4%87)
-<p>[6] https://www.defa-stiftung.de/filme/filme-suchen/der-schweigende-stern/
-<p>[7] https://download.arte-magazine.arte.tv/webmag/magazine/41-2014.pdf
-<p>[8] https://fr.wikipedia.org/wiki/Dezs%C5%91_Kosztol%C3%A1nyi
-<p>[9] https://www.akademie-der-kuenste.eu/de/archiv/archivabteilungen/bertolt-brecht-archiv/
-<p>[10] https://lesarchivesduspectacle.net/o/14499-Theatre-Sarah-Bernhardt/Saison:1954
-<p>[11] Fondu, Quentin (dir.), « Faire le mur. La circulation internationale de Brecht en temps de guerre froide (1954-1971) », Politika, mis en ligne le 21/07/2021 ( https://www.politika.io/fr/article/faire-mur-circulation-internationale-brecht-temps-guerre-froide-19541971 )
-<p>[12] Pic, Roger, 1955, Der Kaukasische Kreidekreis, mise en scène de Bertolt Brecht : lot de photographies, https://gallica.bnf.fr/ark:/12148/btv1b8419945t/f5.item
-<p>[13] Der Kaukasische Kreidekreis, adaptation cinématographique, SWR, 1958 - mise en scène de Franz Peter Wirth
-<p>[14] Extrait du Cercle de craie caucasien de Bertolt Brecht, mise en scène de Benno Besson, 1978, https://fresques.ina.fr/en-scenes/fiche-media/Scenes00413/extrait-du-cercle-de-craie-caucasien-mis-en-scene-par-benno-besson.html
-<p>[15] "Junk Language - Our Everyday Life is Swamped with Linguistic Trash", 04/05/2004, https://cafeamericainmag.com/junk-language/
-<p>[16] Peeters, K., Daems, J., Plieseis, C., Rivas Ginel, M. I., Şahin, M. et al. (2025). AI for Translation and Interpreting.
-A Roadmap for Users and Policy Makers. Conseil Européen pour les Langues / European Language Council. doi: 10.5281/zenodo.17531283 ( https://www.reseau-ltt.net/wp-content/uploads/2025/11/AI-for-Translation-and-Interpreting.-A-roadmap-for-users-and-policy-makers.pdf )
+[1] Google. (s. d.). Introducing Gemma for developers. Google Blog. https://blog.google/innovation-and-ai/technology/developers-tools/translategemma/
+<p>
+[2] Zendehboudi, M. (2016). La mort du traducteur : Théorie anti-intentionnaliste de la traduction [Thèse de doctorat]. HAL. https://hal.science/hal-01413662/document
+<p>
+[3] Ladmiral, J.-R. (2011). Nous autres traductions, nous savons maintenant que nous sommes mortelles… In E. Monti & P. Schnyder (Éds.), Autour de la retraduction (pp. 29–47). Orizons.
+<p>
+[4] L’Histoire. (s. d.). Plaidoyer pour la retraduction. https://www.lhistoire.fr/carte-blanche/plaidoyer-pour-la-retraduction
+<p>
+[5] Wikipedia. (s. d.). Astronauci (powieść). Dans Wikipedia. https://pl.wikipedia.org/wiki/Astronauci_(powie%C5%9B%C4%87)
+<p>
+[6] DEFA-Stiftung. (s. d.). Der schweigende Stern. https://www.defa-stiftung.de/filme/filme-suchen/der-schweigende-stern/
+<p>
+[7] ARTE. (2014). Arte magazine, 41. https://download.arte-magazine.arte.tv/webmag/magazine/41-2014.pdf
+<p>
+[8] Wikipedia. (s. d.). Dezső Kosztolányi. Dans Wikipedia. https://fr.wikipedia.org/wiki/Dezs%C5%91_Kosztol%C3%A1nyi
+<p>
+[9] Akademie der Künste. (s. d.). Bertolt-Brecht-Archiv. https://www.akademie-der-kuenste.eu/de/archiv/archivabteilungen/bertolt-brecht-archiv/
+<p>
+[10] Les Archives du spectacle. (s. d.). Théâtre Sarah-Bernhardt : Saison 1954. https://lesarchivesduspectacle.net/o/14499-Theatre-Sarah-Bernhardt/Saison:1954
+<p>
+[11] Fondu, Q. (dir.). (2021, 21 juillet). Faire le mur. La circulation internationale de Brecht en temps de guerre froide (1954–1971). Politika. https://www.politika.io/fr/article/faire-mur-circulation-internationale-brecht-temps-guerre-froide-19541971
+<p>
+[12] Pic, R. (1955). Der Kaukasische Kreidekreis, mise en scène de Bertolt Brecht : Lot de photographies. Bibliothèque nationale de France. https://gallica.bnf.fr/ark:/12148/btv1b8419945t/f5.item
+<p>
+[13] Wirth, F. P. (réal.). (1958). Der Kaukasische Kreidekreis [Film]. Südwestrundfunk.
+<p>
+[14] Besson, B. (réal.). (1978). Extrait du Cercle de craie caucasien [Vidéo]. Institut national de l’audiovisuel. https://fresques.ina.fr/en-scenes/fiche-media/Scenes00413/extrait-du-cercle-de-craie-caucasien-mis-en-scene-par-benno-besson.html
+<p>
+[15] Cafe Americain Magazine. (2004, 4 mai). Junk language – Our everyday life is swamped with linguistic trash. https://cafeamericainmag.com/junk-language/
+<p>
+[16] Peeters, K., Daems, J., Plieseis, C., Rivas Ginel, M. I., Şahin, M., et al. (2025). AI for translation and interpreting: A roadmap for users and policy makers. European Language Council. https://doi.org/10.5281/zenodo.17531283
 </section>
 <HR>
 <section><!-- Licence  -->
