@@ -204,7 +204,7 @@ Le Théâtre Sarah Bernhardt de Paris a accueilli avec enthousiasme l'ensemble d
 </td></tr></table>
 
 <p>
-Autre erreur notable : la traduction du titre de la pièce par "cercle de crayon" puis par "cercle de crayons", alors qu'en réalité, il s'agissait de représenter un cercle tracé à la craie sur le sol. L'instruction scénique donnée par l'auteur ([12]) est observée de manière constante, en particulier lors de la représentation donnée en 1955 à Paris ([13]) et dans d'autres représentations ([14]) ou adaptations ([15]).
+Autre erreur notable : la traduction du titre de la pièce par "cercle de crayon" puis par "cercle de crayons", alors qu'en réalité il s'agissait de représenter un cercle tracé à la craie sur le sol. L'instruction scénique donnée par l'auteur ([12]) est observée de manière constante, en particulier lors de la représentation donnée en 1955 à Paris ([13]) et dans d'autres représentations ([14]) ou adaptations ([15]).
 </p>
 <table>
 <tr><td>
@@ -381,6 +381,7 @@ GenAI and LLMs in particular offer powerful tools but not catch-all solutions. T
 [11] Fondu, Q. (dir.). (2021, 21 juillet). Faire le mur. La circulation internationale de Brecht en temps de guerre froide (1954–1971). Politika. https://www.politika.io/fr/article/faire-mur-circulation-internationale-brecht-temps-guerre-froide-19541971
 <p>
 <p>[12] Brecht, B. (1989). Le Cercle de craie caucasien. L'Arche.
+<p>
 [13] Pic, R. (1955). Der Kaukasische Kreidekreis, mise en scène de Bertolt Brecht : Lot de photographies. Bibliothèque nationale de France. https://gallica.bnf.fr/ark:/12148/btv1b8419945t/f5.item
 <p>
 [14] Besson, B. (réal.). (1978). Extrait du Cercle de craie caucasien [Vidéo]. Institut national de l’audiovisuel. https://fresques.ina.fr/en-scenes/fiche-media/Scenes00413/extrait-du-cercle-de-craie-caucasien-mis-en-scene-par-benno-besson.html
