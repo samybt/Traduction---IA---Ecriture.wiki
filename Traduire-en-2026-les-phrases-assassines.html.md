@@ -225,20 +225,24 @@ Le Théâtre Sarah Bernhardt de Paris a accueilli avec enthousiasme l'ensemble d
 </table>
 
 <p>
-Autre erreur notable : la traduction du titre de la pièce par "cercle de crayon" (ou "cercle de crayons"), alors qu'en réalité ce titre fait référence à un passage central de la pièce dans lequel un cercle doit être tracé à la craie sur le sol. L'instruction scénique est donnée par  Azdak, l'écrivain public du village, au policier Schauwa/Chauva ([12, 13]) :
+Autre erreur notable : la traduction du titre de la pièce par "cercle de crayon" (ou "cercle de crayons"), alors qu'en réalité ce titre fait référence à un passage central de la pièce dans lequel un cercle doit être tracé à la craie sur le sol. L'instruction scénique est donnée par  Azdak, l'écrivain public du village, au policier Schauwa/Chauva :
 </p>
 
 <table>
-<tr><td>Allemand</td>
+<tr><td>Allemand ([12])</td>
 <td><cite>
 Schauwa, nimm ein Stück Kreide. Zieh einen Kreis auf den Boden. Schauwa zieht einen Kreis mit Kreide auf den Boden.
 </cite>
 </td></tr>
-<tr><td>Français</td>
+<tr><td>Français ([13])</td>
 <td><cite>
 Chauva, prends un morceau de craie. Trace un cercle sur le sol.
 </cite>
 </td></tr>
+<tr>
+<td>
+<b>Tableau 3 :</b> Original et traduction"
+</td>
 
 </table>
 <p>
@@ -356,7 +360,7 @@ Voici, sous forme tabulaire, quelques-unes de ces erreurs relevées et, dans la 
 </tr>
 <tr>
 <td colspan="5">
-<b>Tableau 3 :</b> Traductions par l'IA et traduction humaine de l'article "Paris feiert Bertolt Brecht"
+<b>Tableau 4 :</b> Traductions par l'IA et traduction humaine de l'article "Paris feiert Bertolt Brecht"
 </td>
 </table>
 <p>
@@ -425,8 +429,8 @@ GenAI and LLMs in particular offer powerful tools but not catch-all solutions. T
 <p>
 [11] Fondu, Q. (dir.). (2021, 21 juillet). Faire le mur. La circulation internationale de Brecht en temps de guerre froide (1954–1971). Politika. https://www.politika.io/fr/article/faire-mur-circulation-internationale-brecht-temps-guerre-froide-19541971
 <p>
-<p>[12] Brecht, B. (1989). Le Cercle de craie caucasien. L'Arche.
-<p>[13] Brecht, B. (2013). Der Kaukasische Kreidekreis. Suhrkamp.
+<p>[12] Brecht, B. (2013). Der Kaukasische Kreidekreis. Suhrkamp.
+<p>[13] Brecht, B. (1989). Le Cercle de craie caucasien. L'Arche.
 <p>
 [14] Pic, R. (1955). Der Kaukasische Kreidekreis, mise en scène de Bertolt Brecht : Lot de photographies. Bibliothèque nationale de France. https://gallica.bnf.fr/ark:/12148/btv1b8419945t/f5.item
 <p>
