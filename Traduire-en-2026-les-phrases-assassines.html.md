@@ -151,7 +151,7 @@ Voici comment cet énoncé est traité par une poignée de traducteurs à base d
 Dans cet énoncé simple, les IA utilisées donnent une traduction concordante. À l'exception de TranslateGemma, qui, à la manière du "traducteur cleptomane" imaginé par Dezsö Kosztolányi ([8]), réduit arbitrairement la multiplicité de "cerveaux électroniques" à un ordinateur unique. Ce choix, qui s'affranchit de l'énoncé qu'il s'agissait de traduire, est surprenant lorsque l'on sait que, dans les années 50, plusieurs pays (aux USA, en Grande-Bretagne, en URSS, notamment) concevaient et construisaient des "cerveaux électroniques", ordinateurs de première génération, à tubes sous vide, qui connurent plusieurs versions successives.
 </p>
 <p>
-L'hypothèse selon laquelle l'IA aurait réalisé une recherche documentaire préalable consistant à consulter le texte de Stanislaw Lem, dans lequel il est effectivement question d'un cerveau électronique, le plus grand du monde, ("das damals größte Elektronenhirn der Welt") est en revanche très improbable. Quoi qu'il en soit, l'exigence de fidélité au texte source, à laquelle le traducteur humain a appris à se conformer, n'a plus le caractère qui était le sien, en raison de la tendance remarquée de l'IA à "halluciner".
+L'hypothèse selon laquelle l'IA aurait réalisé une recherche documentaire préalable consistant à consulter le texte de Stanislaw Lem, dans lequel il est effectivement question d'un cerveau électronique, le plus grand du monde, ("das damals größte Elektronenhirn der Welt") est en revanche très improbable. Quoi qu'il en soit, l'exigence de fidélité au texte source, à laquelle le traducteur humain a appris à se conformer, n'a plus le caractère impératif qui était le sien, en raison de la tendance remarquée de l'IA à "halluciner".
 </p>
 <p>
 Par ailleurs, toutes les IA testées traduisent littéralement (faut-il dire "servilement"?) l'expression "den Schlüssel einer Sprache finden" par "trouver la clé d'une langue". Une traduction qui en reste au mot à mot. Pourtant, les connaissances communes sur les technologies de déchiffrement imposeraient de retenir la formulation "déchiffrer une langue", consacrée par l'usage car plus précise.
@@ -166,7 +166,7 @@ Pour les traducteurs humains, voici donc l'ère de la "post-édition", variante 
 <H2>L'effacement du réel</H2>
 <p>
 
-Prisonnière d'une propension au délire analogue à la démarche évoquée précédemment du "traducteur cleptomane", l'IA ajoute aux faits de "vol" celui du "crime". Tout virtuels qu'ils soient, ce faits n'en travestissent pas moins le réel, dans une démarche lourde de conséquences, comme nous allons l'illustrer brièvement.</p>
+Prisonnière d'une propension au délire analogue à la démarche évoquée précédemment du "traducteur cleptomane", l'IA ajoute aux faits de "vol" celui du "crime". Tout virtuels qu'ils soient, ces méfaits n'en travestissent pas moins le réel, dans une démarche lourde de conséquences, comme nous allons l'illustrer brièvement.</p>
 
 <p>Prenons pour cela un article de la presse allemande (Neue Zeit, 23/06/1955), relatant la tournée à Paris du Berliner Ensemble, la compagnie théâtrale fondée par le dramaturge allemand Bertolt Brecht ([9]), lors de la représentation de sa pièce “Le cercle de craie caucasien” à l'occasion du Festival International d'Art Dramatique ([10]).
 </p>
