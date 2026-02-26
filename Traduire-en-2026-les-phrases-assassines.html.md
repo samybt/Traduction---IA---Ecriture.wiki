@@ -223,7 +223,7 @@ Le Théâtre Sarah Bernhardt de Paris a accueilli avec enthousiasme l'ensemble d
 </td></tr></table>
 
 <p>
-Autre erreur notable : la traduction du titre de la pièce par "cercle de crayon" puis par "cercle de crayons", alors qu'en réalité il s'agissait de représenter un cercle tracé à la craie sur le sol. L'instruction scénique donnée par l'auteur ([12]) est observée de manière constante, en particulier lors de la représentation donnée en 1955 à Paris ([13]) et dans d'autres représentations ([14]) ou adaptations ([15]).
+Autre erreur notable : la traduction du titre de la pièce par "cercle de crayon" puis par "cercle de crayons", alors qu'en réalité ce titre fait référence à un passage central de la pièce dans lequel un cercle est tracé à la craie sur le sol. L'instruction scénique donnée par l'auteur ([12]) est observée de manière constante, en particulier lors de la représentation donnée en 1955 à Paris ([13]) et dans d'autres représentations ([14]) ou adaptations ([15]).
 </p>
 <table>
 <tr><td>
