@@ -131,7 +131,7 @@ Partant du constat de la réalité que représente la pratique de la retraductio
 <tr><td>
 <b>Figure 1 :</b> Transcription et capture d'écran du film "Der schweigende Stern", de Kurt Maetzig, 1959
 </td></tr></table>
-Voici comment cet énoncé est traité par quelques traducteurs à base d'IA. Nous leur opposerons dans la dernière colonne du tableau ci-après une "contre-traduction" humaine - en référence à la "traduction-contre" évoquée par Ladmiral ([3], p. 33) - réalisée selon les modalités de la post-édition, cette variante de la retraduction à l'ère de l'IA :</p>
+Voici comment cet énoncé est traité par quelques traducteurs à base d'IA. Nous leur opposerons dans la dernière colonne du tableau ci-après une "contre-traduction" humaine - en référence à la "traduction-contre" évoquée par Ladmiral ([3]) - réalisée selon les modalités de la post-édition, variante moderne de la retraduction à l'ère de l'IA :</p>
 <p>
 <table border="1">
 <tr>
@@ -157,7 +157,7 @@ Voici comment cet énoncé est traité par quelques traducteurs à base d'IA. No
 </table>
 </p>
 <p>
-Dans cet énoncé simple, les IA utilisées donnent une traduction concordante. À l'exception de TranslateGemma, qui, à la manière du "traducteur cleptomane", réduit à un ordinateur unique la multiplicité de "cerveaux électroniques" à laquelle il est fait référence. Ce choix, qui s'affranchit de l'énoncé qu'il s'agissait de traduire, est surprenant lorsque l'on sait que, dans les années 50, plusieurs pays (aux USA, en Grande-Bretagne, en URSS, notamment) concevaient et construisaient des "cerveaux électroniques", ordinateurs de première génération, à tubes sous vide, qui connurent plusieurs versions successives.
+Dans cet énoncé simple, les IA utilisées donnent une traduction concordante. À l'exception de TranslateGemma, qui, à la manière du prolifique "traducteur cleptomane", réduit à un ordinateur unique la multiplicité de "cerveaux électroniques" à laquelle il est fait référence. Ce choix, qui s'affranchit de l'énoncé qu'il s'agissait de traduire, est surprenant lorsque l'on sait que, dans les années 50, plusieurs pays (aux USA, en Grande-Bretagne, en URSS, notamment) concevaient et construisaient des "cerveaux électroniques", ordinateurs de première génération, à tubes sous vide, qui connurent plusieurs versions successives.
 </p>
 <p>
 L'hypothèse selon laquelle l'IA aurait réalisé une recherche documentaire préalable consistant à consulter le texte de Stanislaw Lem, dans lequel il est effectivement question d'un cerveau électronique en particulier, le plus grand du monde ("das damals größte Elektronenhirn der Welt"), est en revanche très improbable. Quoi qu'il en soit, l'exigence de fidélité au texte source, à laquelle le traducteur humain a appris à se conformer, n'a plus avec le recours à l'IA le caractère impératif qui était le sien, en raison de la tendance remarquée de ces modèles de traduction à "halluciner".
