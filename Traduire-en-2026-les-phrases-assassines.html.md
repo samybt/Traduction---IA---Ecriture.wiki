@@ -131,7 +131,7 @@ Partant du constat de la réalité que représente la pratique de la retraductio
 <tr><td>
 <b>Figure 1 :</b> Transcription et capture d'écran du film "Der schweigende Stern", de Kurt Maetzig, 1959
 </td></tr></table>
-Voici comment cet énoncé est traité par quelques traducteurs à base d'IA, en regard d'une "contre-traduction" humaine, en référence à la "traduction-contre" évoquée par Ladmiral ([3], p. 33) (dernière colonne du tableau ci-après), réalisée selon les modalités de la post-édition, variante post-IA de la retraduction :</p>
+Voici comment cet énoncé est traité par quelques traducteurs à base d'IA. Nous leur opposerons dans la dernière colonne du tableau ci-après une "contre-traduction" humaine - en référence à la "traduction-contre" évoquée par Ladmiral ([3], p. 33) - réalisée selon les modalités de la post-édition, cette variante de la retraduction à l'ère de l'IA :</p>
 <p>
 <table border="1">
 <tr>
