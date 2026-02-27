@@ -25,7 +25,7 @@ Dans cette dynamique techniciste, on assiste pourtant à une énième hécatombe
 </p>
 
 <H2>Des traductions mortelles</H2>
-<p>Paraphrasant Paul Valéry, le traductologue Jean-René Ladmiral avance que les traductions, comme les civilisations, sont mortelles. De ce fait, il apparaît nécessaire de retraduire les textes qui ont pu l'être précédemment, afin de tenir compte des évolutions qui traversent les sociétés et, plus spécifiquement, afin de les adapter aux attentes - parfois supposées - des destinataires de ces traductions. Une position reconnue dans le genre littéraire ([4]) : 
+<p>Paraphrasant Paul Valéry, le traductologue Jean-René Ladmiral avance que les traductions, comme les civilisations, sont mortelles. De ce fait, il apparaît nécessaire de retraduire les textes qui ont pu l'être précédemment, une traduction antérieure étant jugée insatisfaisante, afin de tenir compte des évolutions qui traversent les sociétés et, plus spécifiquement, afin de les adapter aux attentes - parfois supposées - des destinataires de ces traductions. Une position reconnue dans le genre littéraire ([4]) : 
 </p>
 
 <table align="center"><tr><td>
@@ -131,7 +131,7 @@ Partant du constat de la réalité que représente la pratique de la retraductio
 <tr><td>
 <b>Figure 1 :</b> Transcription et capture d'écran du film "Der schweigende Stern", de Kurt Maetzig, 1959
 </td></tr></table>
-Voici comment cet énoncé est traité par quelques traducteurs à base d'IA, en regard d'une "contre-traduction" humaine (dernière colonne du tableau ci-après), réalisée selon les modalités de la post-édition, variante post-IA de la retraduction :</p>
+Voici comment cet énoncé est traité par quelques traducteurs à base d'IA, en regard d'une "contre-traduction" humaine, en référence à la "traduction-contre" évoquée par Ladmiral ([3], p. 33) (dernière colonne du tableau ci-après), réalisée selon les modalités de la post-édition, variante post-IA de la retraduction :</p>
 <p>
 <table border="1">
 <tr>
