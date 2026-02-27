@@ -13,10 +13,10 @@ L’allemand, en particulier, a eu, pendant longtemps, cette réputation d’êt
 </p>
 <p>Peut-on pour autant se reposer en toute confiance sur des outils récents comme l’intelligence artificielle (IA) loués à grand renfort de marketing lorsque l'on a besoin d'accéder à des contenus rédigés dans cette langue et que l'on décide, pour cela, de passer par la traduction ?
 </p>
-<p>Pour en juger, examinons de quoi est capable “TranslateGemma” ([1]), le tout récent outil de traduction de Google, présenté en janvier 2026, et qui promet de rivaliser avec des modèles de langue tels que ceux développés par OpenAI, dont nous examinerons également les productions, à partir de ses produits "ChatGPT Translate" et "HIX Translate". Les exemples sur lesquels nous testerons ces modèles de langue seront axés autour de l'allemand et relèvent du registre de la langue générale. Ils seront empruntés à la presse, à la littérature et au cinéma sur la période débutant aux années 1950.
+<p>Pour en juger, examinons de quoi est capable “TranslateGemma” ([1]), le tout récent outil de traduction de Google, présenté en janvier 2026, et qui promet de rivaliser avec d'autres modèles de langue tels que ceux développés par OpenAI, dont nous examinerons également les productions, à partir de ses produits "ChatGPT Translate" et "HIX Translate", ou encore ceux de "Bing Translator" ou de "Deepl". Les exemples sur lesquels nous testerons ces modèles de langue seront axés autour de l'allemand et relèvent du registre de la langue générale. Ils seront empruntés à la presse, à la littérature et au cinéma sur la période débutant aux années 1950.
 </p>
 <H2>A qui profite le crime ?<H2>
-<p>Les modèles de traduction basés sur l'IA génèrent des discours. Et, comme pour tout discours produisant du sens, ils sont jaugés à l'aune de leurs énoncés. Cette appréciation repose sur des critères qui balancent entre deux extrêmes : d'un côté le critère quantitatif. Ce premier critère, généralement mis en avant par ces modèles IA, est exprimé par la vitesse et le volume, ces grandeurs étant synthétisées dans le débit de texte produit, ou dans le nombre de langues couvertes. De l'autre côté, le critère qualitatif, exprimé, notamment, par la fidélité au texte source, mais aussi par l'adéquation au public destinataire du discours.
+<p>Les modèles de traduction (qui sont en réalité des modèles de langue spécialisés) basés sur l'IA génèrent des discours. Et, comme pour tout discours produisant du sens, ils sont jaugés à l'aune de leurs énoncés. Cette appréciation repose sur des critères qui balancent entre deux extrêmes : d'un côté le critère quantitatif. Ce premier critère, généralement mis en avant par ces modèles IA, est exprimé par la vitesse et le volume, ces grandeurs étant synthétisées dans le débit de texte produit, ou dans le nombre de langues couvertes. De l'autre côté, le critère qualitatif, exprimé, notamment, par la fidélité au texte source, mais aussi par l'adéquation au public destinataire du discours.
 </p>
 <p>Dans l'état actuel de l'art, les deux extrêmes semblent difficilement conciliables : le traducteur humain est jugé dépassé par l'exigence quantitative (toujours plus de langues à maîtriser, à des volumes toujours plus considérables), imposée en particulier par la globalisation des échanges. Face à cette exigence, l'utopie du traducteur universel, machine omnisciente imaginée par la science-fiction, semble en passe de se réaliser, si l'on en croît les annonces de systèmes de traduction basées sur l'IA.
 </p>
@@ -122,7 +122,7 @@ Partant du constat de la réalité que représente la pratique de la retraductio
 <tr><td>
 <b>Figure 1 :</b> Transcription et capture d'écran du film "Der schweigende Stern", de Kurt Maetzig, 1959
 </td></tr></table>
-Voici comment cet énoncé est traité par une poignée de traducteurs à base d'IA, en regard d'une "contre-traduction" humaine (dernière colonne du tableau ci-après), réalisée selon les modalités de la post-édition, variante post-IA de la retraduction :</p>
+Voici comment cet énoncé est traité par quelques traducteurs à base d'IA, en regard d'une "contre-traduction" humaine (dernière colonne du tableau ci-après), réalisée selon les modalités de la post-édition, variante post-IA de la retraduction :</p>
 <p>
 <table border="1">
 <tr>
@@ -148,16 +148,16 @@ Voici comment cet énoncé est traité par une poignée de traducteurs à base d
 </table>
 </p>
 <p>
-Dans cet énoncé simple, les IA utilisées donnent une traduction concordante. À l'exception de TranslateGemma, qui, à la manière du "traducteur cleptomane" imaginé par Dezsö Kosztolányi ([8]), réduit arbitrairement la multiplicité de "cerveaux électroniques" à un ordinateur unique. Ce choix, qui s'affranchit de l'énoncé qu'il s'agissait de traduire, est surprenant lorsque l'on sait que, dans les années 50, plusieurs pays (aux USA, en Grande-Bretagne, en URSS, notamment) concevaient et construisaient des "cerveaux électroniques", ordinateurs de première génération, à tubes sous vide, qui connurent plusieurs versions successives.
+Dans cet énoncé simple, les IA utilisées donnent une traduction concordante. À l'exception de TranslateGemma, qui, à la manière du "traducteur cleptomane" imaginé par Dezsö Kosztolányi ([8]), réduit à un ordinateur unique la multiplicité de "cerveaux électroniques" à laquelle il est fait référence. Ce choix, qui s'affranchit de l'énoncé qu'il s'agissait de traduire, est surprenant lorsque l'on sait que, dans les années 50, plusieurs pays (aux USA, en Grande-Bretagne, en URSS, notamment) concevaient et construisaient des "cerveaux électroniques", ordinateurs de première génération, à tubes sous vide, qui connurent plusieurs versions successives.
 </p>
 <p>
-L'hypothèse selon laquelle l'IA aurait réalisé une recherche documentaire préalable consistant à consulter le texte de Stanislaw Lem, dans lequel il est effectivement question d'un cerveau électronique, le plus grand du monde, ("das damals größte Elektronenhirn der Welt") est en revanche très improbable. Quoi qu'il en soit, l'exigence de fidélité au texte source, à laquelle le traducteur humain a appris à se conformer, n'a plus le caractère impératif qui était le sien, en raison de la tendance remarquée de l'IA à "halluciner".
+L'hypothèse selon laquelle l'IA aurait réalisé une recherche documentaire préalable consistant à consulter le texte de Stanislaw Lem, dans lequel il est effectivement question d'un cerveau électronique en particulier, le plus grand du monde ("das damals größte Elektronenhirn der Welt"), est en revanche très improbable. Quoi qu'il en soit, l'exigence de fidélité au texte source, à laquelle le traducteur humain a appris à se conformer, n'a plus avec le recours à l'IA le caractère impératif qui était le sien, en raison de la tendance remarquée de ces modèles de traduction à "halluciner".
 </p>
 <p>
 Par ailleurs, toutes les IA testées traduisent littéralement (faut-il dire "servilement"?) l'expression "den Schlüssel einer Sprache finden" par "trouver la clé d'une langue". Une traduction qui en reste au mot à mot. Pourtant, les connaissances communes sur les technologies de déchiffrement imposeraient de retenir la formulation "déchiffrer une langue", consacrée par l'usage car plus précise.
 </p>
 <p>
-Ainsi, dans ces exemples particuliers, ces traductions brutes générées par les IA devront être "retraduites". Plus généralement, si l'on veut les débarrasser de l'impression d'étrangeté qu'elles donnent et écarter toute suspicion d'imprécision, il faudra bien se faire une règle d'appliquer la recommandation découlant de l'analyse de Ladmiral, selon laquelle les traductions, potentiellement dépassables, doivent être rééditées. 
+Ainsi, dans ces exemples particuliers, ces traductions brutes générées par les IA devront être "retraduites" afin de cirriger les défauts constatés. Plus généralement, si l'on veut les débarrasser de l'impression d'étrangeté qu'elles donnent et écarter toute suspicion d'imprécision, il faudra bien se faire une règle d'appliquer la recommandation découlant de l'analyse de Ladmiral, selon laquelle les traductions, potentiellement dépassables, doivent être rééditées. 
 </p>
 <p>
 Pour les traducteurs humains, voici donc l'ère de la "post-édition", variante non assumée de la retraduction. Une pratique qui, de marginale ("tous les 20 ans", pour remettre des traductions au goût du jour, d'après Ladmiral), devient désormais courante, systématique car indispensable. Le traducteur humain voit alors son métier profondément transformé, car inspiré de la mystification du fameux "Turc mécanique", du baron Johann Wolfgang von Kempelen, dissimulant dans un compartiment secret un joueur humain manipulant les pièces de l'échiquier.
@@ -168,7 +168,7 @@ Pour les traducteurs humains, voici donc l'ère de la "post-édition", variante 
 
 Prisonnière d'une propension au délire analogue à la démarche évoquée précédemment du "traducteur cleptomane", l'IA ajoute aux faits de "vol" celui du "crime". Tout virtuels qu'ils soient, ces méfaits n'en travestissent pas moins le réel, dans une démarche lourde de conséquences, comme nous allons l'illustrer brièvement.</p>
 
-<p>Prenons pour cela un article de la presse allemande (Neue Zeit, 23/06/1955), relatant la tournée à Paris du Berliner Ensemble, la compagnie théâtrale fondée par le dramaturge allemand Bertolt Brecht ([9]), lors de la représentation de sa pièce “Le cercle de craie caucasien” à l'occasion du Festival International d'Art Dramatique ([10]).
+<p>Prenons pour cela un article de la presse allemande (Neue Zeit, 23/06/1955), relatant la tournée à Paris du Berliner Ensemble, la compagnie théâtrale fondée par le dramaturge allemand Bertolt Brecht ([9]), lors de la représentation de sa pièce “Le cercle de craie caucasien”, programmée par le Théâtre des nations à l'occasion du Festival International d'Art Dramatique ([10]).
 </p>
 <table><tr><td>
 <img width="50%" alt="Neue Zeit 23-06-1955" src="https://github.com/user-attachments/assets/cd5c651e-c5b8-4408-b530-7e687b9a6635" />
@@ -177,7 +177,7 @@ Prisonnière d'une propension au délire analogue à la démarche évoquée pré
 <b>Figure 2 :</b> Neue Zeit, 23/06/1955
 </td></tr></table>
 
-<p>Voici ce que produit TranslateGemma :
+<p>Voici ce que produit TranslateGemma à partir de ce texte :
 
 <p>
 <table align="center"><em><strong>Paris célèbre la mort de Bertolt Brecht</strong>
@@ -190,9 +190,9 @@ Le Théâtre Sarah Bernhardt de Paris a accueilli avec enthousiasme l'ensemble d
 </tr>
 </table>
 
-<p>Impressionnant ? En apparence, sur le plan de la fluidité des énoncés, en tout cas. Sur celui des contenus et donc, des faits restitués, le constat est en revanche plus mitigé.
+<p>Pour un lecteur méconnaissant l'allemand, cette performance sera probablement jugée impressionnante. Ce jugement repose sur une apparence, qui relève de la fluidité des énoncés. Sur le plan des contenus et donc, des faits restitués, le constat est en revanche plus mitigé.
 </p>
-<p>En effet, forgeant dans le titre une phrase assassine et factuellement fausse, l'IA contredit contre toute évidence la réalité, alors que le "Théâtre des Nations", mieux informé, titrait, dans un compte-rendu sur la représentation théâtrale : "Paris applaudit Brecht". Illustration à l'appui, corroborant l'article contemporain, tiré du quotidien est-allemand "Neue Zeit" :
+<p>En effet, forgeant dans le titre une phrase assassine et factuellement fausse, l'IA contredit contre toute évidence la réalité. De son côté, le "Théâtre des Nations", mieux informé, titrait, dans un compte-rendu sur la représentation théâtrale : "Paris applaudit Brecht". Illustration à l'appui, corroborant l'article contemporain, tiré du quotidien est-allemand "Neue Zeit" :
 
 <table><tr><td>
 <img alt="‎Brecht 1955 Paris 1" src="https://github.com/user-attachments/assets/002c5a9e-f1dc-4ed5-b8c1-e67612248a3b"</img>
@@ -201,7 +201,7 @@ Le Théâtre Sarah Bernhardt de Paris a accueilli avec enthousiasme l'ensemble d
 <b>Figure 3 :</b> Brecht, Paris, 20/06/1955, capture d'écran du film "Brecht", de Heinrich Breloer, 2019, reproduisant le Fascicule du Théâtre des Nations, Hommage international à Bertolt Brecht (4 avril – 21 avril 1957), 1957 ([11])
 </td></tr>
 </table>
-<p>Contrairement à l'interprétation fantaisiste que donne l'IA, le dramaturge était donc bien vivant, lorsque l'article a été publié.
+<p>Contrairement à l'interprétation fantaisiste que donne ici l'IA, le dramaturge était donc bien vivant, lorsque l'article a été publié.
 </p>
 <p>
 
@@ -225,7 +225,7 @@ Le Théâtre Sarah Bernhardt de Paris a accueilli avec enthousiasme l'ensemble d
 </table>
 
 <p>
-Autre erreur notable : la traduction malvenue du titre de la pièce par "cercle de crayon" (ou "cercle de crayons"), alors qu'en réalité ce titre fait référence à un passage central de la pièce, dans lequel un cercle doit être tracé à la craie sur le sol. L'instruction scénique est donnée au policier Schauwa (ou Chauva dans le texte français) par le personnage Azdak, écrivain public du village, et désigné juge de circonstance :
+Autre erreur notable de l'IA : la traduction malvenue du titre de la pièce par "cercle de crayon" (ou "cercle de crayons"), alors qu'en réalité ce titre fait référence à un passage central de la pièce, dans lequel un cercle doit être tracé à la craie sur le sol. L'instruction scénique est donnée au policier Schauwa (dénommé Chauva dans le texte français) par le personnage Azdak, écrivain public du village, et désigné juge de circonstance :
 </p>
 
 <table>
@@ -246,7 +246,7 @@ Chauva, prends un morceau de craie. Trace un cercle sur le sol.
 
 </table>
 <p>
-Cette indication scénique est mise en scène de manière conséquente, comme en attestent les représentations successives : celle donnée en 1955 à Paris (voir les photos de scène, [14]), celle de Benno Besson en 1978 ([15]) ou des adaptations de la pièce ([16]).
+Cette indication scénique est mise en scène de manière conséquente, comme en attestent les représentations successives : celle donnée en 1955 à Paris (voir les photos de scène, [14]), celle de Benno Besson en 1978 ([15]) ou d'autres adaptations de la pièce ([16]).
 </p>
 <table>
 <tr><td>
@@ -257,11 +257,13 @@ Cette indication scénique est mise en scène de manière conséquente, comme en
 </td></tr>
 </table>
 
-<p>Alors, l'IA aurait-elle dû effectuer un travail de recherche historique ou documentaire pour éviter ces contresens flagrants ? Pas forcément. Et d'ailleurs, ce n'était pas non plus son rôle, puisque la tâche demandée à TranslateGemma consistait - "tout simplement" - à traduire l'énoncé qui lui était présenté. L'IA  n'avait pas à extrapoler à partir de cet énoncé, qui plus est, en introduisant une incohérence (en l'occurence, un dramaturge déclaré mort dans le titre, et qui, quelques lignes plus loin, se lève à l'appel du public !) et une réinterprétation (des crayons, inappropriés dans le contexte) qui étaient absentes du texte original, pris dans son ensemble.
-</p>En revanche, le traducteur humain a pour sa part tout intérêt à mobiliser son intelligence et, suprême difficulté pour une IA, à s'appuyer sur le bon sens le plus commun et également, en fonction du degré de spécialité du texte, sur son expertise. Est-il nécessaire, en outre, de rappeler l'utilité, voire le caractère indispensable du travail de recherche qu'implique l'intervention du traducteur ?
+<p>Alors, l'IA aurait-elle dû effectuer un travail de recherche historique ou documentaire pour éviter ces contresens flagrants ? Pas forcément. Et d'ailleurs, ce n'était pas non plus son rôle, puisque la tâche demandée au midèle de traduction TranslateGemma consistait - "tout simplement" - à traduire l'énoncé qui lui était présenté. L'IA  n'avait pas à extrapoler à partir de cet énoncé, qui plus est, en introduisant une incohérence (en l'occurence, un dramaturge déclaré mort dans le titre, et qui, quelques lignes plus loin, se lève à l'appel du public !) ou une réinterprétation (des crayons, inappropriés dans le contexte) qui étaient absentes du texte original, pris dans son ensemble.
 </p>
 <p>
-<p>Les erreurs du modèle de langue basé sur l'IA, que nous venons de relever, dans le cas de TranslateGemma, sont en réalité des échecs, car il faut bien les qualifier pour ce qu'elles sont réellement. Elles sont en outre partagées avec d'autres IA, comme "ChatGPT Translate", qui génère ce texte :
+En revanche, le traducteur humain a pour sa part tout intérêt à mobiliser son intelligence et, suprême difficulté pour une IA, à s'appuyer sur le bon sens le plus commun et également, en fonction du degré de spécialité du texte, sur son expertise. Est-il nécessaire, en outre, de rappeler l'utilité, voire le caractère indispensable du travail de recherche qu'implique l'intervention du traducteur ?
+</p>
+<p>
+<p>Les erreurs du modèle de traduction basé sur l'IA, que nous venons de relever, dans le cas de TranslateGemma, sont en réalité des échecs, compte tenu de l'objectif de précision que se donnent ces modèles. Ces erreurs sont en outre partagées avec d'autres IA, comme "ChatGPT Translate", qui génère ce texte :
 </p>
 
 <p>
@@ -384,12 +386,15 @@ La visualisation des différences, reproduite ci-après, documente l'intensité 
 <b>Figure 8 :</b> Différences (surlignées) entre la traduction par HIXTranslate (sur fond rose) et la post-édition (sur fond vert)
 </td></tr></table>
 </p>
-<p>Sur ces deux outils présentés comme des outils professionnels et accessibles sur abonnement pour HIXTranslate, l'utilisateur serait en droit d'exiger une qualité suffisante. Si l'on transpose les performances de ces outils aux flux de travail qui ont cours dans le secteur de la traduction professionnelle, les traductions livrées s'apparentent à ce que pourrait faire un stagiaire maladroit, dont le travail devrait être révisé et entièrement réédité par un traducteur senior. Le jugement d'incompétence serait la conséquence logique. Paradoxalement, c'est sur ce genre de productions que travaillent, depuis quelques années, nombre de traducteurs professionnels, en intégrant la post-édition à leurs processus.
+<p>Sur ces deux outils présentés comme des outils professionnels et accessibles sur abonnement pour HIXTranslate, l'utilisateur serait en droit d'exiger une qualité suffisante. Or, si l'on transpose les performances de ces outils aux flux de travail qui ont cours dans le secteur de la traduction professionnelle, les traductions livrées s'apparentent à ce que pourrait faire un stagiaire maladroit, dont le travail devrait être révisé et entièrement réédité par un traducteur senior. Le jugement d'incompétence serait la conséquence logique. Un jugement que je suis pour ma part amené à confirmer régulièrement dans ma pratique professionnelle, pas uniquement sur des textes de langue générale mais aussi sur des textes spécialisés.
+</p>
+<p>
+Paradoxalement, c'est sur ce genre de productions que travaillent également, depuis quelques années, nombre de traducteurs professionnels, en intégrant la post-édition à leurs processus.
 </p>
 <H2>Conclusion</H2>
 <p>En conclusion, comme nous le constatons dans notre pratique des langues, utiliser un outil comme l'IA pour traduire ce n'est pas une démarche anodine.
 </p>
-<p>Mais une utilisation non raisonnée est-elle judicieuse, lorsque ces outils persistent à “halluciner” et multiplient les bévues ? Les quelques exemples présentés ci-dessus imposent de douter de la pertinence de ces outils, d'autant plus que la densité des erreurs relevées, générées par l'IA dans des textes de langue générale relativement courts, s'avère objectivement excessive. Excessive, précisément parce que l'intensité de l'indispensable travail de post-édition équivaut, dans le scénario le plus courant, à réécrire massivement la traduction générée par l'IA.
+<p>Mais une utilisation non raisonnée est-elle judicieuse, lorsque ces outils persistent à “halluciner” et multiplient les bévues ? Les quelques exemples présentés ci-dessus imposent de douter de la pertinence de ces outils, d'autant plus que la densité des erreurs relevées, générées par l'IA, comme ici dans des textes de langue générale relativement courts, s'avère objectivement excessive. Excessive, précisément parce que l'intensité de l'indispensable travail de post-édition équivaut, dans le scénario le plus courant, à réécrire massivement la traduction générée par l'IA.
 </p>
 <p>A cette appréciation s'ajoute, comme trop souvent, le constat d'une rédaction de piètre qualité, en dépit de la fluidité apparente des énoncés générés.
 </p>
@@ -398,7 +403,7 @@ Par conséquent, si l'on veut bien répondre à la question "A qui profite le cr
 </p>
 <p>Quant aux perdants, qui se profilent dès à présent, ce sont les usagers de la langue (qu'il s'agisse du grand public ou bien des professionnels), dans la mesure où l'impact de cette évolution technologique porte sur les moyens de communication des usagers (la langue) et les contenus véhiculés par les discours qu'ils échangent.
 </p>
-<p>En effet, les failles de l'IA, inhérentes à l'approche neuronale des modèles de langue sur laquelle reposent les moteurs de traduction actuels, dénaturent le modèle humain que cette technique prétend reproduire et égaler. Par le volume de leurs productions, les modèles de langue basés sur l'IA contribuent au final à la diffusion d'un "junk language" ([17]), une langue malmenée et brutalisée, agglomérant un mélange hétérogène de discours trop souvent médiocres, tant sur le plan de la forme que des contenus.
+<p>En effet, les failles de l'IA, inhérentes à l'approche neuronale des modèles de langue sur laquelle reposent les modèles de traduction actuels, dénaturent le modèle humain que cette technique prétend reproduire et égaler. Par le volume de leurs productions, les modèles de langue basés sur l'IA contribuent au final à la diffusion d'un "junk language" ([17]), une langue malmenée et brutalisée, agglomérant un mélange hétérogène de discours trop souvent médiocres, tant sur le plan de la forme que des contenus.
 </p>
 <p>Partant de ce constat, nous rejoignons les conclusions d'une étude publiée fin 2025 ([18]) :
 <p><i>
