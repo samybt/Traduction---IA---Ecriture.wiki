@@ -53,7 +53,7 @@ Français</td>
 
 <tr>
 <td>
-***</td>
+Astronauci, 1956</td>
 <td>
 Astronauti, Státní nakladatelství dětské knihy, 1956</td>
 <td>
@@ -68,7 +68,8 @@ Feu Vénus, Hachette / Gallimard, 1962
 
 <tr>
 <td>
-***</td>
+Do dyspozycji Komisji Tlumaczy byl najwiekszi podwczas na swiecie Mozg Elektronowy, potezna maszyna, zakmujaca cztery kondygnacje Instytutu Matematycznego w <u>Leningradzie</u>.
+</td>
 <td>
 Komise překladatelů měla k disposici tehdy největší na světě existující elektronový mozek, gigantický stroj,
 umístěný na čtyřech patrech Matematického ústavu v <u>Leningradě</u>.</td>
@@ -87,7 +88,8 @@ Le plus grand cerveau électronique de l'époque, une puissante machine qui occu
 
 <tr>
 <td>
-***</td>
+W takich chwilach automatyczne przekazniki wlaczlay kable podziemme. laczace Glowny Mozg z innymi, ktore rowniez znaidowaly sie w obrebie <u>Leningradu</u>. Najczesciej przychodzil z pomoca Mozg Elektronowy Instytutu Aerodynamiki Teoretycznej.
+</td>
 <td>
 V těchto chvílích zapojovala automatická relé podzemní kabely, spojující hlavní mozek s ostatními, které pracovaly rovněž v obvodu <u>Leningradu</u>. Nejčastěji vypomáhal elektronový mozek Ústavu pro theoretickou aerodynamiku.</td>
 <td>
@@ -427,7 +429,7 @@ GenAI and LLMs in particular offer powerful tools but not catch-all solutions. T
 <p>
 [4] L’Histoire. (s. d.). Plaidoyer pour la retraduction. https://www.lhistoire.fr/carte-blanche/plaidoyer-pour-la-retraduction
 <p>
-[5] Wikipedia. (s. d.). Astronauci (powieść). Dans Wikipedia. https://pl.wikipedia.org/wiki/Astronauci_(powie%C5%9B%C4%87)
+[5] Lem S. (1953). Astronauci, powieść fantastyczno-naukowa. Czytelnik
 <p>
 [6] DEFA-Stiftung. (s. d.). Der schweigende Stern. https://www.defa-stiftung.de/filme/filme-suchen/der-schweigende-stern/
 <p>
