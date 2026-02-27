@@ -234,7 +234,7 @@ Le Théâtre Sarah Bernhardt de Paris a accueilli avec enthousiasme l'ensemble d
 </table>
 
 <p>
-Autre erreur notable de l'IA : la traduction malvenue du titre de la pièce par "cercle de crayon" (ou "cercle de crayons"), alors qu'en réalité ce titre fait référence à un passage central de la pièce, dans lequel un cercle doit être tracé à la craie sur le sol. L'instruction scénique du dramaturge est donnée au policier Schauwa (dénommé Chauva dans le texte français) par le personnage d'Azdak, écrivain public du village, et désigné juge de circonstance :
+Autre erreur notable de l'IA : la traduction malvenue du titre de la pièce par "cercle de crayon" (ou "cercle de crayons"), alors qu'en réalité ce titre fait référence à un passage central de la pièce, dans lequel un cercle doit être tracé à la craie sur le sol. L'instruction scénique du dramaturge est donnée au policier Schauwa (dénommé Chauva dans le texte français) par le personnage d'Azdak, écrivain de village, et désigné juge de circonstance :
 </p>
 
 <table>
@@ -245,7 +245,7 @@ Schauwa, nimm ein Stück Kreide. Zieh einen Kreis auf den Boden. Schauwa zieht e
 </td></tr>
 <tr><td>Français ([13])</td>
 <td><cite>
-Chauva, prends un morceau de craie. Trace un cercle sur le sol.
+Chauva, prends un morceau de craie. Trace un cercle sur le sol. (<i>Chauva trace avec la craie un cercle sur le sol).</i>)
 </cite>
 </td></tr>
 <tr>
