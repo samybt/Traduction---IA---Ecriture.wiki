@@ -13,7 +13,7 @@ L’allemand, en particulier, a eu, pendant longtemps, cette réputation d’êt
 </p>
 <p>Peut-on pour autant se reposer en toute confiance sur des outils récents comme l’intelligence artificielle (IA) loués à grand renfort de marketing lorsque l'on a besoin d'accéder à des contenus rédigés dans cette langue et que l'on décide, pour cela, de passer par la traduction ?
 </p>
-<p>Pour en juger, examinons de quoi est capable “TranslateGemma” ([1]), le tout récent outil de traduction de Google, présenté en janvier 2026, et qui promet de rivaliser avec d'autres modèles de langue tels que ceux développés par OpenAI, dont nous examinerons également les productions, à partir de ses produits "ChatGPT Translate" et "HIX Translate", ou encore ceux de "Bing Translator" ou de "Deepl". Les exemples sur lesquels nous testerons ces modèles de langue seront axés autour de l'allemand et relèvent du registre de la langue générale. Ils seront empruntés à la presse, à la littérature et au cinéma sur la période débutant aux années 1950.
+<p>Pour en juger, examinons de quoi est capable “TranslateGemma” ([1]), le tout récent outil de traduction de Google, présenté en janvier 2026, et qui promet de rivaliser avec d'autres modèles de langue tels que ceux développés par OpenAI, dont nous examinerons également les productions, à partir de ses produits "ChatGPT Translate" et "HIX Translate", ou encore ceux de "Bing Translator" ou de "Deepl". Les exemples sur lesquels nous testerons ces modèles de langue seront axés autour de l'allemand et relèvent du registre de la langue générale. Ils seront empruntés à la presse, à la littérature et au cinéma sur la période débutant aux années 1950. Nous montrerons également les conséquences du recours à l'IA en traduction pour le traducteur professionnel.
 </p>
 <H2>A qui profite le crime ?<H2>
 <p>Les modèles de traduction (qui sont en réalité des modèles de langue spécialisés) basés sur l'IA génèrent des discours. Et, comme pour tout discours produisant du sens, ils sont jaugés à l'aune de leurs énoncés. Cette appréciation repose sur des critères qui balancent entre deux extrêmes : d'un côté le critère quantitatif. Ce premier critère, généralement mis en avant par ces modèles IA, est exprimé par la vitesse et le volume, ces grandeurs étant synthétisées dans le débit de texte produit, ou dans le nombre de langues couvertes. De l'autre côté, le critère qualitatif, exprimé, notamment, par la fidélité au texte source, mais aussi par l'adéquation au public destinataire du discours.
@@ -41,7 +41,8 @@ D'ailleurs, les relecteurs des maisons d'édition ne se privent pas, parfois, d'
 <table>
 <tr>
 <td>
-Tchèque</td>
+Polonais</td>
+<td>Tchèque</td>
 <td>
 Allemand</td>
 <td>
@@ -51,6 +52,8 @@ Français</td>
 </tr>
 
 <tr>
+<td>
+***</td>
 <td>
 Astronauti, Státní nakladatelství dětské knihy, 1956</td>
 <td>
@@ -64,6 +67,8 @@ Feu Vénus, Hachette / Gallimard, 1962
 </tr>
 
 <tr>
+<td>
+***</td>
 <td>
 Komise překladatelů měla k disposici tehdy největší na světě existující elektronový mozek, gigantický stroj,
 umístěný na čtyřech patrech Matematického ústavu v <u>Leningradě</u>.</td>
@@ -82,6 +87,8 @@ Le plus grand cerveau électronique de l'époque, une puissante machine qui occu
 
 <tr>
 <td>
+***</td>
+<td>
 V těchto chvílích zapojovala automatická relé podzemní kabely, spojující hlavní mozek s ostatními, které pracovaly rovněž v obvodu <u>Leningradu</u>. Nejčastěji vypomáhal elektronový mozek Ústavu pro theoretickou aerodynamiku.</td>
 <td>
 In solchen Fällen schalteten Sicherungen unterirdische Kabel ein, die das Zentralhirn mit anderen Elektronenhirnen im Gebiete <u>Leningrads</u> verbanden.</td>
@@ -92,7 +99,7 @@ In solchen Fällen schalteten Sicherungen unterirdische Kabel ein, die das Zentr
 Des transmetteurs automatiques branchèrent alors ses câbles souterrains à d’autres ordinateurs électroniques de <u>Leningrad</u>, comme par exemple au cerveau électrique de l’institut d’aérodynamique théorique</td>
 </tr>
 <tr>
-<td colspan="4">
+<td colspan="5">
 <b>Tableau 1 :</b> Retraductions de 2 passages de "Astronauci" de Stanislaw Lem.
 </td>
 </tr></table>
