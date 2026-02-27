@@ -68,7 +68,7 @@ Feu Vénus, Hachette / Gallimard, 1962
 
 <tr>
 <td>
-Do dyspozycji Komisji Tlumaczy byl najwiekszi podwczas na swiecie Mozg Elektronowy, potezna maszyna, zakmujaca cztery kondygnacje Instytutu Matematycznego w <u>Leningradzie</u>.
+Do dyspozycji Komisji Tłumaczy był największy podówczas na świecie Mózg Elektronowy, potężna maszyna, zakmująca cztery kondygnacje Instytutu Matematycznego w <u>Leningradzie</u>.
 </td>
 <td>
 Komise překladatelů měla k disposici tehdy největší na světě existující elektronový mozek, gigantický stroj,
@@ -88,7 +88,7 @@ Le plus grand cerveau électronique de l'époque, une puissante machine qui occu
 
 <tr>
 <td>
-W takich chwilach automatyczne przekazniki wlaczlay kable podziemme. laczace Glowny Mozg z innymi, ktore rowniez znaidowaly sie w obrebie <u>Leningradu</u>. Najczesciej przychodzil z pomoca Mozg Elektronowy Instytutu Aerodynamiki Teoretycznej.
+W takich chwilach automatyczne przekaźniki włączały kable podziemme. lączące Główny Mózg z innymi, które również znaidowały ię w obrębie <u>Leningradu</u>. Najczęściej przychodził z pomocą Mózg Elektronowy Instytutu Aerodynamiki Teoretycznej.
 </td>
 <td>
 V těchto chvílích zapojovala automatická relé podzemní kabely, spojující hlavní mozek s ostatními, které pracovaly rovněž v obvodu <u>Leningradu</u>. Nejčastěji vypomáhal elektronový mozek Ústavu pro theoretickou aerodynamiku.</td>
