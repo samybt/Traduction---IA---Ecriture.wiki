@@ -35,7 +35,7 @@ Dans cette dynamique techniciste, on assiste pourtant à une énième hécatombe
 </cite>
 
 <p>
-D'ailleurs, les relecteurs des maisons d'édition ne se privent pas, parfois, d'abuser de ce privilège, sur des critères variés : par exemple, en raison de considérations géopolitiques discutables, dans une pratique de laquelle émane un parfum suranné de guerre froide, comme ici, dans la dernière adaptation par l'éditeur allemand Suhrkamp (2013) de la nouvelle "Astronauci" ("Les astronautes") de Stanislaw Lem (1951, [5]), dans laquelle les circonstances (pays et villes) ont pu être modifiées par rapport à d'autres éditions, en allemand ou dans d'autres langues, sans égard pour l'auteur :
+D'ailleurs, les relecteurs des maisons d'édition ne se privent pas, parfois, d'abuser de ce privilège, sur des critères variés : par exemple, en raison de considérations géopolitiques discutables, dans une pratique de laquelle émane un parfum suranné de guerre froide, comme ici, dans la dernière adaptation par l'éditeur allemand Suhrkamp (2013) de la nouvelle "Astronauci" ("Les astronautes") de Stanislaw Lem (1951, [5]), dont les différentes traductions modifient des éléments factuels (pays, villes, architecture, notamment), sans égard pour l'auteur. C'est le cas de l'édition allemande de 2013, qui relocalise à Berlin et en Allemagne une installation initialement localisée à Léningrad. C'est également le cas de l'édition française, qui écrit "trois ailes de l'édifice" là où l'original avait écrit "cztery kondygnacje" ("quatre étages") ! Le "traducteur cleptomane" personnage de fiction imaginé par Dezsö Kosztolányi ([8]) a semble-t-il fait des émules et semble un précurseur des hallucinations de l'IA moderne.
 </p>
 
 <table>
@@ -68,21 +68,21 @@ Feu Vénus, Hachette / Gallimard, 1962
 
 <tr>
 <td>
-Do dyspozycji Komisji Tłumaczy był największy podówczas na świecie Mózg Elektronowy, potężna maszyna, zakmująca cztery kondygnacje Instytutu Matematycznego w <u>Leningradzie</u>.
+Do dyspozycji Komisji Tłumaczy był największy podówczas na świecie Mózg Elektronowy, potężna maszyna, zakmująca <u>cztery kondygnacje</u> Instytutu Matematycznego w <u>Leningradzie</u>.
 </td>
 <td>
 Komise překladatelů měla k disposici tehdy největší na světě existující elektronový mozek, gigantický stroj,
-umístěný na čtyřech patrech Matematického ústavu v <u>Leningradě</u>.</td>
+umístěný na <u>čtyřech patrech</u> Matematického ústavu v <u>Leningradě</u>.</td>
 <td>
 Der Übersetzungskommission stand das damals größte Elektronenhirn der Welt zur Verfügung, eine
-mächtige Maschine, die vier Stockwerke des Mathematischen Instituts in <u>Leningrad</u> einnahm.
+mächtige Maschine, die <u>vier Stockwerke</u> des Mathematischen Instituts in <u>Leningrad</u> einnahm.
 </td>
 <td>
 Der Übersetzungskommission stand das damals größte Elektronengehirn
-der Welt zur Verfügung, eine mächtige Maschine, die vier Stockwerke des
+der Welt zur Verfügung, eine mächtige Maschine, die <u>vier Stockwerke</u> des
 Mathematischen Instituts in <u>Berlin</u> einnahm.</td>
 <td>
-Le plus grand cerveau électronique de l'époque, une puissante machine qui occupait trois ailes de l'édifice de l'Institut des mathématiques de <u>Leningrad</u>, fut mis à la disposition de la commission de traduction.
+Le plus grand cerveau électronique de l'époque, une puissante machine qui occupait <u>trois ailes</u> de l'édifice de l'Institut des mathématiques de <u>Leningrad</u>, fut mis à la disposition de la commission de traduction.
 </td>
 </tr>
 
@@ -157,7 +157,7 @@ Voici comment cet énoncé est traité par quelques traducteurs à base d'IA. No
 </table>
 </p>
 <p>
-Dans cet énoncé simple, les IA utilisées donnent une traduction concordante. À l'exception de TranslateGemma, qui, à la manière du "traducteur cleptomane" imaginé par Dezsö Kosztolányi ([8]), réduit à un ordinateur unique la multiplicité de "cerveaux électroniques" à laquelle il est fait référence. Ce choix, qui s'affranchit de l'énoncé qu'il s'agissait de traduire, est surprenant lorsque l'on sait que, dans les années 50, plusieurs pays (aux USA, en Grande-Bretagne, en URSS, notamment) concevaient et construisaient des "cerveaux électroniques", ordinateurs de première génération, à tubes sous vide, qui connurent plusieurs versions successives.
+Dans cet énoncé simple, les IA utilisées donnent une traduction concordante. À l'exception de TranslateGemma, qui, à la manière du "traducteur cleptomane", réduit à un ordinateur unique la multiplicité de "cerveaux électroniques" à laquelle il est fait référence. Ce choix, qui s'affranchit de l'énoncé qu'il s'agissait de traduire, est surprenant lorsque l'on sait que, dans les années 50, plusieurs pays (aux USA, en Grande-Bretagne, en URSS, notamment) concevaient et construisaient des "cerveaux électroniques", ordinateurs de première génération, à tubes sous vide, qui connurent plusieurs versions successives.
 </p>
 <p>
 L'hypothèse selon laquelle l'IA aurait réalisé une recherche documentaire préalable consistant à consulter le texte de Stanislaw Lem, dans lequel il est effectivement question d'un cerveau électronique en particulier, le plus grand du monde ("das damals größte Elektronenhirn der Welt"), est en revanche très improbable. Quoi qu'il en soit, l'exigence de fidélité au texte source, à laquelle le traducteur humain a appris à se conformer, n'a plus avec le recours à l'IA le caractère impératif qui était le sien, en raison de la tendance remarquée de ces modèles de traduction à "halluciner".
