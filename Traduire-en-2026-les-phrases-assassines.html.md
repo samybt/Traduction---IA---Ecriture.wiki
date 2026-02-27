@@ -423,7 +423,7 @@ GenAI and LLMs in particular offer powerful tools but not catch-all solutions. T
 <p>
 [2] Zendehboudi, M. (2016). La mort du traducteur : Théorie anti-intentionnaliste de la traduction [Thèse de doctorat]. HAL. https://hal.science/hal-01413662/document
 <p>
-[3] Ladmiral, J.-R. (2011). Nous autres traductions, nous savons maintenant que nous sommes mortelles… In E. Monti & P. Schnyder (Éds.), Autour de la retraduction (pp. 29–47). Orizons.
+[3] Ladmiral, J.-R. (2011). Nous autres traductions, nous savons maintenant que nous sommes mortelles… Dans E. Monti & P. Schnyder (Éds.), Autour de la retraduction (pp. 29–47). Orizons.
 <p>
 [4] L’Histoire. (s. d.). Plaidoyer pour la retraduction. https://www.lhistoire.fr/carte-blanche/plaidoyer-pour-la-retraduction
 <p>
