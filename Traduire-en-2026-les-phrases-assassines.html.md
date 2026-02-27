@@ -11,7 +11,7 @@ L’allemand, en particulier, a eu, pendant longtemps, cette réputation d’êt
 </p>
 <p>On entend d’ailleurs parfois l’affirmation : “<em>Deutsche Sprache, schwere Sprache</em>” (Langue allemande, langue difficile) qui semble une évidence, faute d’argumentation.
 </p>
-<p>Peut-on pour autant se reposer en toute confiance sur des outils récents comme l’intelligence artificielle (IA) loués à grand renfort de marketing lorsque l'on a besoin d'accéder à des qqcontenus rédigés dans cette langue et que l'on décide, pour cela, de passer par la traduction ?
+<p>Peut-on pour autant se reposer en toute confiance sur des outils récents comme l’intelligence artificielle (IA) loués à grand renfort de marketing lorsque l'on a besoin d'accéder à des contenus rédigés dans cette langue et que l'on décide, pour cela, de passer par la traduction ?
 </p>
 <p>Pour en juger, examinons de quoi est capable “TranslateGemma” ([1]), le tout récent outil de traduction de Google, présenté en janvier 2026, et qui promet de rivaliser avec d'autres modèles de langue tels que ceux développés par OpenAI, dont nous examinerons également les productions, à partir de ses produits "ChatGPT Translate" et "HIX Translate", ou encore ceux de "Bing Translator" ou de "Deepl". Les exemples sur lesquels nous testerons ces modèles de langue seront axés autour de l'allemand et relèvent du registre de la langue générale. Ils seront empruntés à la presse, à la littérature et au cinéma sur la période débutant aux années 1950. Nous montrerons également les conséquences du recours à l'IA en traduction pour le traducteur professionnel.
 </p>
