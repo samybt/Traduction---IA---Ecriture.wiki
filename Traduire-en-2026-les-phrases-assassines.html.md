@@ -272,7 +272,14 @@ Cette indication scénique est mise en scène de manière conséquente, comme en
 En revanche, le traducteur humain a pour sa part tout intérêt à mobiliser son intelligence et, suprême difficulté pour une IA, à s'appuyer sur le bon sens le plus commun et également, en fonction du degré de spécialité du texte, sur son expertise. Est-il nécessaire, en outre, de rappeler l'utilité, voire le caractère indispensable du travail de recherche qu'implique l'intervention du traducteur ?
 </p>
 <p>
-<p>Les erreurs du modèle de traduction basé sur l'IA, que nous venons de relever, dans le cas de TranslateGemma, sont en réalité des échecs, compte tenu de l'objectif de précision que se donnent ces modèles. Ces erreurs sont en outre partagées avec d'autres IA, comme "ChatGPT Translate", qui génère ce texte :
+<p>Les erreurs du modèle de traduction basé sur l'IA, que nous venons de relever, dans le cas de TranslateGemma, sont en réalité des échecs, compte tenu de l'objectif de précision que se donne ce modèle ([1]) : 
+<p>
+<cite>
+This efficiency breakthrough allows for higher throughput and lower latency without sacrificing accuracy.
+</cite>
+
+<p>
+Ces erreurs sont en outre partagées avec d'autres IA, comme "ChatGPT Translate", qui génère ce texte :
 </p>
 
 <p>
@@ -421,11 +428,11 @@ GenAI and LLMs in particular offer powerful tools but not catch-all solutions. T
 </p>
 
 <H2>Références</H2>
-[1] Google. (s. d.). Introducing Gemma for developers. Google Blog. https://blog.google/innovation-and-ai/technology/developers-tools/translategemma/ 
+[1] Vilard, D. ; Blake K. (15/01/2026). TranslateGemma: A new suite of open translation models. https://blog.google/innovation-and-ai/technology/developers-tools/translategemma/
 <p>
 [2] Zendehboudi, M. (2016). La mort du traducteur : Théorie anti-intentionnaliste de la traduction [Thèse de doctorat]. HAL. https://hal.science/hal-01413662/document
 <p>
-[3] Ladmiral, J.-R. (2011). Nous autres traductions, nous savons maintenant que nous sommes mortelles… Dans E. Monti & P. Schnyder (Éds.), Autour de la retraduction (pp. 29–47). Orizons.
+[3] Ladmiral, J.-R. (2011). Nous autres traductions, nous savons maintenant que nous sommes mortelles… Dans Monti E. & Schnyder P. (Éds.), Autour de la retraduction (pp. 29–47). Orizons.
 <p>
 [4] L’Histoire. (s. d.). Plaidoyer pour la retraduction. https://www.lhistoire.fr/carte-blanche/plaidoyer-pour-la-retraduction
 <p>
