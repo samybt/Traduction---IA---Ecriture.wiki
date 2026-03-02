@@ -419,7 +419,7 @@ Paradoxalement, c'est sur ce genre de productions que travaillent également, de
 <p>À cette appréciation s'ajoute, comme trop souvent, le constat d'une rédaction de piètre qualité, lorsqu'elle échoue à respecter les exigences de précision et de correction linguistique, en dépit de la fluidité apparente des énoncés générés.
 </p>
 <p>
-Par conséquent, si l'on veut bien répondre à la question "A qui profite le crime ?", posée plus haut, en considérant les milliards d'investissements consentis en faveur de l'IA, les gagnants seront, à n'en pas douter, les quelques acteurs majeurs qui réussiront à imposer leur produit et à le monnayer.
+Par conséquent, si l'on veut bien répondre à la question "À qui profite le crime ?", posée plus haut, en considérant les milliards d'investissements consentis en faveur de l'IA, les gagnants seront, à n'en pas douter, les quelques acteurs majeurs qui réussiront à imposer leur produit et à le monnayer.
 </p>
 <p>Quant aux perdants, qui se profilent dès à présent, ce sont les usagers de la langue (qu'il s'agisse du grand public ou bien des professionnels), dans la mesure où l'impact de cette évolution technologique porte sur les moyens de communication des locuteurs (la langue) et les contenus véhiculés par les discours qu'ils échangent.
 </p>
