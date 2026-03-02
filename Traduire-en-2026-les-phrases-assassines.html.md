@@ -386,7 +386,7 @@ Voici, sous forme tabulaire, quelques-unes de ces erreurs diverses relevées et,
 </td>
 </table>
 <p>
-La visualisation  reproduite ci-après des différences entre la version IA et celle que peut réaliser un traducteur humain, documente l'intensité du travail de post-édition à réaliser sur ce court texte, après traduction par le modèle de langue TranslateGemma :
+La visualisation  reproduite ci-après des différences entre la version IA et celle que peut réaliser un traducteur humain documente l'intensité du travail de post-édition à réaliser sur ce court texte, après traduction par le modèle de langue TranslateGemma :
 
 <table><tr><td>
 <img width="1297" height="407" alt="‎Doc7_FR_TranslateGemma" src="https://github.com/user-attachments/assets/7f06908f-582c-4728-9bbb-c6856c964967" />
