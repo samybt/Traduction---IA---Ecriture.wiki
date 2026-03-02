@@ -199,7 +199,7 @@ Le Théâtre Sarah Bernhardt de Paris a accueilli avec enthousiasme l'ensemble d
 </tr>
 </table>
 
-<p>Pour un lecteur méconnaissant l'allemand, cette performance sera probablement jugée impressionnante. Ce jugement repose sur une apparence, qui relève de la fluidité des énoncés. Sur le plan des contenus et donc, des faits restitués, le constat est en revanche plus mitigé, en raison des imprécisions qui sont accumulées.
+<p>Pour un lecteur méconnaissant l'allemand, cette performance sera probablement jugée impressionnante. Ce jugement repose sur une apparence, qui relève de la fluidité des énoncés. Sur le plan des contenus et donc, des faits restitués, le constat est en revanche plus mitigé, en raison des imprécisions et erreurs de langue qui sont accumulées.
 </p>
 <p>En effet, forgeant dans le titre une phrase assassine et factuellement fausse, l'IA contredit contre toute évidence la réalité. De son côté, le "Théâtre des Nations", mieux informé, titrait, dans un compte-rendu sur la représentation théâtrale : "Paris applaudit Brecht". Illustration à l'appui, corroborant l'article contemporain, tiré du quotidien est-allemand "Neue Zeit" :
 
@@ -412,16 +412,16 @@ La visualisation  reproduite ci-après des différences entre la version IA et c
 Paradoxalement, c'est sur ce genre de productions que travaillent également, depuis quelques années, nombre de traducteurs professionnels, en intégrant la post-édition à leurs processus.
 </p>
 <H2>Conclusion</H2>
-<p>En conclusion, comme nous le constatons dans notre pratique des langues, utiliser un outil comme l'IA pour traduire ce n'est pas une démarche anodine.
+<p>En conclusion, comme nous le constatons dans notre pratique des langues et de la traduction professionnelle, utiliser un outil comme l'IA pour traduire ce n'est pas une démarche anodine.
 </p>
 <p>Mais une utilisation non raisonnée est-elle judicieuse, lorsque ces outils persistent à “halluciner” et multiplient les bévues ? Les quelques exemples présentés ci-dessus imposent de douter de la pertinence de ces outils, d'autant plus que la densité des erreurs relevées, générées par l'IA, comme ici dans des textes de langue générale relativement courts, s'avère objectivement excessive. Excessive, précisément parce que l'intensité de l'indispensable travail de post-édition équivaut, dans le scénario le plus courant, à réécrire massivement la traduction générée par l'IA.
 </p>
-<p>A cette appréciation s'ajoute, comme trop souvent, le constat d'une rédaction de piètre qualité, en dépit de la fluidité apparente des énoncés générés.
+<p>A cette appréciation s'ajoute, comme trop souvent, le constat d'une rédaction de piètre qualité, lorsqu'elle échoue à respecter les exigences de précision et de correction linguistique, en dépit de la fluidité apparente des énoncés générés.
 </p>
 <p>
 Par conséquent, si l'on veut bien répondre à la question "A qui profite le crime ?", posée plus haut, en considérant les milliards d'investissements consentis en faveur de l'IA, les gagnants seront, à n'en pas douter, les quelques acteurs majeurs qui réussiront à imposer leur produit et à le monnayer.
 </p>
-<p>Quant aux perdants, qui se profilent dès à présent, ce sont les usagers de la langue (qu'il s'agisse du grand public ou bien des professionnels), dans la mesure où l'impact de cette évolution technologique porte sur les moyens de communication des usagers (la langue) et les contenus véhiculés par les discours qu'ils échangent.
+<p>Quant aux perdants, qui se profilent dès à présent, ce sont les usagers de la langue (qu'il s'agisse du grand public ou bien des professionnels), dans la mesure où l'impact de cette évolution technologique porte sur les moyens de communication des locuteurs (la langue) et les contenus véhiculés par les discours qu'ils échangent.
 </p>
 <p>En effet, les failles de l'IA, inhérentes à l'approche neuronale des modèles de langue sur laquelle reposent les modèles de traduction actuels, dénaturent le modèle humain que cette technique prétend reproduire et égaler. Par le volume de leurs productions, les modèles de langue basés sur l'IA contribuent au final à la diffusion d'un "junk language" ([17]), une langue malmenée et brutalisée, agglomérant un mélange hétérogène de discours trop souvent médiocres, tant sur le plan de la forme que des contenus.
 </p>
