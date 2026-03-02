@@ -272,17 +272,17 @@ Cette indication scénique est mise en scène de manière conséquente, comme en
 En revanche, le traducteur humain a pour sa part tout intérêt à mobiliser son intelligence et, suprême difficulté pour une IA, à s'appuyer sur le bon sens le plus commun et également, en fonction du degré de spécialité du texte, sur son expertise. Est-il nécessaire, en outre, de rappeler l'utilité, voire le caractère indispensable du travail de recherche qu'implique l'intervention du traducteur ?
 </p>
 <p>
-Par ailleurs, si la recherche documentaire ou historique a un intérêt, celui-ci ne réside pas dans la controntation avec les faits.Ainsi, un récit de fiction issu de l'imagination de son auteur est tout aussi légitime qu'un article de presse rendant compte d'un événement réel. L'intérêt de cette recherche réside plutôt dans l'élucidation des énoncés, l'objectif de la traduction étant de restituer avec précision le texte à traduire, indépendamment du rapport que ce dernier entretient avec le réel.
+Par ailleurs, si la recherche documentaire ou historique a un intérêt, celui-ci ne réside pas dans la confrontation avec les faits. Ainsi, un récit de fiction issu de l'imagination de son auteur (comme la nouvelle de Stanislaw Lem ou leurs adaptations cinématographiques) est tout aussi légitime qu'un article de presse rendant compte d'un événement réel (le compte-rendu de la représentation théâtrale de la pièce de Brecht). L'intérêt de cette recherche réside plutôt dans l'élucidation des énoncés, l'objectif de la traduction étant de restituer avec précision le texte à traduire, indépendamment du rapport que ce dernier entretient avec le réel.
 </p>
 <p>
-<p>En regard de cet enjeu, les erreurs du modèle de traduction basé sur l'IA, que nous venons de relever, dans le cas de TranslateGemma, sont en réalité des échecs, compte tenu de l'objectif de précision que se donne ce modèle ([1]), à l'image du traducteur humain : 
+<p>En regard de ce double enjeu de précision et de correction linguistique, les erreurs du modèle de traduction basé sur l'IA, que nous venons de relever, dans le cas de TranslateGemma, sont en réalité des échecs, compte tenu des objectifs - et en particulier celui de précision - que se donne ce modèle ([1]), à l'image du traducteur humain : 
 <p>
 <cite>
 This efficiency breakthrough allows for higher throughput and lower latency without sacrificing accuracy.
 </cite>
 
 <p>
-Ces erreurs sont en outre partagées avec d'autres IA, comme "ChatGPT Translate", qui génère ce texte :
+Ces erreurs diverses sont en outre partagées avec d'autres IA, comme "ChatGPT Translate", qui génère ce texte :
 </p>
 
 <p>
@@ -306,7 +306,7 @@ Au théâtre Sarah Bernhardt à Paris, l'Ensemble Berlinois a été chaleureusem
  
  
 <p>
-Voici, sous forme tabulaire, quelques-unes de ces erreurs relevées et, dans la dernière colonne, des corrections en vue de la version post-éditée :
+Voici, sous forme tabulaire, quelques-unes de ces erreurs diverses relevées et, dans la dernière colonne, des corrections en vue de la version post-éditée :
 </p>
 <table border="1">
 <tr>
@@ -385,7 +385,7 @@ Voici, sous forme tabulaire, quelques-unes de ces erreurs relevées et, dans la 
 </td>
 </table>
 <p>
-La visualisation des différences, reproduite ci-après, documente l'intensité du travail de post-édition à réaliser sur ce court texte, après traduction par le modèle de langue TranslateGemma :
+La visualisation  reproduite ci-après des différences entre la version IA et celle que peut réaliser un traducteur humain, documente l'intensité du travail de post-édition à réaliser sur ce court texte, après traduction par le modèle de langue TranslateGemma :
 
 <table><tr><td>
 <img width="1297" height="407" alt="‎Doc7_FR_TranslateGemma" src="https://github.com/user-attachments/assets/7f06908f-582c-4728-9bbb-c6856c964967" />
