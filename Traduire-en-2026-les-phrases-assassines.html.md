@@ -272,7 +272,10 @@ Cette indication scénique est mise en scène de manière conséquente, comme en
 En revanche, le traducteur humain a pour sa part tout intérêt à mobiliser son intelligence et, suprême difficulté pour une IA, à s'appuyer sur le bon sens le plus commun et également, en fonction du degré de spécialité du texte, sur son expertise. Est-il nécessaire, en outre, de rappeler l'utilité, voire le caractère indispensable du travail de recherche qu'implique l'intervention du traducteur ?
 </p>
 <p>
-<p>Les erreurs du modèle de traduction basé sur l'IA, que nous venons de relever, dans le cas de TranslateGemma, sont en réalité des échecs, compte tenu de l'objectif de précision que se donne ce modèle ([1]) : 
+Par ailleurs, si la recherche documentaire ou historique a un intérêt, celui-ci ne réside pas dans la controntation avec les faits.Ainsi, un récit de fiction issu de l'imagination de son auteur est tout aussi légitime qu'un article de presse rendant compte d'un événement réel. L'intérêt de cette recherche réside plutôt dans l'éclucidation des énoncés, l'objectif de la traduction étant de restituer avec précision le texte à traduire.
+</p>
+<p>
+<p>En regard de cet enjeu, ls erreurs du modèle de traduction basé sur l'IA, que nous venons de relever, dans le cas de TranslateGemma, sont en réalité des échecs, compte tenu de l'objectif de précision que se donne ce modèle ([1]), à l'image du traducteur humain : 
 <p>
 <cite>
 This efficiency breakthrough allows for higher throughput and lower latency without sacrificing accuracy.
