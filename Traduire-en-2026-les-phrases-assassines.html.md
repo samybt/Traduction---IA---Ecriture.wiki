@@ -15,7 +15,7 @@ L’allemand, en particulier, a eu, pendant longtemps, cette réputation d’êt
 </p>
 <p>Pour en juger, examinons de quoi est capable “TranslateGemma” ([1a]), le tout récent outil de traduction de Google, présenté en janvier 2026, et qui promet de rivaliser avec d'autres modèles de langue tels que ceux développés par OpenAI, dont nous examinerons également les productions, à partir de ses produits "ChatGPT Translate" et "HIX Translate", ou encore ceux de "Bing Translator" ou de "Deepl". Les exemples sur lesquels nous testerons ces modèles de langue seront axés autour de l'allemand et relèvent du registre de la langue générale. Ils seront empruntés à la presse, à la littérature et au cinéma sur la période débutant aux années 1950. Nous montrerons également les conséquences du recours à l'IA en traduction pour le traducteur professionnel.
 </p>
-<H2>À qui profite le crime ?<H2>
+<H2>À qui profite le crime ?</H2>
 <p>Les modèles de traduction (qui sont en réalité des modèles de langue spécialisés) basés sur l'IA génèrent des discours. Et, comme pour tout discours produisant du sens, ils sont jaugés à l'aune de leurs énoncés. Cette appréciation repose sur des critères qui balancent entre deux extrêmes : d'un côté le critère quantitatif. Ce premier critère, généralement mis en avant par ces modèles IA, est exprimé par la vitesse et le volume, ces grandeurs étant synthétisées dans le débit de texte produit, ou dans le nombre de langues couvertes. Exemple : l'annonce par Deepl de la capacité de traduire la totalité du Web en 18 h ([1b) ! 
 </p>
 <p><cite>
