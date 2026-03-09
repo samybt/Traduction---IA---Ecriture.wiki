@@ -13,10 +13,18 @@ L’allemand, en particulier, a eu, pendant longtemps, cette réputation d’êt
 </p>
 <p>Peut-on pour autant se reposer en toute confiance sur des outils récents comme l’intelligence artificielle (IA) loués à grand renfort de marketing lorsque l'on a besoin d'accéder à des contenus rédigés dans cette langue et que l'on décide pour cela de passer par la traduction et, pourquoi pas, sans passer par un traducteur humain ?
 </p>
-<p>Pour en juger, examinons de quoi est capable “TranslateGemma” ([1]), le tout récent outil de traduction de Google, présenté en janvier 2026, et qui promet de rivaliser avec d'autres modèles de langue tels que ceux développés par OpenAI, dont nous examinerons également les productions, à partir de ses produits "ChatGPT Translate" et "HIX Translate", ou encore ceux de "Bing Translator" ou de "Deepl". Les exemples sur lesquels nous testerons ces modèles de langue seront axés autour de l'allemand et relèvent du registre de la langue générale. Ils seront empruntés à la presse, à la littérature et au cinéma sur la période débutant aux années 1950. Nous montrerons également les conséquences du recours à l'IA en traduction pour le traducteur professionnel.
+<p>Pour en juger, examinons de quoi est capable “TranslateGemma” ([1a]), le tout récent outil de traduction de Google, présenté en janvier 2026, et qui promet de rivaliser avec d'autres modèles de langue tels que ceux développés par OpenAI, dont nous examinerons également les productions, à partir de ses produits "ChatGPT Translate" et "HIX Translate", ou encore ceux de "Bing Translator" ou de "Deepl". Les exemples sur lesquels nous testerons ces modèles de langue seront axés autour de l'allemand et relèvent du registre de la langue générale. Ils seront empruntés à la presse, à la littérature et au cinéma sur la période débutant aux années 1950. Nous montrerons également les conséquences du recours à l'IA en traduction pour le traducteur professionnel.
 </p>
 <H2>À qui profite le crime ?<H2>
-<p>Les modèles de traduction (qui sont en réalité des modèles de langue spécialisés) basés sur l'IA génèrent des discours. Et, comme pour tout discours produisant du sens, ils sont jaugés à l'aune de leurs énoncés. Cette appréciation repose sur des critères qui balancent entre deux extrêmes : d'un côté le critère quantitatif. Ce premier critère, généralement mis en avant par ces modèles IA, est exprimé par la vitesse et le volume, ces grandeurs étant synthétisées dans le débit de texte produit, ou dans le nombre de langues couvertes. De l'autre côté, le critère qualitatif, exprimé, notamment, par la correction linguistique du texte cible, par la précision comprise, dans une optique constractive, comme la fidélité au texte source, mais aussi par l'adéquation au public destinataire du discours.
+<p>Les modèles de traduction (qui sont en réalité des modèles de langue spécialisés) basés sur l'IA génèrent des discours. Et, comme pour tout discours produisant du sens, ils sont jaugés à l'aune de leurs énoncés. Cette appréciation repose sur des critères qui balancent entre deux extrêmes : d'un côté le critère quantitatif. Ce premier critère, généralement mis en avant par ces modèles IA, est exprimé par la vitesse et le volume, ces grandeurs étant synthétisées dans le débit de texte produit, ou dans le nombre de langues couvertes. Exemple : l'annonce par Deepl de la capacité de traduire la totalité du Web en 18 h ([1b) ! 
+</p>
+<p><cite>
+La plateforme d’IA linguistique de DeepL peut désormais traduire l’intégralité du web dans une autre langue en seulement 18,5 jours, contre 194 jours auparavant
+</cite>
+</p>
+
+<p>
+De l'autre côté, le critère qualitatif, exprimé, notamment, par la correction linguistique du texte cible, par la précision comprise, dans une optique constractive, comme la fidélité au texte source, mais aussi par l'adéquation au public destinataire du discours.
 </p>
 <p>Dans l'état actuel de l'art, les deux extrêmes semblent difficilement conciliables : le traducteur humain est jugé dépassé par l'exigence quantitative (toujours plus de langues à maîtriser, à des volumes toujours plus considérables), imposée en particulier par la globalisation des échanges. Face à cette exigence, l'utopie du traducteur universel, machine omnisciente imaginée par la science-fiction, semble en passe de se réaliser, si l'on en croît les annonces de systèmes de traduction basées sur l'IA.
 </p>
@@ -431,11 +439,13 @@ GenAI and LLMs in particular offer powerful tools but not catch-all solutions. T
 </p>
 
 <H2>Références</H2>
-[1] Vilard, D. ; Blake K. (15/01/2026). TranslateGemma: A new suite of open translation models. https://blog.google/innovation-and-ai/technology/developers-tools/translategemma/
+[1a] Vilard, D. ; Blake K. (15/01/2026). TranslateGemma: A new suite of open translation models. https://blog.google/innovation-and-ai/technology/developers-tools/translategemma/
+<p>
+[1b] Deepl (11/06/2025) La société DeepL est la première en Europe à se doter de l’infrastructure NVIDIA DGX SuperPOD avec les systèmes DGX GB200, une avancée majeure dans le domaine de l’IA linguistique générative et de l’expérience utilisateur. https://www.deepl.com/fr/press-release/deepl-first-to-deploy-nvidia-dgx-superpod-with-dgx-gb200-systems-in-europe-advancing-language-ai-with-powerful-generative-features-and-enhanced-user-experience
 <p>
 [2] Zendehboudi, M. (2016). La mort du traducteur : Théorie anti-intentionnaliste de la traduction [Thèse de doctorat]. HAL. https://hal.science/hal-01413662/document
 <p>
-[3] Ladmiral, J.-R. (2011). Nous autres traductions, nous savons maintenant que nous sommes mortelles… Dans Monti E. & Schnyder P. (Éds.), Autour de la retraduction (pp. 29–47). Orizons.
+[3] Ladmiral, J.-R. (2011). Nous autres traductions, nous savons maintenant que nous sommes mortelles... Dans Monti E. & Schnyder P. (Éds.), Autour de la retraduction (pp. 29–47). Orizons.
 <p>
 [4] L’Histoire. (s. d.). Plaidoyer pour la retraduction. https://www.lhistoire.fr/carte-blanche/plaidoyer-pour-la-retraduction
 <p>
