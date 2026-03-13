@@ -475,8 +475,6 @@ GenAI and LLMs in particular offer powerful tools but not catch-all solutions. T
 [17] Cafe Americain Magazine. (2004, 4 mai). Junk language – Our everyday life is swamped with linguistic trash. https://cafeamericainmag.com/junk-language/
 <p>
 [18] Peeters, K., Daems, J., Plieseis, C., Rivas Ginel, M. I., Şahin, M., et al. (2025). AI for translation and interpreting: A roadmap for users and policy makers. European Language Council. https://doi.org/10.5281/zenodo.17531283
-<p>
-[19] Rogl R., Schlager D., Risku H. (éditeurs) (2025). Field research on translation and interpreting. John Benjamins Publishing Company.
 
 </section>
 <HR>
