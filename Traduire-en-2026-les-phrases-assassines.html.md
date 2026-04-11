@@ -13,10 +13,10 @@ L’allemand, en particulier, a eu, pendant longtemps, cette réputation d’êt
 </p>
 <p>Peut-on pour autant se reposer en toute confiance sur des outils récents comme l’intelligence artificielle (IA) loués à grand renfort de marketing lorsque l'on a besoin d'accéder à des contenus rédigés dans cette langue et que l'on décide pour cela de passer par la traduction et, pourquoi pas, sans passer par un traducteur humain ?
 </p>
-<p>Pour en juger, examinons de quoi est capable “TranslateGemma” ([1a]), le tout récent outil de traduction de Google, présenté en janvier 2026, et qui promet de rivaliser avec d'autres modèles de langue tels que ceux développés par OpenAI, dont nous examinerons également les productions, à partir de ses produits "ChatGPT Translate" et "HIX Translate", ou encore ceux de "Bing Translator" ou de "Deepl". Les exemples sur lesquels nous testerons ces modèles de langue seront axés autour de l'allemand et relèvent du registre de la langue générale. Ils seront empruntés à la presse, à la littérature et au cinéma sur la période débutant aux années 1950. Nous montrerons également les conséquences du recours à l'IA en traduction pour le traducteur professionnel.
+<p>Pour en juger, examinons de quoi est capable “TranslateGemma” (Vilard, 2026), le tout récent outil de traduction de Google, présenté en janvier 2026, et qui promet de rivaliser avec d'autres modèles de langue tels que ceux développés par OpenAI, dont nous examinerons également les productions, à partir de ses produits "ChatGPT Translate" et "HIX Translate", ou encore ceux de "Bing Translator" ou de "Deepl". Les exemples sur lesquels nous testerons ces modèles de langue seront axés autour de l'allemand et relèvent du registre de la langue générale. Ils seront empruntés à la presse, à la littérature et au cinéma sur la période débutant aux années 1950. Nous montrerons également les conséquences du recours à l'IA en traduction pour le traducteur professionnel.
 </p>
 <H2>À qui profite le crime ?</H2>
-<p>Les modèles de traduction (qui sont en réalité des modèles de langue spécialisés) basés sur l'IA génèrent des discours. Et, comme pour tout discours produisant du sens, ils sont jaugés à l'aune de leurs énoncés. Cette appréciation repose sur des critères qui balancent entre deux extrêmes : d'un côté le critère quantitatif. Ce premier critère, généralement mis en avant par ces modèles IA, est exprimé par la vitesse et le volume, ces grandeurs étant synthétisées dans le débit de texte produit, ou dans le nombre de langues couvertes. Exemple : l'annonce par Deepl de la capacité de traduire la totalité du Web en 18 h ([1b) ! 
+<p>Les modèles de traduction (qui sont en réalité des modèles de langue spécialisés) basés sur l'IA génèrent des discours. Et, comme pour tout discours produisant du sens, ils sont jaugés à l'aune de leurs énoncés. Cette appréciation repose sur des critères qui balancent entre deux extrêmes : d'un côté le critère quantitatif. Ce premier critère, généralement mis en avant par ces modèles IA, est exprimé par la vitesse et le volume, ces grandeurs étant synthétisées dans le débit de texte produit, ou dans le nombre de langues couvertes. Exemple : l'annonce par Deepl de la capacité de traduire la totalité du Web en 18 heures (Deepl, 2025) ! 
 </p>
 <p><cite>
 La plateforme d’IA linguistique de DeepL peut désormais traduire l’intégralité du web dans une autre langue en seulement 18,5 jours, contre 194 jours auparavant
@@ -29,11 +29,11 @@ De l'autre côté, le critère qualitatif, exprimé, notamment, par la correctio
 <p>Dans l'état actuel de l'art, les deux extrêmes semblent difficilement conciliables : le traducteur humain est jugé dépassé par l'exigence quantitative (toujours plus de langues à maîtriser, à des volumes toujours plus considérables), imposée en particulier par la globalisation des échanges. Face à cette exigence, l'utopie du traducteur universel, machine omnisciente imaginée par la science-fiction, semble en passe de se réaliser, si l'on en croît les annonces de systèmes de traduction basées sur l'IA.
 </p>
 <p>
-Dans cette dynamique techniciste, on assiste pourtant à une énième hécatombe. Après la "mort du traducteur", évoquée par Mehran Zendehboudi ([2]), celle des traductions, qui, comme les civilisations, sont reconnues mortelles ([3]), nous assistons avec l'IA à l'effacement du réel, dont les textes ont pourtant vocation à rendre compte.
+Dans cette dynamique techniciste, on assiste pourtant à une énième hécatombe. Après la "mort du traducteur", évoquée par Mehran Zendehboudi (2016), celle des traductions, qui, comme les civilisations, sont reconnues comme étant mortelles (Ladmiral, 2011), nous assistons avec l'IA à l'effacement du réel, dont les textes ont pourtant vocation à rendre compte.
 </p>
 
 <H2>Des traductions mortelles</H2>
-<p>Paraphrasant Paul Valéry, le traductologue Jean-René Ladmiral avance que les traductions, comme les civilisations, sont mortelles. De ce fait, il apparaît nécessaire de retraduire les textes qui ont pu l'être précédemment, lorsqu'une traduction antérieure est jugée insatisfaisante. Il s'agit de tenir compte des évolutions qui traversent les sociétés et, plus spécifiquement, de les adapter aux attentes - parfois supposées - des destinataires de ces traductions. Une position reconnue dans le genre littéraire ([4]) : 
+<p>Paraphrasant Paul Valéry, le traductologue Jean-René Ladmiral avance que les traductions, comme les civilisations, sont mortelles. De ce fait, il apparaît nécessaire de retraduire les textes qui ont pu l'être précédemment, lorsqu'une traduction antérieure est jugée insatisfaisante. Il s'agit de tenir compte des évolutions qui traversent les sociétés et, plus spécifiquement, de les adapter aux attentes - parfois supposées - des destinataires de ces traductions. Une position reconnue dans le genre littéraire (L'histoire, s.d.) : 
 </p>
 
 <table align="center"><tr><td>
@@ -43,7 +43,7 @@ Dans cette dynamique techniciste, on assiste pourtant à une énième hécatombe
 </cite>
 
 <p>
-D'ailleurs, les relecteurs des maisons d'édition ne se privent pas, parfois, d'abuser de ce privilège, sur des critères variés : par exemple, en raison de considérations géopolitiques discutables, dans une pratique de laquelle émane un parfum suranné de guerre froide, comme ici, dans les différentes traductions et retraductions de la nouvelle "Astronauci" ("Les astronautes") de Stanislaw Lem (1951, [5]), dans lesquelles sont modifiés des éléments factuels (pays, villes, architecture, notamment), sans égard pour l'auteur. C'est en effet le cas de l'édition allemande de 2013, qui relocalise à Berlin et en Allemagne une installation initialement localisée à Leningrad. C'est également le cas de l'édition française, qui écrit "trois ailes de l'édifice" là où l'auteur avait écrit "cztery kondygnacje" ("quatre étages"). Le "traducteur cleptomane", personnage de fiction imaginé par Dezsö Kosztolányi ([8]), aurait-il fait des émules ? Il semble en tout cas préfigurer les hallucinations de l'IA moderne.
+D'ailleurs, les relecteurs des maisons d'édition ne se privent pas, parfois, d'abuser de ce privilège, sur des critères variés : par exemple, en raison de considérations géopolitiques discutables, dans une pratique de laquelle émane un parfum suranné de guerre froide, comme ici, dans les différentes traductions et retraductions de la nouvelle "Astronauci" ("Les astronautes") de Stanislaw Lem (1953), dans lesquelles sont modifiés des éléments factuels (pays, villes, architecture, notamment), sans égard pour l'auteur. C'est en effet le cas de l'édition allemande de 2013, qui relocalise à Berlin et en Allemagne une installation initialement localisée à Leningrad. C'est également le cas de l'édition française, qui écrit "trois ailes de l'édifice" là où l'auteur avait écrit "cztery kondygnacje" ("quatre étages"). Le "traducteur cleptomane", personnage de fiction imaginé par Dezsö Kosztolányi (article Wikipedia, s.d.), aurait-il fait des émules ? Il semble en tout cas préfigurer les hallucinations de l'IA moderne.
 </p>
 
 <table>
@@ -118,7 +118,7 @@ Des transmetteurs automatiques branchèrent alors ses câbles souterrains à d�
 Le genre littéraire n'est pas, de loin, le seul qui fasse l'objet de retraductions, réalisées sur différents critères et dont la nécessité peut être discutée.
 </p>
 <p>
-Ainsi, dans le film "Der schweigende Stern" / "l'Étoile du silence" (Kurt Maeztig, Filmstudio Wroclaw, groupe "Iluzjon" / DEFA-Studio für Spielfilme, 1959, [6]), inspiré de la nouvelle de Stanislaw Lem. On observe, en fonction des publics visés, dans les adaptations successives - et notamment dans "First spaceship on Venus", la première adaptation diffusée aux Etats-Unis - des changements de nationalité ou de nom des protagonistes ([7]) ainsi que des coupures, participant à l'effacement de circonstances (les références à la catastrophe nucléaire d'Hiroshima) :
+Ainsi, dans le film "Der schweigende Stern" / "l'Étoile du silence" (Kurt Maeztig, Filmstudio Wroclaw, groupe "Iluzjon" / DEFA-Studio für Spielfilme, 1959), inspiré de la nouvelle de Stanislaw Lem. On observe, en fonction des publics visés, dans les adaptations successives - et notamment dans "First spaceship on Venus", la première adaptation diffusée aux Etats-Unis - des changements de nationalité ou de nom des protagonistes (Arte, 2014) ainsi que des coupures, participant à l'effacement de circonstances (les références à la catastrophe nucléaire d'Hiroshima) :
 </p>
 <p>
 <cite>
@@ -139,7 +139,7 @@ Partant du constat de la réalité que représente la pratique de la retraductio
 <tr><td>
 <b>Figure 1 :</b> Transcription et capture d'écran du film "Der schweigende Stern", de Kurt Maetzig, 1959
 </td></tr></table>
-Voici comment cet énoncé est traité par quelques traducteurs à base d'IA. Nous leur opposerons dans la dernière colonne du tableau ci-après une "contre-traduction" humaine - en référence à la "traduction-contre" évoquée par Ladmiral ([3]) - réalisée selon les modalités de la post-édition, variante moderne de la retraduction à l'ère de l'IA :</p>
+Voici comment cet énoncé est traité par quelques traducteurs à base d'IA. Nous leur opposerons dans la dernière colonne du tableau ci-après une "contre-traduction" humaine - en référence à la "traduction-contre" évoquée par Ladmiral (2011) - réalisée selon les modalités de la post-édition, variante moderne de la retraduction à l'ère de l'IA :</p>
 <p>
 <table border="1">
 <tr>
@@ -177,14 +177,14 @@ Par ailleurs, toutes les IA testées ont traduit littéralement (faut-il dire "s
 Ainsi, dans ces exemples particuliers, ces traductions brutes générées par les IA devront à leur tour être "retraduites" afin de corriger les défauts constatés. Plus généralement, si l'on veut les débarrasser de l'impression d'étrangeté qu'elles donnent et écarter toute suspicion d'imprécision, il faudra bien se faire une règle d'appliquer la recommandation découlant de l'analyse de Ladmiral, selon laquelle les traductions, potentiellement dépassables, doivent être rééditées. 
 </p>
 <p>
-Pour les traducteurs humains, nous entrons donc dans l'ère de la "post-édition", variante non assumée de la retraduction. Une pratique qui, de marginale ("tous les 20 ans", pour remettre des traductions au goût du jour, d'après Ladmiral), devient désormais courante, au point de figurer sur les mandats des donneurs d'ordre comme une prestation facturable. Elle doit même devenir systématique, conformément à la pratique désormais consacrée des professionnels de la traduction. Le traducteur humain voit alors son métier profondément transformé, car inspiré de la mystification du fameux "Turc mécanique", du baron Johann Wolfgang von Kempelen, dissimulant dans un compartiment secret un joueur humain manipulant les pièces de l'échiquier. Le traducteur moderne connaît ainsi un double effacement : celui, évoqué par Mehran Zendehboudi ([2]), qui est inhérent à sa profession, et celui, plus récent, d'obscur préposé à la post-édition.
+Pour les traducteurs humains, nous entrons donc dans l'ère de la "post-édition", variante non assumée de la retraduction. Une pratique qui, de marginale ("tous les 20 ans", pour remettre des traductions au goût du jour, d'après Ladmiral), devient désormais courante, au point de figurer sur les mandats des donneurs d'ordre comme une prestation facturable. Elle doit même devenir systématique, conformément à la pratique désormais consacrée des professionnels de la traduction. Le traducteur humain voit alors son métier profondément transformé, car inspiré de la mystification du fameux "Turc mécanique", du baron Johann Wolfgang von Kempelen, dissimulant dans un compartiment secret un joueur humain manipulant les pièces de l'échiquier. Le traducteur moderne connaît ainsi un double effacement : celui, évoqué par Mehran Zendehboudi (2016), qui est inhérent à sa profession, et celui, plus récent, d'obscur préposé à la post-édition.
 </p>
 
 <H2>L'effacement du réel</H2>
 <p>
 L'introduction de l'IA dans la traduction professionnelle induit d'autres changements. Prisonnière d'une propension au délire analogue à la démarche évoquée précédemment du "traducteur cleptomane", l'IA ajoute à l'occasion aux faits de "vol" celui du "crime". Tout virtuels qu'ils soient, ces méfaits n'en travestissent pas moins le réel, dans une démarche lourde de conséquences, comme nous allons l'illustrer brièvement.</p>
 
-<p>Prenons pour cela un article de la presse allemande (Neue Zeit, 23/06/1955), relatant la tournée à Paris du Berliner Ensemble, la compagnie théâtrale fondée par le dramaturge allemand Bertolt Brecht ([9]), lors de la représentation de sa pièce “Le cercle de craie caucasien”, programmée par le Théâtre des nations à l'occasion du Festival International d'Art Dramatique ([10]).
+<p>Prenons pour cela un article de la presse allemande (Neue Zeit, 23/06/1955), relatant la tournée à Paris du Berliner Ensemble, la compagnie théâtrale fondée par le dramaturge allemand Bertolt Brecht (Akademie der Künste, s.d.), lors de la représentation de sa pièce “Le cercle de craie caucasien”, programmée par le Théâtre des nations à l'occasion du Festival International d'Art Dramatique (Les Archives du spectacle, s. d.).
 </p>
 <table><tr><td>
 <img width="50%" alt="Neue Zeit 23-06-1955" src="https://github.com/user-attachments/assets/cd5c651e-c5b8-4408-b530-7e687b9a6635" />
@@ -214,7 +214,7 @@ Le Théâtre Sarah Bernhardt de Paris a accueilli avec enthousiasme l'ensemble d
 <img alt="‎Brecht 1955 Paris 1" src="https://github.com/user-attachments/assets/002c5a9e-f1dc-4ed5-b8c1-e67612248a3b"</img>
 </td></tr>
 <tr><td>
-<b>Figure 3 :</b> Brecht, Paris, 20/06/1955, capture d'écran du film "Brecht", de Heinrich Breloer, 2019, reproduisant le Fascicule du Théâtre des Nations, Hommage international à Bertolt Brecht (4 avril – 21 avril 1957), 1957 ([11])
+<b>Figure 3 :</b> Brecht, Paris, 20/06/1955, capture d'écran du film "Brecht", de Heinrich Breloer, 2019, reproduisant le Fascicule du Théâtre des Nations, Hommage international à Bertolt Brecht (4 avril – 21 avril 1957), 1957 (Fondu, 21/07/2021)
 </td></tr>
 </table>
 <p>Contrairement à l'interprétation fantaisiste que donne ici l'IA, le dramaturge était donc bien vivant, lorsque l'article a été publié.
@@ -245,12 +245,12 @@ Autre erreur notable de l'IA : la traduction malvenue du titre de la pièce par 
 </p>
 
 <table>
-<tr><td>Allemand ([12])</td>
+<tr><td>Allemand (Brecht, 2013)</td>
 <td><cite>
 Schauwa, nimm ein Stück Kreide. Zieh einen Kreis auf den Boden. Schauwa zieht einen Kreis mit Kreide auf den Boden.
 </cite>
 </td></tr>
-<tr><td>Français ([13])</td>
+<tr><td>Français (Brecht, 1986)</td>
 <td><cite>
 Chauva, prends un morceau de craie. Trace un cercle sur le sol. (<i>Chauva trace avec la craie un cercle sur le sol.</i>)
 </cite>
@@ -262,7 +262,7 @@ Chauva, prends un morceau de craie. Trace un cercle sur le sol. (<i>Chauva trace
 
 </table>
 <p>
-Cette indication scénique est mise en scène de manière conséquente, comme en attestent les représentations successives : celle donnée en 1955 à Paris (voir les photos de scène, [14]), celle de Benno Besson en 1978 ([15]) ou d'autres adaptations de la pièce ([16]).
+Cette indication scénique est mise en scène de manière conséquente, comme en attestent les représentations successives : celle donnée en 1955 à Paris (voir les photos de scène, Pic, 1955), celle de Benno Besson (Besson, 1978) ou d'autres adaptations de la pièce (Wirth, 1958).
 </p>
 <table>
 <tr><td>
@@ -430,51 +430,53 @@ Par conséquent, si l'on veut bien répondre à la question "À qui profite le c
 </p>
 <p>Quant aux perdants, qui se profilent dès à présent, ce sont les usagers de la langue (qu'il s'agisse du grand public ou bien des professionnels), dans la mesure où l'impact de cette évolution technologique porte sur les moyens de communication génériques des locuteurs (la langue) et les contenus véhiculés par les discours spécifiques qu'ils échangent.
 </p>
-<p>En effet, les failles de l'IA, inhérentes à l'approche neuronale, à composante probabiliste, des modèles de langue sur laquelle reposent les modèles de traduction actuels, dénaturent le modèle humain que cette technique prétend reproduire et égaler. Par le volume de leurs productions, les modèles de langue basés sur l'IA contribuent au final à la diffusion d'un "junk language" ([17]), une langue malmenée et brutalisée, agglomérant un mélange hétérogène de discours trop souvent médiocres, tant sur le plan de la forme que des contenus. À terme, le corpus textuel ainsi constitué perd la pertinence qu'il aurait pu avoir et devient un contre-modèle pour l'usager de la langue en général et pour le traducteur en particulier.
+<p>En effet, les failles de l'IA, inhérentes à l'approche neuronale, à composante probabiliste, des modèles de langue sur laquelle reposent les modèles de traduction actuels, dénaturent le modèle humain que cette technique prétend reproduire et égaler. Par le volume de leurs productions, les modèles de langue basés sur l'IA contribuent au final à la diffusion d'un "junk language" (Cafe Americain Magazine, 04/05/2004), une langue malmenée et brutalisée, agglomérant un mélange hétérogène de discours trop souvent médiocres, tant sur le plan de la forme que des contenus. À terme, le corpus textuel ainsi constitué perd la pertinence qu'il aurait pu avoir et devient un contre-modèle pour l'usager de la langue en général et pour le traducteur en particulier.
 </p>
-<p>Partant de ce constat, nous rejoignons les conclusions d'une étude publiée fin 2025 ([18]) :
+<p>Partant de ce constat, nous rejoignons les conclusions d'une étude publiée fin 2025 (Peeters, 2025) :
 <p><i>
 GenAI and LLMs in particular offer powerful tools but not catch-all solutions. Translation and interpreting are complex, human-centred communication activities that require much more than probabilistic prediction. In contexts where understanding, trustworthiness, and clarity are crucial, and especially where sensitive data and high-stakes settings are involved, professional expertise remains irreplaceable and should be pursued and duly rewarded at fair rates. Responsible AI use—anchored in human values, ethics, equity and the pursuit of quality in communication—is the only sustainable path forward.
 </i>
 </p>
 
 <H2>Références</H2>
-[1a] Vilard, D. ; Blake K. (15/01/2026). TranslateGemma: A new suite of open translation models. https://blog.google/innovation-and-ai/technology/developers-tools/translategemma/
 <p>
-[1b] Deepl (11/06/2025) La société DeepL est la première en Europe à se doter de l’infrastructure NVIDIA DGX SuperPOD avec les systèmes DGX GB200, une avancée majeure dans le domaine de l’IA linguistique générative et de l’expérience utilisateur. https://www.deepl.com/fr/press-release/deepl-first-to-deploy-nvidia-dgx-superpod-with-dgx-gb200-systems-in-europe-advancing-language-ai-with-powerful-generative-features-and-enhanced-user-experience
+Akademie der Künste (s. d.). Bertolt-Brecht-Archiv. https://www.akademie-der-kuenste.eu/de/archiv/archivabteilungen/bertolt-brecht-archiv/
 <p>
-[2] Zendehboudi, M. (2016). La mort du traducteur : Théorie anti-intentionnaliste de la traduction [Thèse de doctorat]. HAL. https://hal.science/hal-01413662/document
+ARTE (2014). Arte magazine, 41. https://download.arte-magazine.arte.tv/webmag/magazine/41-2014.pdf
 <p>
-[3] Ladmiral, J.-R. (2011). Nous autres traductions, nous savons maintenant que nous sommes mortelles... Dans Monti E. & Schnyder P. (Éds.), Autour de la retraduction (pp. 29–47). Orizons.
+Besson, B. (réal.) (1978). Extrait du Cercle de craie caucasien [Vidéo]. Institut national de l’audiovisuel. https://fresques.ina.fr/en-scenes/fiche-media/Scenes00413/extrait-du-cercle-de-craie-caucasien-mis-en-scene-par-benno-besson.html
 <p>
-[4] L’Histoire. (s. d.). Plaidoyer pour la retraduction. https://www.lhistoire.fr/carte-blanche/plaidoyer-pour-la-retraduction
+Brecht, B. (1989). Le Cercle de craie caucasien. L'Arche.
 <p>
-[5] Lem S. (1953). Astronauci, powieść fantastyczno-naukowa. Czytelnik
+Brecht, B. (2013). Der Kaukasische Kreidekreis. Suhrkamp.
 <p>
-[6] DEFA-Stiftung. (s. d.). Der schweigende Stern. https://www.defa-stiftung.de/filme/filme-suchen/der-schweigende-stern/
+Cafe Americain Magazine. (04/05/2004). Junk language – Our everyday life is swamped with linguistic trash. https://cafeamericainmag.com/junk-language/
 <p>
-[7] ARTE. (2014). Arte magazine, 41. https://download.arte-magazine.arte.tv/webmag/magazine/41-2014.pdf
+Deepl (11/06/2025) La société DeepL est la première en Europe à se doter de l’infrastructure NVIDIA DGX SuperPOD avec les systèmes DGX GB200, une avancée majeure dans le domaine de l’IA linguistique générative et de l’expérience utilisateur. https://www.deepl.com/fr/press-release/deepl-first-to-deploy-nvidia-dgx-superpod-with-dgx-gb200-systems-in-europe-advancing-language-ai-with-powerful-generative-features-and-enhanced-user-experience
 <p>
-[8] Wikipedia. (s. d.). Dezső Kosztolányi. Dans Wikipedia. https://fr.wikipedia.org/wiki/Dezs%C5%91_Kosztol%C3%A1nyi
+DEFA-Stiftung (s. d.). Der schweigende Stern. https://www.defa-stiftung.de/filme/filme-suchen/der-schweigende-stern/
 <p>
-[9] Akademie der Künste. (s. d.). Bertolt-Brecht-Archiv. https://www.akademie-der-kuenste.eu/de/archiv/archivabteilungen/bertolt-brecht-archiv/
+Dezső Kosztolányi, article Wikipedia (s. d.). Dezső Kosztolányi. Dans Wikipedia. https://fr.wikipedia.org/wiki/Dezs%C5%91_Kosztol%C3%A1nyi
 <p>
-[10] Les Archives du spectacle. (s. d.). Théâtre Sarah-Bernhardt : Saison 1954. https://lesarchivesduspectacle.net/o/14499-Theatre-Sarah-Bernhardt/Saison:1954
+Fondu, Q. (dir.). (21/07/2021). Faire le mur. La circulation internationale de Brecht en temps de guerre froide (1954–1971). Politika. https://www.politika.io/fr/article/faire-mur-circulation-internationale-brecht-temps-guerre-froide-19541971
 <p>
-[11] Fondu, Q. (dir.). (2021, 21 juillet). Faire le mur. La circulation internationale de Brecht en temps de guerre froide (1954–1971). Politika. https://www.politika.io/fr/article/faire-mur-circulation-internationale-brecht-temps-guerre-froide-19541971
+L'Histoire (s. d.). Plaidoyer pour la retraduction. https://www.lhistoire.fr/carte-blanche/plaidoyer-pour-la-retraduction
+vLadmiral, J.-R. (2011). Nous autres traductions, nous savons maintenant que nous sommes mortelles... Dans Monti E. & Schnyder P. (Éds.), Autour de la retraduction (pp. 29–47). Orizons.
 <p>
-<p>[12] Brecht, B. (2013). Der Kaukasische Kreidekreis. Suhrkamp.
-<p>[13] Brecht, B. (1989). Le Cercle de craie caucasien. L'Arche.
+Lem Stanislaw (1953). Astronauci, powieść fantastyczno-naukowa. Czytelnik
 <p>
-[14] Pic, R. (1955). Der Kaukasische Kreidekreis, mise en scène de Bertolt Brecht : Lot de photographies. Bibliothèque nationale de France. https://gallica.bnf.fr/ark:/12148/btv1b8419945t/f5.item
+Les Archives du spectacle (s. d.). Théâtre Sarah-Bernhardt : Saison 1954. https://lesarchivesduspectacle.net/o/14499-Theatre-Sarah-Bernhardt/Saison:1954
 <p>
-[15] Besson, B. (réal.). (1978). Extrait du Cercle de craie caucasien [Vidéo]. Institut national de l’audiovisuel. https://fresques.ina.fr/en-scenes/fiche-media/Scenes00413/extrait-du-cercle-de-craie-caucasien-mis-en-scene-par-benno-besson.html
+Peeters, K., Daems, J., Plieseis, C., Rivas Ginel, M. I., Şahin, M., et al. (2025). AI for translation and interpreting: A roadmap for users and policy makers. European Language Council. https://doi.org/10.5281/zenodo.17531283
 <p>
-[16] Wirth, F. P. (réal.). (1958). Der Kaukasische Kreidekreis [Film]. Südwestrundfunk.
+Pic, R. (1955). Der Kaukasische Kreidekreis, mise en scène de Bertolt Brecht : Lot de photographies. Bibliothèque nationale de France. https://gallica.bnf.fr/ark:/12148/btv1b8419945t/f5.item
 <p>
-[17] Cafe Americain Magazine. (2004, 4 mai). Junk language – Our everyday life is swamped with linguistic trash. https://cafeamericainmag.com/junk-language/
+Vilard, D. ; Blake K. (15/01/2026). TranslateGemma: A new suite of open translation models. https://blog.google/innovation-and-ai/technology/developers-tools/translategemma/
 <p>
-[18] Peeters, K., Daems, J., Plieseis, C., Rivas Ginel, M. I., Şahin, M., et al. (2025). AI for translation and interpreting: A roadmap for users and policy makers. European Language Council. https://doi.org/10.5281/zenodo.17531283
+Wirth, F. P. (réal.) (1958). Der Kaukasische Kreidekreis [Film]. Südwestrundfunk.
+<p>
+Zendehboudi, M. (2016). La mort du traducteur : Théorie anti-intentionnaliste de la traduction [Thèse de doctorat]. HAL. https://hal.science/hal-01413662/document
+<p>
 
 </section>
 <HR>
