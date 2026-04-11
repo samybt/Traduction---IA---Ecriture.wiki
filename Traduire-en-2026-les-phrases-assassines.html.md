@@ -24,7 +24,7 @@ La plateforme d’IA linguistique de DeepL peut désormais traduire l’intégra
 </p>
 
 <p>
-De l'autre côté, le critère qualitatif, exprimé, notamment, par la correction linguistique du texte cible, par la précision comprise, dans une optique constractive, comme la fidélité au texte source, mais aussi par l'adéquation au public destinataire du discours.
+De l'autre côté, le critère qualitatif, exprimé, notamment, par la correction linguistique du texte cible, par la précision comprise, dans une optique contrastive, comme la fidélité au texte source, mais aussi par l'adéquation au public destinataire du discours.
 </p>
 <p>Dans l'état actuel de l'art, les deux extrêmes semblent difficilement conciliables : le traducteur humain est jugé dépassé par l'exigence quantitative (toujours plus de langues à maîtriser, à des volumes toujours plus considérables), imposée en particulier par la globalisation des échanges. Face à cette exigence, l'utopie du traducteur universel, machine omnisciente imaginée par la science-fiction, semble en passe de se réaliser, si l'on en croît les annonces de systèmes de traduction basées sur l'IA.
 </p>
