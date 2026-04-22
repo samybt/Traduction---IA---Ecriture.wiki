@@ -282,7 +282,7 @@ En revanche, le traducteur humain a pour sa part tout intérêt à mobiliser son
 À cet égard, si la recherche documentaire ou historique a un intérêt, celui-ci ne réside pas dans la confrontation avec le réel. Ainsi, un récit de fiction issu de l'imagination de son auteur (comme la nouvelle de Stanislaw Lem ou ses adaptations cinématographiques) est tout aussi légitime qu'un article de presse rendant compte d'un événement réel (le compte-rendu de la représentation théâtrale de la pièce de Brecht). L'intérêt de cette recherche réside plutôt dans l'élucidation des énoncés, l'objectif de la traduction étant de restituer avec précision le texte à traduire, indépendamment du rapport que ce dernier entretient avec le réel. En d'autres termes, la fidélité au texte source, qui s'impose au traducteur, exclut de dénaturer les propos de l'auteur, tels qu'ils sont formulés dans ses énoncés.
 </p>
 <p>
-<p>En regard du double enjeu de précision et de correction linguistique auxquels doit répondre une traduction, les erreurs du modèle de traduction basé sur l'IA, que nous venons de relever, dans le cas de TranslateGemma, sont en réalité des échecs, compte tenu des objectifs - et en particulier celui de précision - que se donne ce modèle ([1]), à l'image du traducteur humain : 
+<p>En regard du double enjeu de précision et de correction linguistique auxquels doit répondre une traduction, les erreurs du modèle de traduction basé sur l'IA, que nous venons de relever, dans le cas de TranslateGemma, sont en réalité des échecs, compte tenu des objectifs - et en particulier celui de précision - que se donne ce modèle (Vilard, 2026), à l'image du traducteur humain : 
 </p>
 <p>
 <cite>
